@@ -10,6 +10,8 @@ const textExtension = /\.(?:html|css|js|mjs|json|md|txt|py)$/;
 // Concept videos: videos/<slug>.mp4, linked (never embedded) from videos/index.html.
 export const conceptVideo = /^videos\/[a-z0-9]+(?:-[a-z0-9]+)*\.mp4$/;
 export const conceptVideoMaxBytes = 25 * 1024 * 1024;
+// Hand-written review pages outside lessons/ (no lesson profile, no manifest entry).
+export const reviewPages = new Set(['videos/index.html', 'review/semester-1-study-guide.html']);
 
 export function inspectConceptVideo(bytes, name) {
   const errors = [];
@@ -558,7 +560,7 @@ export function check(base = root) {
     }
     const subjectFeed = libraryOutputs.has(name);
     const videoFile = conceptVideo.test(name);
-    const allowedPath = allowedRoots.has(name) || subjectFeed || prototypeFiles.has(name) || videoFile || name === 'videos/index.html' || (!unexpectedAuxiliaryPath(name) &&
+    const allowedPath = allowedRoots.has(name) || subjectFeed || prototypeFiles.has(name) || videoFile || reviewPages.has(name) || (!unexpectedAuxiliaryPath(name) &&
       (/^(?:assets|lessons|reference|templates|scripts|tests|docs)\//.test(name) || allowedSkillFolders.some(folder => name.startsWith(folder))));
     const allowedType = textExtension.test(name) || allowedRoots.has(name) || subjectFeed || videoFile;
     if (!allowedPath) errors.push(`Unexpected public repository path: ${name}`);
@@ -594,7 +596,7 @@ export function check(base = root) {
       checkedFiles++;
       continue;
     }
-    const publicPageOrAsset = libraryIndexes.has(name) || /^(?:assets|lessons|reference)\//.test(name) || name === 'videos/index.html' ||
+    const publicPageOrAsset = libraryIndexes.has(name) || /^(?:assets|lessons|reference)\//.test(name) || reviewPages.has(name) ||
       (name.startsWith('docs/skill-samples/') && extname(path) === '.html');
     if (!publicPageOrAsset) {
       errors.push(...inspectPrivateIdentifiers(source, name));

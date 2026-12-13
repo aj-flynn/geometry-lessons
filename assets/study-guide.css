@@ -1,0 +1,10 @@
+/* Study guide question index (review/semester-1-study-guide.html). Uses site.css tokens. */
+.lesson .sg-list { list-style: none; padding: 0; display: grid; gap: .9rem; }
+.lesson .sg-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem 1.1rem; box-shadow: var(--shadow); }
+.lesson .sg-item:target { outline: 3px solid var(--accent); outline-offset: 3px; }
+.lesson .sg-q { margin: 0 0 .45rem; }
+.lesson .sg-num { font-weight: 700; }
+.lesson .sg-fig { margin: 0 0 .45rem; color: var(--ink-2); font-style: italic; }
+.lesson .sg-links { list-style: none; padding: 0; margin: .3rem 0 0; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-weight: 600; }
+.lesson .sg-len { font-weight: 400; color: var(--ink-2); }
+@media print { .lesson .sg-item { box-shadow: none; break-inside: avoid; } }

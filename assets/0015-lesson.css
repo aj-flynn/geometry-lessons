@@ -1,0 +1,42 @@
+/* Lesson 0015 only: coordinate-grid diagrams and rule tables. Uses site.css tokens. */
+.lesson .gr-line { fill: none; stroke: #e6dfcf; stroke-width: 1; }
+.lesson .gr-axis { fill: none; stroke: var(--ink-2); stroke-width: 1.8; }
+.lesson .gr-num { fill: #6b708a; font: 600 10px var(--font); }
+.lesson .gr-axlab { fill: var(--ink-2); font: italic 700 15px var(--math); }
+.lesson .pt-red { fill: var(--red-bright); }
+.lesson .pt-blue { fill: var(--blue-bright); }
+.lesson .pt-ink { fill: var(--ink); }
+.lesson .pt-faint { fill: #b9b2a2; }
+.lesson .pl { font: 700 14px var(--font); paint-order: stroke; stroke: #fffdf8; stroke-width: 4px; stroke-linejoin: round; }
+.lesson .pl-red { fill: var(--red); }
+.lesson .pl-blue { fill: var(--blue); }
+.lesson .pl-ink { fill: var(--ink); }
+.lesson .pl-faint { fill: #8f887a; }
+.lesson .pl-sun { fill: #8a6200; }
+.lesson .ah-red { fill: var(--red-bright); }
+.lesson .ah-blue { fill: var(--blue-bright); }
+.lesson .ah-faint { fill: #b9b2a2; }
+.lesson .ah-sun { fill: #b07d00; }
+.lesson .dg-blue-thin { fill: none; stroke: var(--blue-bright); stroke-width: 2.2; }
+.lesson .dg-red-thin { fill: none; stroke: var(--red-bright); stroke-width: 2.2; }
+.lesson .labeled-diagram .dsz { font-size: 15px; }
+.lesson .labeled-diagram .dg-label-red, .lesson .labeled-diagram .dg-label-blue { font-size: 17px; }
+.lesson .rules-table { max-width: 40rem; }
+.lesson .rules-table caption { text-align: left; font-weight: 700; padding: .2rem 0 .5rem; }
+.lesson .rules-table th, .lesson .rules-table td { padding: .5rem .8rem; text-align: left; }
+.lesson .rules-table td:nth-child(2) { font-family: var(--math); white-space: nowrap; }
+.lesson .watch { margin-top: 1.2rem; font-weight: 700; }
+@media (max-width: 760px) {
+  .lesson .gr-num { font-size: 12px; }
+  .lesson .pl { font-size: 16px; }
+}
+@media print {
+  .lesson .pl { stroke: #fff; }
+}
+.lesson .nw { white-space: nowrap; }
+.lesson .slide-math .arrow, .lesson .step-math .arrow, .lesson .rules-table .arrow { font-family: var(--font); }
+.lesson .dg-sun-thin { fill: none; stroke: #b07d00; stroke-width: 2; }
+@media (max-width: 760px) {
+  .lesson .labeled-diagram .pl, .lesson .labeled-diagram .dsz { font-size: 17px; }
+  .lesson .labeled-diagram .dg-label-red, .lesson .labeled-diagram .dg-label-blue { font-size: 19px; }
+}

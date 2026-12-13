@@ -1,0 +1,11 @@
+/* Concept videos page (videos/index.html). Uses site.css tokens. */
+.lesson .video-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.lesson .video-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.2rem; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+.lesson .video-card h3 { margin: 0 0 .4rem; font-size: 1.1rem; }
+.lesson .video-card p { margin: 0 0 .6rem; }
+.lesson .video-card .video-play { margin-top: auto; font-weight: 700; }
+.lesson .video-play a::before { content: "▶ "; }
+.lesson .video-length { font-weight: 400; color: var(--ink-2); }
+.lesson .video-card:target { outline: 3px solid var(--accent); outline-offset: 3px; }
+.lesson .area-lesson { font-weight: 600; }
+@media print { .lesson .video-grid { display: block; } .lesson .video-card { box-shadow: none; break-inside: avoid; margin-bottom: .6rem; } }

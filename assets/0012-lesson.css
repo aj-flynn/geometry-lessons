@@ -1,0 +1,19 @@
+/* Lesson 0012 only: final review hub. Uses site.css tokens. */
+.lesson .jump-title { margin-top: 1.4rem; font-family: var(--font); font-size: 1rem; letter-spacing: .1em; text-transform: uppercase; }
+.lesson .jump-title + .jump-nav { margin-top: .6rem; }
+.lesson .area-check li + li { margin-top: .7rem; }
+.lesson #areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
+.lesson #areas > h2, .lesson #areas > p { grid-column: 1 / -1; }
+.lesson .area-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.2rem; box-shadow: var(--shadow); }
+.lesson .area-card h3 { margin-top: 0; }
+.lesson .area-card > p { font-weight: 700; }
+.lesson .area-card ul { padding-inline-start: 0; list-style: none; }
+.lesson .area-card li + li { margin-top: .3rem; }
+.lesson .area-card li a::before { content: "▶ "; font-size: .8em; }
+@media print { .lesson #areas { display: block; } .lesson .area-card { box-shadow: none; break-inside: avoid; margin-bottom: .8rem; } }
+.lesson #areas > .area-map { grid-column: 1 / -1; margin: 0; }
+.area-map svg { max-height: 300px; max-width: 660px; margin: 0 auto; }
+.map-box { fill: var(--blue-soft, #e6eef9); stroke: var(--ink, #1f2430); stroke-width: 2; }
+.map-text { fill: var(--ink, #1f2430); font: 600 19px var(--font, sans-serif); }
+.map-line { fill: none; stroke: var(--ink-2, #4a5060); stroke-width: 2.5; }
+.map-head { fill: var(--ink-2, #4a5060); }

@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Review for a semester final: order angles from side lengths and sides from angles, test whether three lengths make a triangle, find the range for a third side, and use the Hinge Theorem.">
+  <title>Final review: sides, angles and the triangle inequality</title>
+  <link rel="stylesheet" href="../assets/site.css?v=20261119-d1">
+  <link rel="stylesheet" href="../assets/worked-example.css?v=20261119-d1">
+  <script src="../assets/lesson.js?v=20261105-r9" defer></script>
+  <script src="../assets/isosceles-check.js" defer></script>
+  <script src="../assets/worked-example.js?v=20261119-d1" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="lesson">
+    <header>
+      <a class="return-link" href="../index.html">← Lesson library</a>
+      <p class="subject-tag" data-subject="geometry">Geometry · Final review · Triangle inequalities</p>
+      <h1>Final review: sides, angles and the triangle inequality</h1>
+      <p class="lead">In a triangle, bigger angles face longer sides, two sides must reach around the third, and a wider hinge makes a longer side. This review practises all three for a semester final.</p>
+      <ul class="jump-nav" aria-label="What's in this review">
+        <li><a href="#warmup">Warm-up</a></li><li><a href="#parts">The parts</a></li><li><a href="#sides-to-angles">Sides → angles</a></li><li><a href="#angles-to-sides">Angles → sides</a></li><li><a href="#can-it-be">Is it a triangle?</a></li><li><a href="#third-side">Third side range</a></li><li><a href="#hinge">Hinge Theorem</a></li><li><a href="#practice">Mixed practice</a></li><li><a href="#before-final">Before the final</a></li><li><a href="#glossary">Glossary</a></li>
+      </ul>
+    </header>
+
+    <section aria-labelledby="whats-in-title">
+      <h2 id="whats-in-title">What's in this review</h2>
+      <p>This page reviews one area of a first-semester geometry final: how the sides and angles of a triangle limit each other. It has five kinds of problem, each with a worked example, the steps with reasons, and a fresh one to try. A mixed set at the end makes you choose the method yourself.</p>
+      <p><a href="#glossary">Open the glossary</a> for any unfamiliar word or symbol.</p>
+    </section>
+
+    <section id="videos" aria-labelledby="videos-title">
+      <h2 id="videos-title">Concept videos</h2>
+      <p>Each short video teaches one idea with its own example. Watch one before its section, or afterwards to check your understanding.</p>
+      <ul>
+        <li><a href="../videos/index.html#v-angle-side-order">Biggest angle, longest side</a> (for problem types 1 and 2)</li>
+        <li><a href="../videos/index.html#v-triangle-inequality">The triangle inequality</a> (for problem types 3 and 4)</li>
+        <li><a href="../videos/index.html#v-hinge-theorem">The hinge theorem</a> (for problem type 5)</li>
+      </ul>
+    </section>
+
+    <section id="warmup" aria-labelledby="warmup-title">
+      <h2 id="warmup-title">Before you start</h2>
+      <p>In △TUV, which side is <a href="#term-opposite">opposite</a> ∠U? Which two sides make ∠U? What do the three angle measures of any triangle add up to?</p>
+      <div class="blank" aria-hidden="true"></div>
+      <details class="comparison"><summary>Compare the warm-up</summary><p>The side opposite ∠U is TV: the one side that does not touch U. The two sides that make ∠U are UT and UV. The three angles of any triangle add to 180°. Every section below uses these facts.</p></details>
+    </section>
+
+    <section class="define-block" id="parts" aria-labelledby="parts-title">
+      <p class="eyebrow">Words to know</p>
+      <h2 id="parts-title">The parts these rules use</h2>
+      <p>Each rule on this page pairs an angle with a side. The pairs follow the letters, not which way the triangle is turned.</p>
+      <div class="define-grid">
+        <figure class="labeled-diagram"><svg viewBox="0 0 580 320" role="img" aria-labelledby="parts-t" aria-describedby="parts-d"><title id="parts-t">Triangle DEF with its parts labeled</title><desc id="parts-d">Triangle DEF with D at lower left, E at lower right and F at the top. Side EF is red and labeled side opposite angle D. The angle at D has a red arc labeled angle opposite EF. The angle at F, between sides FD and FE, has a yellow arc labeled included angle of FD and FE.</desc><path class="dg-line" d="M 90.00 247.68 L 440.00 247.68 L 250.42 52.32 Z"/><path class="dg-red" d="M 440.00 247.68 L 250.42 52.32"/><path class="dg-red" d="M 124.00 247.68 A 34 34 0 0 0 111.58 221.40"/><path class="dg-sun" d="M 231.38 75.51 A 30 30 0 0 0 271.31 73.85"/><text class="dg-label" x="69.45" y="261.54" text-anchor="middle">D</text><text class="dg-label" x="460.69" y="261.17" text-anchor="middle">E</text><text class="dg-label" x="248.93" y="38.38" text-anchor="middle">F</text><path class="dg-leader" d="M 353.21 150.00 L 500 120.00"/><text class="dg-label-red" x="500" y="102.00" text-anchor="middle">side opposite</text><text class="dg-label-red" x="500" y="122.00" text-anchor="middle">∠D</text><path class="dg-leader" d="M 131.59 228.02 L 110 290"/><text class="dg-label-red" x="110" y="308" text-anchor="middle">angle opposite EF</text><path class="dg-leader" d="M 245.66 80.30 L 190 62.32"/><text class="dg-small" x="120" y="56.32" text-anchor="middle">included angle</text><text class="dg-small" x="120" y="74.32" text-anchor="middle">of FD and FE</text></svg><figcaption>Triangle DEF. Side EF and ∠D are red: they are opposite each other. The yellow arc at F is the included angle of sides FD and FE.</figcaption></figure>
+        <dl class="define-list">
+          <div><dt><span class="key key-red" aria-hidden="true"></span><a href="#term-opposite">Side opposite an angle</a></dt><dd>The one side of the triangle that does not touch that angle's vertex.<span class="in-diagram">In the diagram: EF is opposite ∠D.</span></dd></div>
+          <div><dt><span class="key key-red" aria-hidden="true"></span><a href="#term-opposite">Angle opposite a side</a></dt><dd>The angle at the one vertex the side does not touch.<span class="in-diagram">In the diagram: ∠D is opposite EF.</span></dd></div>
+          <div><dt><span class="key key-sun" aria-hidden="true"></span><a href="#term-included">Included angle</a></dt><dd>The angle formed by two given sides, at the vertex they share.<span class="in-diagram">In the diagram: ∠F is the included angle of FD and FE.</span></dd></div>
+        </dl>
+      </div>
+      <p class="rule"><strong>Angle–side relationship in a triangle</strong> If one side of a triangle is longer than another, the angle opposite the longer side is larger. The converse is also true: if one angle is larger than another, the side opposite the larger angle is longer.</p>
+    </section>
+
+    <section class="worked" id="sides-to-angles" aria-labelledby="t1-title">
+      <header class="worked-head">
+        <p class="eyebrow">Problem type 1</p>
+        <h2 id="t1-title">Side lengths → order the angles</h2>
+        <p class="worked-goal">Use this when you are given the three side lengths and asked to order, or pick out, the angles.</p>
+      </header>
+      <div class="deck" data-deck aria-roledescription="slideshow" aria-labelledby="t1-title">
+        <ol class="deck-slides">
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 220" role="img" aria-labelledby="t1s1-t" aria-describedby="t1s1-d"><title id="t1s1-t">Triangle RST with three side lengths</title><desc id="t1s1-d">Triangle RST. RS is 6.2, ST is 4.5 and RT is 5.8. All three sides are highlighted red.</desc><path class="dg-line" d="M 70.00 184.58 L 300.00 184.58 L 225.06 35.42 Z"/><path class="dg-red" d="M 70.00 184.58 L 300.00 184.58"/><path class="dg-red" d="M 300.00 184.58 L 225.06 35.42"/><path class="dg-red" d="M 70.00 184.58 L 225.06 35.42"/><text class="dg-small" x="185.00" y="206.58" text-anchor="middle">6.2</text><text class="dg-small" x="276.83" y="108.82" text-anchor="middle">4.5</text><text class="dg-small" x="136.44" y="104.47" text-anchor="middle">5.8</text><text class="dg-label" x="53.22" y="197.09" text-anchor="middle">R</text><text class="dg-label" x="316.17" y="198.49" text-anchor="middle">S</text><text class="dg-label" x="229.73" y="24.03" text-anchor="middle">T</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Read the givens</p><h3>Write down the three side lengths</h3><p class="slide-math">RS = 6.2, ST = 4.5, RT = 5.8</p><p>The question asks for the angles from largest to smallest. Only side lengths are given, so the sides will set the order.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 220" role="img" aria-labelledby="t1s2-t" aria-describedby="t1s2-d"><title id="t1s2-t">The sides in order</title><desc id="t1s2-d">Triangle RST. RS, 6.2, is blue, and a note says longest: RS. ST, 4.5, is blue, and a note says shortest: ST. RT, 5.8, is in between.</desc><path class="dg-line" d="M 70.00 184.58 L 300.00 184.58 L 225.06 35.42 Z"/><path class="dg-blue" d="M 70.00 184.58 L 300.00 184.58"/><path class="dg-blue" d="M 300.00 184.58 L 225.06 35.42"/><text class="dg-small" x="185.00" y="206.58" text-anchor="middle">6.2</text><text class="dg-small" x="276.83" y="108.82" text-anchor="middle">4.5</text><text class="dg-small" x="136.44" y="104.47" text-anchor="middle">5.8</text><text class="dg-label-blue" x="14.00" y="36.00" text-anchor="start">longest: RS</text><text class="dg-label-blue" x="14.00" y="60.00" text-anchor="start">shortest: ST</text><text class="dg-label" x="53.22" y="197.09" text-anchor="middle">R</text><text class="dg-label" x="316.17" y="198.49" text-anchor="middle">S</text><text class="dg-label" x="229.73" y="24.03" text-anchor="middle">T</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Order the sides</p><h3>Put the sides in order by length</h3><p class="slide-math">RS > RT > ST</p><p>6.2 is the longest, 4.5 is the shortest, and 5.8 is in between.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 220" role="img" aria-labelledby="t1s3-t" aria-describedby="t1s3-d"><title id="t1s3-t">Across from the longest side</title><desc id="t1s3-d">Triangle RST. Side RS is red. The angle at T, the corner RS does not touch, has a blue arc.</desc><path class="dg-line" d="M 70.00 184.58 L 300.00 184.58 L 225.06 35.42 Z"/><path class="dg-red" d="M 70.00 184.58 L 300.00 184.58"/><path class="dg-blue" d="M 207.76 52.05 A 24 24 0 0 0 235.83 56.86"/><text class="dg-small" x="185.00" y="206.58" text-anchor="middle">6.2</text><text class="dg-small" x="276.83" y="108.82" text-anchor="middle">4.5</text><text class="dg-small" x="136.44" y="104.47" text-anchor="middle">5.8</text><text class="dg-label" x="53.22" y="197.09" text-anchor="middle">R</text><text class="dg-label" x="316.17" y="198.49" text-anchor="middle">S</text><text class="dg-label" x="229.73" y="24.03" text-anchor="middle">T</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Longest side</p><h3>The largest angle is across from the longest side</h3><p class="slide-math">RS longest → ∠T largest</p><p>RS touches R and S. The one corner it does not touch is T. So ∠T is the largest angle.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 220" role="img" aria-labelledby="t1s4-t" aria-describedby="t1s4-d"><title id="t1s4-t">Across from the shortest side</title><desc id="t1s4-d">Triangle RST. Side ST is red. The angle at R, the corner ST does not touch, has a blue arc.</desc><path class="dg-line" d="M 70.00 184.58 L 300.00 184.58 L 225.06 35.42 Z"/><path class="dg-red" d="M 300.00 184.58 L 225.06 35.42"/><path class="dg-blue" d="M 100.00 184.58 A 30 30 0 0 0 91.62 163.79"/><text class="dg-small" x="185.00" y="206.58" text-anchor="middle">6.2</text><text class="dg-small" x="276.83" y="108.82" text-anchor="middle">4.5</text><text class="dg-small" x="136.44" y="104.47" text-anchor="middle">5.8</text><text class="dg-label" x="53.22" y="197.09" text-anchor="middle">R</text><text class="dg-label" x="316.17" y="198.49" text-anchor="middle">S</text><text class="dg-label" x="229.73" y="24.03" text-anchor="middle">T</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Shortest side</p><h3>The smallest angle is across from the shortest side</h3><p class="slide-math">ST shortest → ∠R smallest</p><p>ST does not touch R, so ∠R is opposite ST. It is the smallest angle.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 220" role="img" aria-labelledby="t1s5-t" aria-describedby="t1s5-d"><title id="t1s5-t">Across from the middle side</title><desc id="t1s5-d">Triangle RST. Side RT is red. The angle at S, the corner RT does not touch, has a blue arc.</desc><path class="dg-line" d="M 70.00 184.58 L 300.00 184.58 L 225.06 35.42 Z"/><path class="dg-red" d="M 70.00 184.58 L 225.06 35.42"/><path class="dg-blue" d="M 274.00 184.58 A 26 26 0 0 1 288.33 161.35"/><text class="dg-small" x="185.00" y="206.58" text-anchor="middle">6.2</text><text class="dg-small" x="276.83" y="108.82" text-anchor="middle">4.5</text><text class="dg-small" x="136.44" y="104.47" text-anchor="middle">5.8</text><text class="dg-label" x="53.22" y="197.09" text-anchor="middle">R</text><text class="dg-label" x="316.17" y="198.49" text-anchor="middle">S</text><text class="dg-label" x="229.73" y="24.03" text-anchor="middle">T</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Middle side</p><h3>The middle angle is across from the middle side</h3><p class="slide-math">RT middle → ∠S middle</p><p>RT does not touch S, so ∠S is opposite RT. It lands in the middle.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 220" role="img" aria-labelledby="t1s6-t" aria-describedby="t1s6-d"><title id="t1s6-t">All three angles ordered</title><desc id="t1s6-d">Triangle RST with blue arcs at T, S and R. A note lists them from largest to smallest: 1st angle T, 2nd angle S, 3rd angle R.</desc><path class="dg-line" d="M 70.00 184.58 L 300.00 184.58 L 225.06 35.42 Z"/><path class="dg-blue" d="M 207.76 52.05 A 24 24 0 0 0 235.83 56.86"/><path class="dg-blue" d="M 274.00 184.58 A 26 26 0 0 1 288.33 161.35"/><path class="dg-blue" d="M 100.00 184.58 A 30 30 0 0 0 91.62 163.79"/><text class="dg-label-blue" x="14.00" y="36.00" text-anchor="start">1st: ∠T</text><text class="dg-label-blue" x="14.00" y="60.00" text-anchor="start">2nd: ∠S</text><text class="dg-label-blue" x="14.00" y="84.00" text-anchor="start">3rd: ∠R</text><text class="dg-label" x="53.22" y="197.09" text-anchor="middle">R</text><text class="dg-label" x="316.17" y="198.49" text-anchor="middle">S</text><text class="dg-label" x="229.73" y="24.03" text-anchor="middle">T</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Answer</p><h3>Write the angles in the order asked</h3><p class="slide-math">∠T, ∠S, ∠R</p><p>Largest to smallest is ∠T, ∠S, ∠R. Read the question again: if it asked smallest first, you would write the same list backwards.</p></div>
+          </li>
+        </ol>
+        <div class="deck-controls" data-deck-controls hidden>
+          <button type="button" class="secondary" data-deck-prev><span aria-hidden="true">←</span> Back</button>
+          <p class="deck-count" data-deck-count aria-live="polite"></p>
+          <button type="button" data-deck-next>Next step <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="deck-dots" data-deck-dots hidden></div>
+        <p class="deck-hint" data-deck-hint hidden>Tip: the arrow keys also move through the steps.</p>
+      </div>
+      <div class="steps-block">
+        <h3>The steps</h3>
+        <ol class="steps">
+          <li><p class="step-do">Order the three sides by length.</p><p class="step-math">RS > RT > ST</p><details class="why"><summary>Why?</summary><p>You compare numbers, not the drawing. A figure can be turned or not to scale.</p></details></li>
+          <li><p class="step-do">Pair each side with the angle across from it.</p><p class="step-math">RS ↔ ∠T, RT ↔ ∠S, ST ↔ ∠R</p><details class="why"><summary>Why?</summary><p>The rule links a side to its <a href="#term-opposite">opposite</a> angle: the angle at the one vertex the side does not touch.</p></details></li>
+          <li><p class="step-do">Carry the same order to the angles.</p><p class="step-math">∠T > ∠S > ∠R</p><details class="why"><summary>Why?</summary><p>In a triangle, the larger angle is opposite the longer side. So the angles line up in the same order as their opposite sides.</p></details></li>
+          <li><p class="step-do">Write the list in the order the question asks.</p><p class="step-math">largest to smallest: ∠T, ∠S, ∠R</p><details class="why"><summary>Why?</summary><p>Questions ask both ways. Reversing the list is a common slip, so reread the question before you write.</p></details></li>
+        </ol>
+      </div>
+      <article class="task" aria-labelledby="t1try-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="t1try-title">Biggest and smallest angle</h3>
+        <div class="task-split">
+          <figure><svg viewBox="0 0 340 230" role="img" aria-labelledby="t1try-t" aria-describedby="t1try-d"><title id="t1try-t">Triangle UVW with three side lengths</title><desc id="t1try-d">Triangle UVW, turned so that no side is flat. UV is 11, VW is 14 and UW is 8. No angles are marked.</desc><path class="dg-line" d="M 227.87 48.81 L 40.00 136.41 L 300.00 181.19 Z"/><text class="dg-label" x="236.25" y="38.88" text-anchor="middle">U</text><text class="dg-label" x="22.08" y="144.13" text-anchor="middle">V</text><text class="dg-label" x="315.88" y="195.66" text-anchor="middle">W</text><text class="dg-small" x="127.17" y="84.11" text-anchor="middle">11</text><text class="dg-small" x="167.28" y="180.57" text-anchor="middle">14</text><text class="dg-small" x="277.99" y="113.35" text-anchor="middle">8</text></svg><figcaption>Triangle UVW. UV = 11, VW = 14, UW = 8. No angles are marked.</figcaption></figure>
+          <div>
+            <p>Which angle of △UVW is the largest? Which is the smallest? Then say whether ∠W is larger or smaller than ∠U.</p>
+            <div class="blank" aria-hidden="true"></div>
+            <details class="hint"><summary>Hint · Go across, not next to</summary><p>For each side, find the corner it does not touch. The longest side points across to the largest angle.</p></details>
+            <details class="comparison"><summary>Compare your reasoning</summary><p>VW = 14 is longest, so the angle across from it, <strong>∠U, is largest</strong>. UW = 8 is shortest, so <strong>∠V is smallest</strong>. UV = 11 is in the middle, so ∠W is in the middle: <strong>∠W is smaller than ∠U</strong>. If you chose ∠V or ∠W as largest, you picked an angle that touches the longest side. Go across instead.</p></details>
+          </div>
+        </div>
+      </article>
+      <p class="watch-link">Watch: <a href="../videos/index.html#v-angle-side-order">Biggest angle, longest side</a></p>
+    </section>
+
+    <section class="worked" id="angles-to-sides" aria-labelledby="t2-title">
+      <header class="worked-head">
+        <p class="eyebrow">Problem type 2</p>
+        <h2 id="t2-title">Two angles → order the sides</h2>
+        <p class="worked-goal">Use this when angle measures are given and the question asks about side lengths. If only two angles are given, find the third first.</p>
+      </header>
+      <div class="deck" data-deck aria-roledescription="slideshow" aria-labelledby="t2-title">
+        <ol class="deck-slides">
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 220" role="img" aria-labelledby="t2s1-t" aria-describedby="t2s1-d"><title id="t2s1-t">Triangle GHK with two angle measures</title><desc id="t2s1-d">Triangle GHK with G at the top, H at lower left and K at lower right. The angle at G is 81 degrees and the angle at H is 58 degrees, both marked red. The angle at K is not marked.</desc><path class="dg-line" d="M 44.00 183.98 L 296.00 183.98 L 132.70 42.02 Z"/><path class="dg-red" d="M 121.04 60.68 A 22 22 0 0 0 149.31 56.46"/><path class="dg-red" d="M 74.00 183.98 A 30 30 0 0 0 59.90 158.53"/><text class="dg-label-red" x="138.61" y="87.58" text-anchor="middle">81°</text><text class="dg-label-red" x="89.48" y="164.77" text-anchor="middle">58°</text><text class="dg-label" x="27.38" y="196.90" text-anchor="middle">H</text><text class="dg-label" x="313.03" y="195.80" text-anchor="middle">K</text><text class="dg-label" x="128.13" y="30.61" text-anchor="middle">G</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Read the givens</p><h3>Two angles are given</h3><p class="slide-math">m∠G = 81°, m∠H = 58°</p><p>The question asks for the sides from longest to shortest. You need all three angles first.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 220" role="img" aria-labelledby="t2s2-t" aria-describedby="t2s2-d"><title id="t2s2-t">Finding the third angle</title><desc id="t2s2-d">The 81 degree and 58 degree angles are red. The angle at K now has a blue arc labeled 41 degrees.</desc><path class="dg-line" d="M 44.00 183.98 L 296.00 183.98 L 132.70 42.02 Z"/><path class="dg-red" d="M 121.04 60.68 A 22 22 0 0 0 149.31 56.46"/><path class="dg-red" d="M 74.00 183.98 A 30 30 0 0 0 59.90 158.53"/><text class="dg-label-red" x="138.61" y="87.58" text-anchor="middle">81°</text><text class="dg-label-red" x="89.48" y="164.77" text-anchor="middle">58°</text><path class="dg-blue" d="M 262.00 183.98 A 34 34 0 0 1 270.34 161.67"/><text class="dg-label-blue" x="241.67" y="169.66" text-anchor="middle">41°</text><text class="dg-label" x="27.38" y="196.90" text-anchor="middle">H</text><text class="dg-label" x="313.03" y="195.80" text-anchor="middle">K</text><text class="dg-label" x="128.13" y="30.61" text-anchor="middle">G</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Angle sum</p><h3>Find the missing angle</h3><p class="slide-math">m∠K = 180° − 81° − 58° = 41°</p><p>The three angles of a triangle add to 180°. Subtract the two you know.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 220" role="img" aria-labelledby="t2s3-t" aria-describedby="t2s3-d"><title id="t2s3-t">All three angles ordered</title><desc id="t2s3-d">All three angles have blue arcs: 81 degrees at G, 58 degrees at H and 41 degrees at K.</desc><path class="dg-line" d="M 44.00 183.98 L 296.00 183.98 L 132.70 42.02 Z"/><path class="dg-blue" d="M 121.04 60.68 A 22 22 0 0 0 149.31 56.46"/><path class="dg-blue" d="M 74.00 183.98 A 30 30 0 0 0 59.90 158.53"/><path class="dg-blue" d="M 262.00 183.98 A 34 34 0 0 1 270.34 161.67"/><text class="dg-label-blue" x="138.61" y="87.58" text-anchor="middle">81°</text><text class="dg-label-blue" x="89.48" y="164.77" text-anchor="middle">58°</text><text class="dg-label-blue" x="241.67" y="169.66" text-anchor="middle">41°</text><text class="dg-label" x="27.38" y="196.90" text-anchor="middle">H</text><text class="dg-label" x="313.03" y="195.80" text-anchor="middle">K</text><text class="dg-label" x="128.13" y="30.61" text-anchor="middle">G</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Order the angles</p><h3>Put the angles in order</h3><p class="slide-math">∠G > ∠H > ∠K</p><p>Here the angle you found is the smallest. A found angle can land anywhere in the order, so always compare all three.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 220" role="img" aria-labelledby="t2s4-t" aria-describedby="t2s4-d"><title id="t2s4-t">Across from the largest angle</title><desc id="t2s4-d">The angle at G is red. Side HK, the side that does not touch G, is blue.</desc><path class="dg-line" d="M 44.00 183.98 L 296.00 183.98 L 132.70 42.02 Z"/><path class="dg-red" d="M 121.04 60.68 A 22 22 0 0 0 149.31 56.46"/><text class="dg-label-red" x="138.61" y="87.58" text-anchor="middle">81°</text><path class="dg-blue" d="M 44.00 183.98 L 296.00 183.98"/><text class="dg-label" x="27.38" y="196.90" text-anchor="middle">H</text><text class="dg-label" x="313.03" y="195.80" text-anchor="middle">K</text><text class="dg-label" x="128.13" y="30.61" text-anchor="middle">G</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Largest angle</p><h3>The longest side is across from the largest angle</h3><p class="slide-math">∠G largest → HK longest</p><p>HK is the one side that does not touch G.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 220" role="img" aria-labelledby="t2s5-t" aria-describedby="t2s5-d"><title id="t2s5-t">Across from the smallest angle</title><desc id="t2s5-d">The angle at K is red. Side GH, the side that does not touch K, is blue.</desc><path class="dg-line" d="M 44.00 183.98 L 296.00 183.98 L 132.70 42.02 Z"/><path class="dg-red" d="M 262.00 183.98 A 34 34 0 0 1 270.34 161.67"/><text class="dg-label-red" x="241.67" y="169.66" text-anchor="middle">41°</text><path class="dg-blue" d="M 44.00 183.98 L 132.70 42.02"/><text class="dg-label" x="27.38" y="196.90" text-anchor="middle">H</text><text class="dg-label" x="313.03" y="195.80" text-anchor="middle">K</text><text class="dg-label" x="128.13" y="30.61" text-anchor="middle">G</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Smallest angle</p><h3>The shortest side is across from the smallest angle</h3><p class="slide-math">∠K smallest → GH shortest</p><p>GH does not touch K. That leaves GK, across from the 58° angle, in the middle.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 220" role="img" aria-labelledby="t2s6-t" aria-describedby="t2s6-d"><title id="t2s6-t">All three sides ordered</title><desc id="t2s6-d">Sides HK, GK and GH are blue and labeled 1st, 2nd and 3rd from longest to shortest.</desc><path class="dg-line" d="M 44.00 183.98 L 296.00 183.98 L 132.70 42.02 Z"/><path class="dg-blue" d="M 44.00 183.98 L 296.00 183.98"/><path class="dg-blue" d="M 296.00 183.98 L 132.70 42.02"/><path class="dg-blue" d="M 44.00 183.98 L 132.70 42.02"/><text class="dg-label-blue" x="170.00" y="207.98" text-anchor="middle">1st</text><text class="dg-label-blue" x="227.47" y="103.91" text-anchor="middle">2nd</text><text class="dg-label-blue" x="71.39" y="108.40" text-anchor="middle">3rd</text><text class="dg-label" x="27.38" y="196.90" text-anchor="middle">H</text><text class="dg-label" x="313.03" y="195.80" text-anchor="middle">K</text><text class="dg-label" x="128.13" y="30.61" text-anchor="middle">G</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Answer</p><h3>Write the sides in the order asked</h3><p class="slide-math">HK, GK, GH</p><p>Longest to shortest is HK, GK, GH. Each side is named by the two corners it touches.</p></div>
+          </li>
+        </ol>
+        <div class="deck-controls" data-deck-controls hidden>
+          <button type="button" class="secondary" data-deck-prev><span aria-hidden="true">←</span> Back</button>
+          <p class="deck-count" data-deck-count aria-live="polite"></p>
+          <button type="button" data-deck-next>Next step <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="deck-dots" data-deck-dots hidden></div>
+        <p class="deck-hint" data-deck-hint hidden>Tip: the arrow keys also move through the steps.</p>
+      </div>
+      <div class="steps-block">
+        <h3>The steps</h3>
+        <ol class="steps">
+          <li><p class="step-do">Find the missing angle with the angle sum.</p><p class="step-math">m∠K = 180° − 81° − 58° = 41°</p><details class="why"><summary>Why?</summary><p>The <a href="#term-angle-sum">angle sum</a> of every triangle is 180°. You need all three angles to know which is smallest and which is largest.</p></details></li>
+          <li><p class="step-do">Order all three angles.</p><p class="step-math">∠G > ∠H > ∠K</p><details class="why"><summary>Why?</summary><p>The found angle can be the largest, the smallest or in between. Compare all three every time.</p></details></li>
+          <li><p class="step-do">Go across from each angle to its side.</p><p class="step-math">∠G → HK, ∠H → GK, ∠K → GH</p><details class="why"><summary>Why?</summary><p>By the converse of the angle–side rule, the side opposite the larger angle is longer. A side is named by the two vertices it touches, which are the two that are not the angle.</p></details></li>
+          <li><p class="step-do">Write the sides in the order asked.</p><p class="step-math">longest to shortest: HK, GK, GH</p><details class="why"><summary>Why?</summary><p>The sides keep the same order as their opposite angles. Reverse the list only if the question asks for shortest first.</p></details></li>
+        </ol>
+      </div>
+      <article class="task" aria-labelledby="t2try-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="t2try-title">Longest and shortest side</h3>
+        <div class="task-split">
+          <figure><svg viewBox="0 0 340 230" role="img" aria-labelledby="t2try-t" aria-describedby="t2try-d"><title id="t2try-t">Triangle XYZ with two angle measures</title><desc id="t2try-d">Triangle XYZ with X at the bottom and side YZ across the top. The angle at Y is 63 degrees and the angle at Z is 52 degrees. The angle at X is not marked.</desc><path class="dg-line" d="M 191.20 190.00 L 270.68 34.00 L 69.32 34.00 Z"/><text class="dg-label" x="193.62" y="213.84" text-anchor="middle">X</text><text class="dg-label" x="286.42" y="31.26" text-anchor="middle">Y</text><text class="dg-label" x="53.11" y="32.18" text-anchor="middle">Z</text><path class="dg-red" d="M 257.06 60.73 A 30 30 0 0 1 240.68 34.00"/><path class="dg-red" d="M 87.79 57.64 A 30 30 0 0 0 99.32 34.00"/><text class="dg-label-red" x="226.35" y="67.17" text-anchor="middle">63°</text><text class="dg-label-red" x="116.05" y="62.80" text-anchor="middle">52°</text></svg><figcaption>Triangle XYZ with X at the bottom. m∠Y = 63° and m∠Z = 52°. The angle at X is not marked.</figcaption></figure>
+          <div>
+            <p>In △XYZ, m∠Y = 63° and m∠Z = 52°. Which side is the longest? Which is the shortest? Two sides look almost the same length, so use the numbers, not your eyes.</p>
+            <div class="blank" aria-hidden="true"></div>
+            <details class="hint"><summary>Hint · One angle is missing</summary><p>Find m∠X first. Then decide which of the three angles is largest.</p></details>
+            <details class="comparison"><summary>Compare your reasoning</summary><p>m∠X = 180° − 63° − 52° = 65°. So ∠X is largest, ∠Y is next and ∠Z is smallest. The side opposite ∠X is <strong>YZ, the longest</strong>. The side opposite ∠Z is <strong>XY, the shortest</strong>. XZ, opposite the 63° angle, is just a little shorter than YZ, which is why they look alike. If you picked XZ as longest, you skipped the missing angle.</p></details>
+          </div>
+        </div>
+      </article>
+      <p class="watch-link">Watch: <a href="../videos/index.html#v-angle-side-order">Biggest angle, longest side</a></p>
+    </section>
+
+    <section class="worked" id="can-it-be" aria-labelledby="t3-title">
+      <header class="worked-head">
+        <p class="eyebrow">Problem type 3</p>
+        <h2 id="t3-title">Can three lengths make a triangle?</h2>
+        <p class="worked-goal">Use this when you are given three lengths and asked yes or no.</p>
+      </header>
+      <p class="rule"><strong>Triangle Inequality Theorem</strong> The sum of the lengths of any two sides of a triangle is greater than the length of the third side.</p>
+      <div class="deck" data-deck aria-roledescription="slideshow" aria-labelledby="t3-title">
+        <ol class="deck-slides">
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 210" role="img" aria-labelledby="t3s1-t" aria-describedby="t3s1-d"><title id="t3s1-t">Three lengths as sticks</title><desc id="t3s1-d">Three horizontal sticks drawn to scale: 5 centimeters, 9 centimeters and 15 centimeters, shortest at the top.</desc><path class="dg-red" d="M 42.00 50.00 L 127.00 50.00"/><text class="dg-small" x="84.50" y="42.00" text-anchor="middle">5</text><path class="dg-red" d="M 42.00 105.00 L 195.00 105.00"/><text class="dg-small" x="118.50" y="97.00" text-anchor="middle">9</text><path class="dg-red" d="M 42.00 160.00 L 297.00 160.00"/><text class="dg-small" x="169.50" y="152.00" text-anchor="middle">15</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Read the givens</p><h3>Put the lengths in order</h3><p class="slide-math">5 cm, 9 cm, 15 cm</p><p>Can a triangle have sides 5 cm, 9 cm and 15 cm? Sort them first so the longest is easy to spot.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 210" role="img" aria-labelledby="t3s2-t" aria-describedby="t3s2-d"><title id="t3s2-t">The two short sticks end to end</title><desc id="t3s2-d">The 5 and 9 sticks are placed end to end in red, making 14. Below them the 15 stick is blue and sticks out 1 past the red pair.</desc><path class="dg-red" d="M 42.00 80.00 L 127.00 80.00"/><path class="dg-red" d="M 130.00 80.00 L 280.00 80.00"/><text class="dg-small" x="84.50" y="68.00" text-anchor="middle">5</text><text class="dg-small" x="203.50" y="68.00" text-anchor="middle">9</text><path class="dg-blue" d="M 42.00 140.00 L 297.00 140.00"/><text class="dg-label-blue" x="169.50" y="132.00" text-anchor="middle">15</text><path class="dg-thin" d="M 280.00 92 L 280.00 128"/><text class="dg-small" x="288.50" y="182.00" text-anchor="middle">1 short</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Add</p><h3>Add the two shorter lengths</h3><p class="slide-math">5 + 9 = 14</p><p>Line up the two shorter sticks end to end. Together they make 14 cm.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 210" role="img" aria-labelledby="t3s3-t" aria-describedby="t3s3-d"><title id="t3s3-t">The short sides cannot meet</title><desc id="t3s3-d">A 15 centimeter base. A 5 centimeter side swings from the left end and a 9 centimeter side swings from the right end; dashed quarter circles show how far each can reach, and they do not touch. Even laid flat on the base, the two sides leave a blue gap of 1 centimeter.</desc><path class="dg-line" d="M 65.00 150.00 L 275.00 150.00"/><path class="dg-faint" d="M 135.00 150.00 A 70 70 0 0 0 65.00 80.00"/><path class="dg-faint" d="M 149.00 150.00 A 126 126 0 0 1 275.00 24.00"/><path class="dg-red" d="M 65.00 146.00 L 135.00 146.00"/><path class="dg-red" d="M 149.00 146.00 L 275.00 146.00"/><path class="dg-blue" d="M 135.00 162.00 L 149.00 162.00"/><text class="dg-label-blue" x="142.00" y="186.00" text-anchor="middle">gap 1</text><text class="dg-small" x="100.00" y="134.00" text-anchor="middle">5</text><text class="dg-small" x="212.00" y="134.00" text-anchor="middle">9</text><text class="dg-small" x="255.00" y="188.00" text-anchor="middle">15</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Compare</p><h3>Compare with the longest side</h3><p class="slide-math">14 &lt; 15</p><p>Swing the 5 cm and 9 cm sides from the ends of the 15 cm side. Their reach never meets: even flat, they leave a 1 cm gap.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 210" role="img" aria-labelledby="t3s4-t" aria-describedby="t3s4-d"><title id="t3s4-t">No triangle</title><desc id="t3s4-d">The same 15 centimeter base with the 5 and 9 centimeter sides lying flat and a 1 centimeter gap between them, labeled no triangle.</desc><path class="dg-line" d="M 65.00 150.00 L 275.00 150.00"/><path class="dg-red" d="M 65.00 146.00 L 135.00 146.00"/><path class="dg-red" d="M 149.00 146.00 L 275.00 146.00"/><path class="dg-blue" d="M 135.00 162.00 L 149.00 162.00"/><text class="dg-label-blue" x="170.00" y="86.00" text-anchor="middle">no triangle</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Conclude</p><h3>Answer the question</h3><p class="slide-math">5 + 9 &lt; 15 → no</p><p>The two shorter sides must add to <em>more</em> than the longest side. 14 is less than 15, so no triangle has these sides.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 210" role="img" aria-labelledby="t3s5-t" aria-describedby="t3s5-d"><title id="t3s5-t">When the sum equals the longest side</title><desc id="t3s5-d">A 15 centimeter base with a 5 centimeter and a 10 centimeter side lying flat on it. They meet exactly at one point on the base, so the shape is flat, labeled flat, not a triangle.</desc><path class="dg-line" d="M 65.00 150.00 L 275.00 150.00"/><path class="dg-red" d="M 65.00 146.00 L 135.00 146.00"/><path class="dg-red" d="M 135.00 146.00 L 275.00 146.00"/><circle class="dg-dot" cx="135.00" cy="146" r="5"/><text class="dg-small" x="100.00" y="134.00" text-anchor="middle">5</text><text class="dg-small" x="205.00" y="134.00" text-anchor="middle">10</text><text class="dg-label-blue" x="170.00" y="86.00" text-anchor="middle">flat, not a triangle</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Watch the edge case</p><h3>Equal is not enough</h3><p class="slide-math">5 + 10 = 15 → no</p><p>If the two shorter sides add to exactly the longest, they meet only by lying flat. That is a segment, not a triangle.</p></div>
+          </li>
+        </ol>
+        <div class="deck-controls" data-deck-controls hidden>
+          <button type="button" class="secondary" data-deck-prev><span aria-hidden="true">←</span> Back</button>
+          <p class="deck-count" data-deck-count aria-live="polite"></p>
+          <button type="button" data-deck-next>Next step <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="deck-dots" data-deck-dots hidden></div>
+        <p class="deck-hint" data-deck-hint hidden>Tip: the arrow keys also move through the steps.</p>
+      </div>
+      <div class="steps-block">
+        <h3>The steps</h3>
+        <ol class="steps">
+          <li><p class="step-do">Put the three lengths in order.</p><p class="step-math">5, 9, 15</p><details class="why"><summary>Why?</summary><p>Sorting shows you the longest side, which is the only one you need to test against.</p></details></li>
+          <li><p class="step-do">Add the two shorter lengths.</p><p class="step-math">5 + 9 = 14</p><details class="why"><summary>Why?</summary><p>If the two shortest add to more than the longest, the other two sums are automatically big enough: each of them already includes the longest side.</p></details></li>
+          <li><p class="step-do">Compare the sum with the longest length.</p><p class="step-math">14 &lt; 15</p><details class="why"><summary>Why?</summary><p>The <a href="#term-triangle-inequality">triangle inequality</a> needs the sum to be strictly greater. Less than or equal means the sides cannot close up.</p></details></li>
+          <li><p class="step-do">Answer yes or no, and give the comparison as your reason.</p><p class="step-math">no, because 5 + 9 is not greater than 15</p><details class="why"><summary>Why?</summary><p>A yes or no with no reason does not show the test. The one comparison is the whole reason.</p></details></li>
+        </ol>
+      </div>
+      <article class="task" aria-labelledby="t3try-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="t3try-title">Yes or no?</h3>
+        <p>For each set, decide whether a triangle can have these side lengths. Write the comparison you used.</p>
+        <ol class="practice-list" type="a">
+          <li><p class="statement">6 in, 10 in, 15 in</p><div class="blank" aria-hidden="true"></div></li>
+          <li><p class="statement">3 m, 9 m, 12 m</p><div class="blank" aria-hidden="true"></div></li>
+          <li><p class="statement">2.5 ft, 3 ft, 5 ft</p><div class="blank" aria-hidden="true"></div></li>
+        </ol>
+        <div class="check-box" data-choice-check>
+          <fieldset disabled>
+            <legend>Check set b only: 3 m, 9 m, 12 m</legend>
+            <label><input type="radio" name="t3b" value="yes" data-message="3 + 9 is exactly 12, not more. Equal sides lie flat in a line. Look at the last slide again, then revise."> Yes, it is a triangle</label>
+            <label><input type="radio" name="t3b" value="no" data-message="Right: 3 + 9 = 12 is not greater than 12, so the sides lie flat. Now check sets a and c with the comparison below."> No, it is not a triangle</label>
+            <div class="check-actions"><button type="button" data-check>Check set b</button><button type="button" class="secondary" data-reset>Reset</button></div>
+          </fieldset>
+          <p class="check-feedback" role="status"></p>
+          <noscript><p>Use the written comparison to check your reasoning.</p></noscript>
+        </div>
+        <details class="comparison"><summary>Compare all three</summary><p>a. 6 + 10 = 16 and 16 > 15, so <strong>yes</strong>. b. 3 + 9 = 12, which equals 12 and is not greater, so <strong>no</strong>: the sides would lie flat. c. 2.5 + 3 = 5.5 and 5.5 > 5, so <strong>yes</strong>. If you added the two longest sides, retry: that sum is always big enough and tests nothing.</p></details>
+      </article>
+      <p class="watch-link">Watch: <a href="../videos/index.html#v-triangle-inequality">The triangle inequality</a></p>
+    </section>
+
+    <section class="worked" id="third-side" aria-labelledby="t4-title">
+      <header class="worked-head">
+        <p class="eyebrow">Problem type 4</p>
+        <h2 id="t4-title">Two sides known → range for the third</h2>
+        <p class="worked-goal">Use this when two side lengths are given and the third can be anything that still makes a triangle.</p>
+      </header>
+      <div class="deck" data-deck aria-roledescription="slideshow" aria-labelledby="t4-title">
+        <ol class="deck-slides">
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 210" role="img" aria-labelledby="t4s1-t" aria-describedby="t4s1-d"><title id="t4s1-t">Two sides joined at a hinge</title><desc id="t4s1-d">A 16 unit side lies flat. A 9 unit side is joined to its left end at a hinge, opening at 60 degrees. The third side, x, joins their free ends and is drawn dashed.</desc><path class="dg-red" d="M 135.00 160.00 L 303.00 160.00"/><path class="dg-red" d="M 135.00 160.00 L 182.25 78.16"/><path class="dg-faint" d="M 182.25 78.16 L 303.00 160.00"/><path class="dg-thin" d="M 153.00 160.00 A 18 18 0 0 0 144.00 144.41"/><circle class="dg-dot" cx="135.00" cy="160.00" r="4"/><text class="dg-small" x="219.00" y="188.00" text-anchor="middle">16</text><text class="dg-small" x="146.63" y="111.08" text-anchor="middle">9</text><text class="dg-label" x="254.63" y="113.08" text-anchor="middle">x</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Read the givens</p><h3>Two sides are fixed; the third can change</h3><p class="slide-math">sides 9 and 16, third side x</p><p>Picture the two known sides joined by a hinge. As the hinge opens or closes, the third side x changes length.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 210" role="img" aria-labelledby="t4s2-t" aria-describedby="t4s2-d"><title id="t4s2-t">Hinge nearly closed</title><desc id="t4s2-d">The hinge is nearly closed, at 15 degrees. The 9 unit side lies close to the 16 unit side, and the third side x, in blue, is only a little longer than 7.</desc><path class="dg-red" d="M 135.00 160.00 L 303.00 160.00"/><path class="dg-red" d="M 135.00 160.00 L 226.28 135.54"/><path class="dg-blue" d="M 226.28 135.54 L 303.00 160.00"/><path class="dg-thin" d="M 153.00 160.00 A 18 18 0 0 0 152.39 155.34"/><circle class="dg-dot" cx="135.00" cy="160.00" r="4"/><text class="dg-small" x="219.00" y="188.00" text-anchor="middle">16</text><text class="dg-small" x="168.64" y="139.77" text-anchor="middle">9</text><text class="dg-label-blue" x="290.00" y="106.00" text-anchor="end">x a bit over 7</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Close the hinge</p><h3>The low end is the difference</h3><p class="slide-math">x > 16 − 9 = 7</p><p>Fold the 9 side down onto the 16 side. The gap left over gets close to 16 − 9 = 7, but stays above it while there is still a triangle.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 210" role="img" aria-labelledby="t4s3-t" aria-describedby="t4s3-d"><title id="t4s3-t">Hinge nearly flat open</title><desc id="t4s3-d">The hinge is opened wide, to 165 degrees. The 9 unit side points back to the left, and the third side x, in blue, is nearly 25.</desc><path class="dg-red" d="M 135.00 160.00 L 303.00 160.00"/><path class="dg-red" d="M 135.00 160.00 L 43.72 135.54"/><path class="dg-blue" d="M 43.72 135.54 L 303.00 160.00"/><path class="dg-thin" d="M 153.00 160.00 A 18 18 0 0 0 117.61 155.34"/><circle class="dg-dot" cx="135.00" cy="160.00" r="4"/><text class="dg-small" x="219.00" y="188.00" text-anchor="middle">16</text><text class="dg-small" x="89.36" y="171.77" text-anchor="middle">9</text><text class="dg-label-blue" x="200.00" y="118.00" text-anchor="middle">x nearly 25</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Open the hinge</p><h3>The high end is the sum</h3><p class="slide-math">x &lt; 16 + 9 = 25</p><p>Open the hinge almost flat. x grows toward 16 + 9 = 25, but stays below it.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 210" role="img" aria-labelledby="t4s4-t" aria-describedby="t4s4-d"><title id="t4s4-t">The two flat cases</title><desc id="t4s4-d">Two flat pictures. Top: the 9 side folded back onto the 16 side, leaving 7: a segment, not a triangle. Bottom: the 9 side straight out from the 16 side, making 25: also flat.</desc><path class="dg-faint" d="M 40.00 70.00 L 208.00 70.00"/><path class="dg-faint" d="M 40.00 64.00 L 134.50 64.00"/><path class="dg-blue" d="M 134.50 80.00 L 208.00 80.00"/><text class="dg-label-blue" x="171.25" y="104.00" text-anchor="middle">7: flat</text><path class="dg-faint" d="M 32.00 150.00 L 126.50 150.00"/><path class="dg-faint" d="M 126.50 150.00 L 294.50 150.00"/><path class="dg-blue" d="M 32.00 162.00 L 294.50 162.00"/><text class="dg-label-blue" x="170.00" y="190.00" text-anchor="middle">25: flat</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Check the ends</p><h3>Leave out both ends</h3><p class="slide-math">x ≠ 7 and x ≠ 25</p><p>At exactly 7 or 25 the sides lie flat in a line. That is not a triangle, so both ends are left out.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 210" role="img" aria-labelledby="t4s5-t" aria-describedby="t4s5-d"><title id="t4s5-t">The range on a number line</title><desc id="t4s5-d">A number line from 0 to 30. Open circles at 7 and 25 with the blue stretch between them shaded.</desc><path class="dg-thin" d="M 30.00 120.00 L 309.90 120.00"/><path class="dg-thin" d="M 30.00 114.00 L 30.00 126.00"/><text class="dg-small" x="30.00" y="152.00" text-anchor="middle">0</text><path class="dg-thin" d="M 76.65 114.00 L 76.65 126.00"/><text class="dg-small" x="76.65" y="152.00" text-anchor="middle">5</text><path class="dg-thin" d="M 123.30 114.00 L 123.30 126.00"/><text class="dg-small" x="123.30" y="152.00" text-anchor="middle">10</text><path class="dg-thin" d="M 169.95 114.00 L 169.95 126.00"/><text class="dg-small" x="169.95" y="152.00" text-anchor="middle">15</text><path class="dg-thin" d="M 216.60 114.00 L 216.60 126.00"/><text class="dg-small" x="216.60" y="152.00" text-anchor="middle">20</text><path class="dg-thin" d="M 263.25 114.00 L 263.25 126.00"/><text class="dg-small" x="263.25" y="152.00" text-anchor="middle">25</text><path class="dg-thin" d="M 309.90 114.00 L 309.90 126.00"/><text class="dg-small" x="309.90" y="152.00" text-anchor="middle">30</text><path class="dg-blue" d="M 95.31 120.00 L 263.25 120.00"/><circle cx="95.31" cy="120" r="7" fill="#fffdf8" stroke="#2f5fd0" stroke-width="3"/><circle cx="263.25" cy="120" r="7" fill="#fffdf8" stroke="#2f5fd0" stroke-width="3"/><text class="dg-label-blue" x="95.31" y="98.00" text-anchor="middle">7</text><text class="dg-label-blue" x="263.25" y="98.00" text-anchor="middle">25</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Answer</p><h3>Write the range</h3><p class="slide-math">7 &lt; x &lt; 25</p><p>Open circles show that 7 and 25 are not allowed. Every length strictly between them works.</p></div>
+          </li>
+        </ol>
+        <div class="deck-controls" data-deck-controls hidden>
+          <button type="button" class="secondary" data-deck-prev><span aria-hidden="true">←</span> Back</button>
+          <p class="deck-count" data-deck-count aria-live="polite"></p>
+          <button type="button" data-deck-next>Next step <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="deck-dots" data-deck-dots hidden></div>
+        <p class="deck-hint" data-deck-hint hidden>Tip: the arrow keys also move through the steps.</p>
+      </div>
+      <div class="steps-block">
+        <h3>The steps</h3>
+        <ol class="steps">
+          <li><p class="step-do">Subtract to get the low end.</p><p class="step-math">16 − 9 = 7</p><details class="why"><summary>Why?</summary><p>If x were 7 or less, 9 + x would not be greater than 16, which breaks the <a href="#term-triangle-inequality">triangle inequality</a>.</p></details></li>
+          <li><p class="step-do">Add to get the high end.</p><p class="step-math">16 + 9 = 25</p><details class="why"><summary>Why?</summary><p>If x were 25 or more, 9 + 16 would not be greater than x.</p></details></li>
+          <li><p class="step-do">Use "less than" on both ends, not "less than or equal".</p><p class="step-math">7 &lt; x &lt; 25</p><details class="why"><summary>Why?</summary><p>At exactly the difference or the sum, the three sides lie flat. A <a href="#term-compound">compound inequality</a> with &lt; on both ends leaves those two values out.</p></details></li>
+          <li><p class="step-do">Test one value inside and one outside.</p><p class="step-math">x = 10 works: 9 + 10 > 16; x = 6 fails: 9 + 6 &lt; 16</p><details class="why"><summary>Why?</summary><p>Checking a value on each side of an end catches a subtraction done backwards or a sign written the wrong way.</p></details></li>
+        </ol>
+      </div>
+      <article class="task" aria-labelledby="t4try-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="t4try-title">Whole-number lengths</h3>
+        <p>Two sides of a triangular garden bed are 12 m and 5 m. The third side must be a whole number of meters. What is the smallest it can be? What is the largest?</p>
+        <div class="blank" aria-hidden="true"></div>
+        <details class="hint"><summary>Hint · Find the range first</summary><p>Write the range as difference &lt; x &lt; sum. Then find the whole numbers strictly inside it.</p></details>
+        <form class="practice" data-practice data-expected="8"
+          data-hint="Write the range first: 12 − 5 &lt; x &lt; 12 + 5. Then find the smallest whole number inside it. Try again."
+          data-mistakes='{"7":"7 is exactly 12 − 5. With x = 7, 5 + 7 equals 12, so the sides lie flat. Go one step inside the range, then retry.","17":"17 is the sum, the high end, and is not allowed. This box asks for the smallest whole-number length.","6":"6 is below the range: 5 + 6 = 11 is less than 12. Retry."}'
+          data-success="That fits. Now find the largest whole-number length, and say why the sum itself is left out.">
+          <label for="t4-smallest">Smallest whole-number length, in meters</label>
+          <input id="t4-smallest" type="number" min="0" step="1" required>
+          <button type="submit" disabled>Check this new example</button>
+          <p data-feedback role="status" aria-live="polite"></p>
+        </form>
+        <details class="comparison"><summary>Compare your reasoning, including without scripts</summary><p>The range is 12 − 5 &lt; x &lt; 12 + 5, so 7 &lt; x &lt; 17. The smallest whole number inside is <strong>8 m</strong> and the largest is <strong>16 m</strong>. 7 and 17 are left out because the sides would lie flat. Retry: sides of 20 cm and 6 cm. How many whole-number lengths are possible? Predict before you open the next comparison.</p><details><summary>Compare the retry</summary><p>14 &lt; x &lt; 26, so x can be 15, 16, … , 25. That is 11 whole numbers.</p></details></details>
+      </article>
+      <p class="watch-link">Watch: <a href="../videos/index.html#v-triangle-inequality">The triangle inequality</a></p>
+    </section>
+
+    <section class="worked" id="hinge" aria-labelledby="t5-title">
+      <header class="worked-head">
+        <p class="eyebrow">Problem type 5</p>
+        <h2 id="t5-title">The Hinge Theorem → a range for a length</h2>
+        <p class="worked-goal">Use this when two triangles have two pairs of congruent sides but different angles between them.</p>
+      </header>
+      <p class="rule"><strong>Hinge Theorem</strong> If two sides of one triangle are <a href="#term-congruent">congruent</a> to two sides of another triangle, and the <a href="#term-included">included angle</a> of the first is larger, then the third side of the first is longer. <strong>Converse of the Hinge Theorem</strong> With the same two pairs of congruent sides, if the third side of the first is longer, then its included angle is larger.</p>
+      <div class="deck" data-deck aria-roledescription="slideshow" aria-labelledby="t5-title">
+        <ol class="deck-slides">
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 350 240" role="img" aria-labelledby="t5s1-t" aria-describedby="t5s1-d"><title id="t5s1-t">Isosceles triangle PWY split by PQ</title><desc id="t5s1-d">Triangle PWY with P at the top. PW and PY each have one red tick. Point Q is on WY, and segment PQ splits the angle at P into 34 degrees on the W side and 50 degrees on the Y side. WY is 20.</desc><path class="dg-line" d="M 175.00 30.03 L 40.00 179.97"/><path class="dg-line" d="M 175.00 30.03 L 310.00 179.97"/><path class="dg-line" d="M 40.00 179.97 L 310.00 179.97"/><path class="dg-line" d="M 175.00 30.03 L 153.93 179.97"/><path class="dg-tick-red" d="M 102.30 100.32 L 112.70 109.68"/><path class="dg-tick-red" d="M 237.30 109.68 L 247.70 100.32"/><path class="dg-red" d="M 152.25 55.30 A 34 34 0 0 0 170.27 63.70"/><path class="dg-red" d="M 168.88 73.61 A 44 44 0 0 0 204.44 62.73"/><text class="dg-label-red" x="139.50" y="112.16" text-anchor="middle">34°</text><text class="dg-label-red" x="197.22" y="108.71" text-anchor="middle">50°</text><text class="dg-small" x="215.00" y="229.97" text-anchor="middle">WY = 20</text><text class="dg-label" x="175.00" y="18.03" text-anchor="middle">P</text><text class="dg-label" x="24.00" y="191.97" text-anchor="middle">W</text><text class="dg-label" x="326.00" y="191.97" text-anchor="middle">Y</text><text class="dg-label" x="153.93" y="209.97" text-anchor="middle">Q</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Read the givens</p><h3>Read the marks and numbers</h3><p class="slide-math">PW ≅ PY, m∠WPQ = 34°, m∠QPY = 50°, WY = 20</p><p>The question: what is the range of possible lengths of QY?</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 350 240" role="img" aria-labelledby="t5s2-t" aria-describedby="t5s2-d"><title id="t5s2-t">Two triangles with two matching sides</title><desc id="t5s2-d">The same figure. PW and PY are red with ticks, and the shared segment PQ is red. Triangle WPQ and triangle YPQ are shaded.</desc><path class="dg-fill" d="M 175.00 30.03 L 40.00 179.97 L 310.00 179.97 Z"/><path class="dg-line" d="M 175.00 30.03 L 40.00 179.97"/><path class="dg-line" d="M 175.00 30.03 L 310.00 179.97"/><path class="dg-line" d="M 40.00 179.97 L 310.00 179.97"/><path class="dg-line" d="M 175.00 30.03 L 153.93 179.97"/><path class="dg-red" d="M 175.00 30.03 L 40.00 179.97"/><path class="dg-red" d="M 175.00 30.03 L 310.00 179.97"/><path class="dg-red" d="M 175.00 30.03 L 153.93 179.97"/><path class="dg-tick-red" d="M 102.30 100.32 L 112.70 109.68"/><path class="dg-tick-red" d="M 237.30 109.68 L 247.70 100.32"/><text class="dg-label" x="175.00" y="18.03" text-anchor="middle">P</text><text class="dg-label" x="24.00" y="191.97" text-anchor="middle">W</text><text class="dg-label" x="326.00" y="191.97" text-anchor="middle">Y</text><text class="dg-label" x="153.93" y="209.97" text-anchor="middle">Q</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Find two triangles</p><h3>Two pairs of congruent sides</h3><p class="slide-math">PW ≅ PY and PQ ≅ PQ</p><p>△WPQ and △YPQ share PQ, and PW ≅ PY from the ticks. So two sides of one triangle match two sides of the other.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 350 240" role="img" aria-labelledby="t5s3-t" aria-describedby="t5s3-d"><title id="t5s3-t">Compare the included angles</title><desc id="t5s3-d">The 34 degree and 50 degree angles at P are red. QY, across from the 50 degree angle, is blue and longer than WQ.</desc><path class="dg-line" d="M 175.00 30.03 L 40.00 179.97"/><path class="dg-line" d="M 175.00 30.03 L 310.00 179.97"/><path class="dg-line" d="M 40.00 179.97 L 310.00 179.97"/><path class="dg-line" d="M 175.00 30.03 L 153.93 179.97"/><path class="dg-tick-red" d="M 102.30 100.32 L 112.70 109.68"/><path class="dg-tick-red" d="M 237.30 109.68 L 247.70 100.32"/><path class="dg-red" d="M 152.25 55.30 A 34 34 0 0 0 170.27 63.70"/><path class="dg-red" d="M 168.88 73.61 A 44 44 0 0 0 204.44 62.73"/><text class="dg-label-red" x="139.50" y="112.16" text-anchor="middle">34°</text><text class="dg-label-red" x="197.22" y="108.71" text-anchor="middle">50°</text><path class="dg-blue" d="M 153.93 179.97 L 310.00 179.97"/><text class="dg-label" x="175.00" y="18.03" text-anchor="middle">P</text><text class="dg-label" x="24.00" y="191.97" text-anchor="middle">W</text><text class="dg-label" x="326.00" y="191.97" text-anchor="middle">Y</text><text class="dg-label" x="153.93" y="209.97" text-anchor="middle">Q</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Use the Hinge Theorem</p><h3>The bigger angle has the longer side across from it</h3><p class="slide-math">50° > 34° → QY > WQ</p><p>The included angles are 50° and 34°. The side across from the bigger included angle, QY, is longer than WQ.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 350 240" role="img" aria-labelledby="t5s4-t" aria-describedby="t5s4-d"><title id="t5s4-t">Use the whole segment</title><desc id="t5s4-d">WY is split by Q into WQ and QY, which add to 20. QY is blue and labeled more than 10.</desc><path class="dg-line" d="M 175.00 30.03 L 40.00 179.97"/><path class="dg-line" d="M 175.00 30.03 L 310.00 179.97"/><path class="dg-line" d="M 40.00 179.97 L 310.00 179.97"/><path class="dg-line" d="M 175.00 30.03 L 153.93 179.97"/><path class="dg-tick-red" d="M 102.30 100.32 L 112.70 109.68"/><path class="dg-tick-red" d="M 237.30 109.68 L 247.70 100.32"/><path class="dg-red" d="M 40.00 179.97 L 310.00 179.97"/><path class="dg-blue" d="M 153.93 179.97 L 310.00 179.97"/><text class="dg-label-blue" x="231.96" y="229.97" text-anchor="middle">QY > 10</text><text class="dg-small" x="96.96" y="173.97" text-anchor="middle">WQ</text><text class="dg-label" x="175.00" y="18.03" text-anchor="middle">P</text><text class="dg-label" x="24.00" y="191.97" text-anchor="middle">W</text><text class="dg-label" x="326.00" y="191.97" text-anchor="middle">Y</text><text class="dg-label" x="153.93" y="209.97" text-anchor="middle">Q</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Low end</p><h3>More than half of 20</h3><p class="slide-math">WQ + QY = 20 and QY > WQ → QY > 10</p><p>If two parts add to 20 and QY is the bigger part, QY must be more than half of 20.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 350 240" role="img" aria-labelledby="t5s5-t" aria-describedby="t5s5-d"><title id="t5s5-t">A length is more than zero</title><desc id="t5s5-d">WQ is red and labeled more than 0. QY is blue and labeled less than 20.</desc><path class="dg-line" d="M 175.00 30.03 L 40.00 179.97"/><path class="dg-line" d="M 175.00 30.03 L 310.00 179.97"/><path class="dg-line" d="M 40.00 179.97 L 310.00 179.97"/><path class="dg-line" d="M 175.00 30.03 L 153.93 179.97"/><path class="dg-tick-red" d="M 102.30 100.32 L 112.70 109.68"/><path class="dg-tick-red" d="M 237.30 109.68 L 247.70 100.32"/><path class="dg-red" d="M 40.00 179.97 L 153.93 179.97"/><path class="dg-blue" d="M 153.93 179.97 L 310.00 179.97"/><text class="dg-label-red" x="96.96" y="173.97" text-anchor="middle">WQ > 0</text><text class="dg-label-blue" x="231.96" y="229.97" text-anchor="middle">QY &lt; 20</text><text class="dg-label" x="175.00" y="18.03" text-anchor="middle">P</text><text class="dg-label" x="24.00" y="191.97" text-anchor="middle">W</text><text class="dg-label" x="326.00" y="191.97" text-anchor="middle">Y</text><text class="dg-label" x="153.93" y="209.97" text-anchor="middle">Q</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">High end</p><h3>The other piece is not zero</h3><p class="slide-math">WQ > 0 → QY &lt; 20</p><p>Every segment has a positive length. WQ takes some of the 20, so QY is less than 20.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 350 240" role="img" aria-labelledby="t5s6-t" aria-describedby="t5s6-d"><title id="t5s6-t">The range for QY</title><desc id="t5s6-d">QY is blue and labeled 10 less than QY less than 20.</desc><path class="dg-line" d="M 175.00 30.03 L 40.00 179.97"/><path class="dg-line" d="M 175.00 30.03 L 310.00 179.97"/><path class="dg-line" d="M 40.00 179.97 L 310.00 179.97"/><path class="dg-line" d="M 175.00 30.03 L 153.93 179.97"/><path class="dg-tick-red" d="M 102.30 100.32 L 112.70 109.68"/><path class="dg-tick-red" d="M 237.30 109.68 L 247.70 100.32"/><path class="dg-blue" d="M 153.93 179.97 L 310.00 179.97"/><text class="dg-label-blue" x="175.00" y="229.97" text-anchor="middle">10 &lt; QY &lt; 20</text><text class="dg-label" x="175.00" y="18.03" text-anchor="middle">P</text><text class="dg-label" x="24.00" y="191.97" text-anchor="middle">W</text><text class="dg-label" x="326.00" y="191.97" text-anchor="middle">Y</text><text class="dg-label" x="153.93" y="209.97" text-anchor="middle">Q</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Answer</p><h3>Write the range</h3><p class="slide-math">10 &lt; QY &lt; 20</p><p>The Hinge Theorem gave the low end. The fact that WQ is a real length gave the high end.</p></div>
+          </li>
+        </ol>
+        <div class="deck-controls" data-deck-controls hidden>
+          <button type="button" class="secondary" data-deck-prev><span aria-hidden="true">←</span> Back</button>
+          <p class="deck-count" data-deck-count aria-live="polite"></p>
+          <button type="button" data-deck-next>Next step <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="deck-dots" data-deck-dots hidden></div>
+        <p class="deck-hint" data-deck-hint hidden>Tip: the arrow keys also move through the steps.</p>
+      </div>
+      <div class="steps-block">
+        <h3>The steps</h3>
+        <ol class="steps">
+          <li><p class="step-do">Find two triangles with two pairs of congruent sides.</p><p class="step-math">PW ≅ PY, PQ ≅ PQ</p><details class="why"><summary>Why?</summary><p>The <a href="#term-hinge">Hinge Theorem</a> needs two pairs. A segment shared by both triangles counts as one pair, since it is congruent to itself.</p></details></li>
+          <li><p class="step-do">Compare the included angles of those pairs.</p><p class="step-math">50° > 34°</p><details class="why"><summary>Why?</summary><p>Use the angle between the matching sides. Here both included angles are at P, one on each side of PQ.</p></details></li>
+          <li><p class="step-do">Say which third side is longer.</p><p class="step-math">QY > WQ</p><details class="why"><summary>Why?</summary><p>The side across from the larger included angle is the longer one. That gives one end of the range.</p></details></li>
+          <li><p class="step-do">Use whatever else limits the length for the other end.</p><p class="step-math">WQ + QY = 20, WQ > 0 → QY &lt; 20</p><details class="why"><summary>Why?</summary><p>Look for a whole segment it is part of, the triangle inequality, or simply that every length is greater than 0. When nothing else limits a length, its low end is 0.</p></details></li>
+          <li><p class="step-do">Write the range with &lt; on both ends.</p><p class="step-math">10 &lt; QY &lt; 20</p><details class="why"><summary>Why?</summary><p>Neither end can be reached: the included angles are different, so the two sides cannot be equal, and a piece of a segment can never be the whole segment.</p></details></li>
+        </ol>
+      </div>
+      <article class="task" aria-labelledby="t5try-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="t5try-title">Two separate triangles</h3>
+        <div class="task-split">
+          <figure><svg viewBox="0 0 360 220" role="img" aria-labelledby="t5try-t" aria-describedby="t5try-d"><title id="t5try-t">Two triangles with two matching sides</title><desc id="t5try-d">Triangle CDE on the left and triangle FGH on the right. CD and FG are each 8 with one tick. DE and GH are each 11 with two ticks. The angle at D is 85 degrees and the angle at G is 62 degrees. CE is 13. FH is not labeled.</desc><path class="dg-line" d="M 30.00 150.26 L 152.22 150.26 L 38.08 61.74 Z"/><path class="dg-line" d="M 207.78 150.26 L 330.00 150.26 L 249.51 71.78 Z"/><path class="dg-red" d="M 54.00 150.26 A 24 24 0 0 0 32.18 126.36"/><path class="dg-red" d="M 231.78 150.26 A 24 24 0 0 0 219.05 129.07"/><text class="dg-label-red" x="62.50" y="126.60" text-anchor="middle">85°</text><text class="dg-label-red" x="245.49" y="133.60" text-anchor="middle">62°</text><path class="dg-tick-red" d="M 41.01 106.64 L 27.07 105.36"/><path class="dg-tick-red" d="M 234.82 114.30 L 222.46 107.73"/><path class="dg-tick-red" d="M 88.11 157.26 L 88.11 143.26"/><path class="dg-tick-red" d="M 94.11 157.26 L 94.11 143.26"/><path class="dg-tick-red" d="M 265.89 157.26 L 265.89 143.26"/><path class="dg-tick-red" d="M 271.89 157.26 L 271.89 143.26"/><text class="dg-label" x="15.11" y="166.38" text-anchor="middle">D</text><text class="dg-label" x="169.08" y="162.57" text-anchor="middle">E</text><text class="dg-label" x="28.83" y="52.30" text-anchor="middle">C</text><text class="dg-label" x="191.54" y="164.03" text-anchor="middle">G</text><text class="dg-label" x="346.79" y="162.76" text-anchor="middle">H</text><text class="dg-label" x="245.19" y="60.30" text-anchor="middle">F</text><text class="dg-label" x="14.12" y="110.18" text-anchor="middle">8</text><text class="dg-label" x="91.11" y="178.26" text-anchor="middle">11</text><text class="dg-label" x="106.18" y="97.78" text-anchor="middle">13</text><text class="dg-label" x="210.98" y="107.63" text-anchor="middle">8</text><text class="dg-label" x="268.89" y="178.26" text-anchor="middle">11</text></svg><figcaption>Triangle CDE and triangle FGH. CD = FG = 8 and DE = GH = 11. m∠D = 85° and m∠G = 62°. CE = 13. FH is unknown. Drawn to scale, with measures rounded.</figcaption></figure>
+          <div>
+            <p>Give the range of possible lengths of FH. Name the theorem that gives each end.</p>
+            <div class="blank" aria-hidden="true"></div>
+            <details class="hint"><summary>Hint 1 · The high end</summary><p>Compare the included angles at D and G. Which third side is across from the smaller one?</p></details>
+            <details class="hint"><summary>Hint 2 · The low end</summary><p>These are two separate triangles, so FH is not part of a known segment. Use the triangle inequality with FG and GH in △FGH.</p></details>
+            <details class="comparison"><summary>Compare your reasoning</summary><p>CD ≅ FG and DE ≅ GH, so the Hinge Theorem applies. 62° &lt; 85°, so FH &lt; CE, which gives <strong>FH &lt; 13</strong>. In △FGH the triangle inequality gives FH &gt; 11 − 8 = 3. So <strong>3 &lt; FH &lt; 13</strong>. Notice that the triangle inequality alone would allow up to 19; the hinge cuts it to 13. If your low end was 0, that is true but not the tightest: here a better limit exists.</p></details>
+          </div>
+        </div>
+      </article>
+      <article class="task" aria-labelledby="t5b-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="t5b-title">When the low end is 0</h3>
+        <div class="task-split">
+          <figure><svg viewBox="0 0 320 190" role="img" aria-labelledby="t5b-t" aria-describedby="t5b-d"><title id="t5b-t">Two triangles whose matching sides are all equal</title><desc id="t5b-d">Triangle BCD on the left and triangle NPQ on the right. BC, BD, NP and NQ are each 6, each with one tick. The angle at B is 60 degrees and the angle at N is 35 degrees. CD is 6. PQ is not labeled.</desc><path class="dg-line" d="M 26.00 138.81 L 131.79 138.81 L 78.89 47.19 Z"/><path class="dg-line" d="M 188.21 138.81 L 294.00 138.81 L 274.87 78.13 Z"/><path class="dg-red" d="M 50.00 138.81 A 24 24 0 0 0 38.00 118.02"/><path class="dg-red" d="M 218.21 138.81 A 30 30 0 0 0 212.79 121.60"/><text class="dg-label-red" x="65.84" y="121.81" text-anchor="middle">60°</text><text class="dg-label-red" x="264.51" y="120.75" text-anchor="middle">35°</text><path class="dg-tick-red" d="M 78.89 145.81 L 78.89 131.81"/><path class="dg-tick-red" d="M 58.51 96.50 L 46.39 89.50"/><path class="dg-tick-red" d="M 241.11 145.81 L 241.11 131.81"/><path class="dg-tick-red" d="M 235.55 114.20 L 227.52 102.73"/><text class="dg-label" x="10.41" y="153.81" text-anchor="middle">B</text><text class="dg-label" x="147.38" y="153.81" text-anchor="middle">C</text><text class="dg-label" x="78.89" y="35.19" text-anchor="middle">D</text><text class="dg-label" x="171.04" y="150.22" text-anchor="middle">N</text><text class="dg-label" x="310.19" y="152.67" text-anchor="middle">P</text><text class="dg-label" x="283.62" y="68.40" text-anchor="middle">Q</text><text class="dg-label" x="78.89" y="164.81" text-anchor="middle">6</text><text class="dg-label" x="29.93" y="86.00" text-anchor="middle">6</text><text class="dg-label" x="126.13" y="87.00" text-anchor="middle">6</text><text class="dg-label" x="241.11" y="164.81" text-anchor="middle">6</text><text class="dg-label" x="216.63" y="93.17" text-anchor="middle">6</text></svg><figcaption>Triangle BCD and triangle NPQ. BC = BD = NP = NQ = 6. m∠B = 60° and m∠N = 35°. CD = 6. PQ is unknown. Drawn to scale.</figcaption></figure>
+          <div>
+            <p>Give the range of possible lengths of PQ. Say what gives each end.</p>
+            <div class="blank" aria-hidden="true"></div>
+            <details class="hint"><summary>Hint 1 · The high end</summary><p>Which pairs of sides are congruent? Compare the included angles at B and N.</p></details>
+            <details class="hint"><summary>Hint 2 · The low end</summary><p>Try the triangle inequality in △NPQ. What is the difference of its two known sides?</p></details>
+            <details class="comparison"><summary>Compare your reasoning</summary><p>BC ≅ NP and BD ≅ NQ, so the Hinge Theorem applies. 35° &lt; 60°, so PQ &lt; CD, which gives <strong>PQ &lt; 6</strong>. In △NPQ the triangle inequality gives PQ &gt; 6 − 6 = 0. That says only that PQ is a length, so it is more than 0. So <strong>0 &lt; PQ &lt; 6</strong>. When the two known sides are equal and the segment is not part of a known whole, "a length is more than 0" is the low end.</p></details>
+          </div>
+        </div>
+      </article>
+      <p class="watch-link">Watch: <a href="../videos/index.html#v-hinge-theorem">The hinge theorem</a></p>
+    </section>
+
+    <section id="practice" aria-labelledby="practice-title">
+      <p class="eyebrow">Mixed practice</p>
+      <h2 id="practice-title">Your turn</h2>
+      <p>These are mixed up on purpose. For each one, first say which kind of problem it is and which rule you will use. Try them all before opening any comparison.</p>
+      <ol class="practice-list" type="A">
+        <li><p class="statement">In △QRS, QR = 12, RS = 7 and QS = 15. Which angle is the largest?</p><div class="blank" aria-hidden="true"></div></li>
+        <li><p class="statement">In △EFG, m∠E = 90° and m∠F = 35°. Which side is the shortest?</p><div class="blank" aria-hidden="true"></div></li>
+        <li><p class="statement">Can a triangle have sides 3.5 cm, 4.5 cm and 8.5 cm?</p><div class="blank" aria-hidden="true"></div></li>
+        <li><p class="statement">Two sides of a triangle are 10 and 4. Could the third side be 6? 14? 9?</p><div class="blank" aria-hidden="true"></div></li>
+        <li><p class="statement">In the figure, which angle is larger, ∠PQR or ∠XYZ?</p>
+          <figure><svg viewBox="0 0 360 220" role="img" aria-labelledby="mixe-t" aria-describedby="mixe-d"><title id="mixe-t">Two triangles with two matching sides and different third sides</title><desc id="mixe-d">Triangle PQR on the left and triangle XYZ on the right. PQ and XY are each 5 with one tick. QR and YZ are each 9 with two ticks. PR is 12 and XZ is 10. No angles are marked.</desc><path class="dg-line" d="M 34.00 85.98 L 58.88 139.40 L 164.97 139.40 Z"/><path class="dg-line" d="M 227.84 80.60 L 223.91 139.40 L 330.00 139.40 Z"/><path class="dg-tick-red" d="M 40.10 115.65 L 52.79 109.73"/><path class="dg-tick-red" d="M 218.89 109.53 L 232.86 110.47"/><path class="dg-tick-red" d="M 108.93 146.40 L 108.93 132.40"/><path class="dg-tick-red" d="M 114.93 146.40 L 114.93 132.40"/><path class="dg-tick-red" d="M 273.96 146.40 L 273.96 132.40"/><path class="dg-tick-red" d="M 279.96 146.40 L 279.96 132.40"/><text class="dg-label" x="19.15" y="81.80" text-anchor="middle">P</text><text class="dg-label" x="43.85" y="155.30" text-anchor="middle">Q</text><text class="dg-label" x="182.53" y="149.36" text-anchor="middle">R</text><text class="dg-label" x="216.30" y="72.78" text-anchor="middle">X</text><text class="dg-label" x="208.04" y="153.89" text-anchor="middle">Y</text><text class="dg-label" x="347.32" y="150.30" text-anchor="middle">Z</text><text class="dg-small" x="105.53" y="103.88" text-anchor="middle">12</text><text class="dg-small" x="286.90" y="102.13" text-anchor="middle">10</text><text class="dg-small" x="31.94" y="125.45" text-anchor="middle">5</text><text class="dg-small" x="209.91" y="114.93" text-anchor="middle">5</text><text class="dg-small" x="111.93" y="163.40" text-anchor="middle">9</text><text class="dg-small" x="276.96" y="163.40" text-anchor="middle">9</text></svg><figcaption>Triangle PQR and triangle XYZ. PQ = XY = 5 and QR = YZ = 9. PR = 12 and XZ = 10. No angles are marked.</figcaption></figure>
+          <div class="blank" aria-hidden="true"></div></li>
+      </ol>
+      <details class="comparison"><summary>Compare A</summary><p>Type 1. The longest side is QS = 15. It does not touch R, so <strong>∠R (∠QRS) is largest</strong>.</p></details>
+      <details class="comparison"><summary>Compare B</summary><p>Type 2. m∠G = 180° − 90° − 35° = 55°. The smallest angle is ∠F, so the shortest side is the one across from F: <strong>EG</strong>.</p></details>
+      <details class="comparison"><summary>Compare C</summary><p>Type 3. 3.5 + 4.5 = 8, and 8 is less than 8.5, so <strong>no</strong>.</p></details>
+      <details class="comparison"><summary>Compare D</summary><p>Type 4. The range is 10 − 4 &lt; x &lt; 10 + 4, so 6 &lt; x &lt; 14. <strong>6: no</strong> (the low end itself is left out). <strong>14: no</strong> (the high end is left out). <strong>9: yes</strong>.</p></details>
+      <details class="comparison"><summary>Compare E</summary><p>Type 5, read backwards. PQ ≅ XY and QR ≅ YZ, and the included angles are ∠PQR and ∠XYZ. The third side PR = 12 is longer than XZ = 10, so by the converse of the Hinge Theorem <strong>∠PQR is larger</strong>.</p></details>
+    </section>
+
+    <section id="before-final" aria-labelledby="before-final-title">
+      <aside class="callout" aria-labelledby="before-final-title">
+        <h2 id="before-final-title">Before the final</h2>
+        <ul class="checklist">
+          <li>Did you go <em>across</em> from each side or angle, not next to it?</li>
+          <li>Did you find the missing angle with 180° before ordering sides?</li>
+          <li>Did you write the list in the order the question asks: smallest first or largest first?</li>
+          <li>For yes or no: did you add the two <em>shorter</em> sides and need strictly greater?</li>
+          <li>For a range: difference &lt; x &lt; sum, with no "or equal"?</li>
+          <li>For a hinge: two pairs of congruent sides, then compare the included angles; for the other end, look for a whole segment, the triangle inequality, or "a length is more than 0".</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section aria-labelledby="remember-title">
+      <h2 id="remember-title">Keep the idea</h2>
+      <p>In a day or two, before opening this page, try this from memory: two sides of a triangle are 6 and 9. List every whole-number length the third side could have. Then, if the third side is 7, which angle of the triangle is largest: the one across from 6, from 7 or from 9?</p>
+      <div class="blank" aria-hidden="true"></div>
+      <details class="comparison"><summary>Compare the recall question</summary><p>9 − 6 &lt; x &lt; 9 + 6, so 3 &lt; x &lt; 15, and x can be any whole number from 4 to 14: eleven lengths. With sides 6, 7 and 9, the largest angle is across from 9. If either part felt shaky, reread Problem type 4 or Problem type 1.</p></details>
+      <p>If something is still unclear, ask a follow-up question in the private chat and describe where your thinking got stuck.</p>
+    </section>
+
+    <section class="print-only print-bank" data-print-bank="auto" aria-label="Comparisons for paper">
+      <h2>Comparisons for paper</h2>
+      <p>Try each task first. These comparisons are printed here, after the tasks, so the answers stay out of sight while you work.</p>
+      <div class="print-bank-item"><h3>Before you start: Compare the warm-up</h3><p>The side opposite ∠U is TV: the one side that does not touch U. The two sides that make ∠U are UT and UV. The three angles of any triangle add to 180°. Every section below uses these facts.</p></div>
+      <div class="print-bank-item"><h3>Biggest and smallest angle: Compare your reasoning</h3><p>VW = 14 is longest, so the angle across from it, <strong>∠U, is largest</strong>. UW = 8 is shortest, so <strong>∠V is smallest</strong>. UV = 11 is in the middle, so ∠W is in the middle: <strong>∠W is smaller than ∠U</strong>. If you chose ∠V or ∠W as largest, you picked an angle that touches the longest side. Go across instead.</p></div>
+      <div class="print-bank-item"><h3>Longest and shortest side: Compare your reasoning</h3><p>m∠X = 180° − 63° − 52° = 65°. So ∠X is largest, ∠Y is next and ∠Z is smallest. The side opposite ∠X is <strong>YZ, the longest</strong>. The side opposite ∠Z is <strong>XY, the shortest</strong>. XZ, opposite the 63° angle, is just a little shorter than YZ, which is why they look alike. If you picked XZ as longest, you skipped the missing angle.</p></div>
+      <div class="print-bank-item"><h3>Yes or no?: Compare all three</h3><p>a. 6 + 10 = 16 and 16 > 15, so <strong>yes</strong>. b. 3 + 9 = 12, which equals 12 and is not greater, so <strong>no</strong>: the sides would lie flat. c. 2.5 + 3 = 5.5 and 5.5 > 5, so <strong>yes</strong>. If you added the two longest sides, retry: that sum is always big enough and tests nothing.</p></div>
+      <div class="print-bank-item"><h3>Whole-number lengths: Compare your reasoning, including without scripts</h3><p>The range is 12 − 5 &lt; x &lt; 12 + 5, so 7 &lt; x &lt; 17. The smallest whole number inside is <strong>8 m</strong> and the largest is <strong>16 m</strong>. 7 and 17 are left out because the sides would lie flat. Retry: sides of 20 cm and 6 cm. How many whole-number lengths are possible? Predict before you open the next comparison.</p><div class="print-bank-sub"><p><strong>Compare the retry</strong></p><p>14 &lt; x &lt; 26, so x can be 15, 16, … , 25. That is 11 whole numbers.</p></div></div>
+      <div class="print-bank-item"><h3>Two separate triangles: Compare your reasoning</h3><p>CD ≅ FG and DE ≅ GH, so the Hinge Theorem applies. 62° &lt; 85°, so FH &lt; CE, which gives <strong>FH &lt; 13</strong>. In △FGH the triangle inequality gives FH &gt; 11 − 8 = 3. So <strong>3 &lt; FH &lt; 13</strong>. Notice that the triangle inequality alone would allow up to 19; the hinge cuts it to 13. If your low end was 0, that is true but not the tightest: here a better limit exists.</p></div>
+      <div class="print-bank-item"><h3>When the low end is 0: Compare your reasoning</h3><p>BC ≅ NP and BD ≅ NQ, so the Hinge Theorem applies. 35° &lt; 60°, so PQ &lt; CD, which gives <strong>PQ &lt; 6</strong>. In △NPQ the triangle inequality gives PQ &gt; 6 − 6 = 0. That says only that PQ is a length, so it is more than 0. So <strong>0 &lt; PQ &lt; 6</strong>. When the two known sides are equal and the segment is not part of a known whole, "a length is more than 0" is the low end.</p></div>
+      <div class="print-bank-item"><h3>Your turn: Compare A</h3><p>Type 1. The longest side is QS = 15. It does not touch R, so <strong>∠R (∠QRS) is largest</strong>.</p></div>
+      <div class="print-bank-item"><h3>Your turn: Compare B</h3><p>Type 2. m∠G = 180° − 90° − 35° = 55°. The smallest angle is ∠F, so the shortest side is the one across from F: <strong>EG</strong>.</p></div>
+      <div class="print-bank-item"><h3>Your turn: Compare C</h3><p>Type 3. 3.5 + 4.5 = 8, and 8 is less than 8.5, so <strong>no</strong>.</p></div>
+      <div class="print-bank-item"><h3>Your turn: Compare D</h3><p>Type 4. The range is 10 − 4 &lt; x &lt; 10 + 4, so 6 &lt; x &lt; 14. <strong>6: no</strong> (the low end itself is left out). <strong>14: no</strong> (the high end is left out). <strong>9: yes</strong>.</p></div>
+      <div class="print-bank-item"><h3>Your turn: Compare E</h3><p>Type 5, read backwards. PQ ≅ XY and QR ≅ YZ, and the included angles are ∠PQR and ∠XYZ. The third side PR = 12 is longer than XZ = 10, so by the converse of the Hinge Theorem <strong>∠PQR is larger</strong>.</p></div>
+      <div class="print-bank-item"><h3>Keep the idea: Compare the recall question</h3><p>9 − 6 &lt; x &lt; 9 + 6, so 3 &lt; x &lt; 15, and x can be any whole number from 4 to 14: eleven lengths. With sides 6, 7 and 9, the largest angle is across from 9. If either part felt shaky, reread Problem type 4 or Problem type 1.</p></div>
+    </section>
+
+    <section id="glossary" aria-labelledby="glossary-title">
+      <h2 id="glossary-title">Glossary</h2>
+      <dl>
+        <dt id="term-opposite">Opposite (side or angle)</dt><dd>In a triangle, a side and an angle are opposite when the side does not touch the angle's vertex. In △DEF, side EF is opposite ∠D.</dd>
+        <dt id="term-included">Included angle</dt><dd>The angle formed by two sides of a triangle, at the vertex they share. The included angle of DE and DF is ∠D.</dd>
+        <dt id="term-angle-sum">Angle sum of a triangle</dt><dd>The three angle measures of any triangle add to 180°.</dd>
+        <dt id="term-triangle-inequality">Triangle inequality</dt><dd>Any two sides of a triangle add to more than the third side. Equal is not enough.</dd>
+        <dt id="term-compound">Compound inequality</dt><dd>Two inequalities written together, such as 7 &lt; x &lt; 25, read "x is greater than 7 and less than 25". The symbol &lt; leaves the end value out.</dd>
+        <dt id="term-congruent">Congruent</dt><dd>Exactly the same size. Write ≅. Congruent segments have equal lengths. Matching tick marks show congruent segments.</dd>
+        <dt id="term-hinge">Hinge Theorem</dt><dd>With two pairs of congruent sides, the triangle with the larger included angle has the longer third side. Its converse goes from the longer third side to the larger included angle.</dd>
+      </dl>
+    </section>
+
+    <section class="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Read a little more</h2>
+      <p><a href="https://k12.libretexts.org/Bookshelves/Mathematics/Geometry/04%3A_Triangles/4.26%3A_Triangle_Inequality_Theorem">CK-12 on LibreTexts: Triangle Inequality Theorem</a> states the theorem and the range for a third side. For finding which angle is opposite which side, see the earlier lesson <a href="0011-equal-sides-equal-angles.html">Equal sides, equal angles</a>.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -7,6 +7,16 @@ import { parse } from 'parse5';
 import { root, renderIndex, renderFeed, feedFile, subjectFeedFile, libraryOf, librariesOf, libraryDir, libraryIndexFile, libraryFeedFile, libraryConfig, libraryTemplateFile, librarySubjects, rootLibrary, loadSubjectRegistry, subjectOf, validateManifest, dependencyPath, referenceDependencyPath, isReviewContractPath, reviewContractCoreFiles, lessonFilename } from './build-index.mjs';
 
 const textExtension = /\.(?:html|css|js|mjs|json|md|txt|py)$/;
+// Concept videos: videos/<slug>.mp4, linked (never embedded) from videos/index.html.
+export const conceptVideo = /^videos\/[a-z0-9]+(?:-[a-z0-9]+)*\.mp4$/;
+export const conceptVideoMaxBytes = 25 * 1024 * 1024;
+
+export function inspectConceptVideo(bytes, name) {
+  const errors = [];
+  if (bytes.length > conceptVideoMaxBytes) errors.push(`${name}: concept video is larger than ${conceptVideoMaxBytes} bytes.`);
+  if (bytes.length < 12 || bytes.subarray(4, 8).toString('latin1') !== 'ftyp') errors.push(`${name}: expected an MP4 file.`);
+  return errors;
+}
 const hashBytes = bytes => createHash('sha256').update(bytes).digest('hex');
 const sharedSkill = '.agents/skills/homework-teach/SKILL.md';
 const sharedReferences = '.agents/skills/homework-teach/references';
@@ -547,9 +557,10 @@ export function check(base = root) {
       continue;
     }
     const subjectFeed = libraryOutputs.has(name);
-    const allowedPath = allowedRoots.has(name) || subjectFeed || prototypeFiles.has(name) || (!unexpectedAuxiliaryPath(name) &&
+    const videoFile = conceptVideo.test(name);
+    const allowedPath = allowedRoots.has(name) || subjectFeed || prototypeFiles.has(name) || videoFile || name === 'videos/index.html' || (!unexpectedAuxiliaryPath(name) &&
       (/^(?:assets|lessons|reference|templates|scripts|tests|docs)\//.test(name) || allowedSkillFolders.some(folder => name.startsWith(folder))));
-    const allowedType = textExtension.test(name) || allowedRoots.has(name) || subjectFeed;
+    const allowedType = textExtension.test(name) || allowedRoots.has(name) || subjectFeed || videoFile;
     if (!allowedPath) errors.push(`Unexpected public repository path: ${name}`);
     if (!allowedType) errors.push(`Unsafe repository file type: ${name}`);
     const path = resolve(base, name);
@@ -559,6 +570,12 @@ export function check(base = root) {
       continue;
     }
     if (!allowedPath || !allowedType) continue;
+    if (videoFile) {
+      // Narrated concept videos are the one binary type: MP4 only, captions burned in, size-capped.
+      errors.push(...inspectConceptVideo(readFileSync(path), name));
+      checkedFiles++;
+      continue;
+    }
     let source;
     try {
       source = decoder.decode(readFileSync(path));
@@ -577,7 +594,7 @@ export function check(base = root) {
       checkedFiles++;
       continue;
     }
-    const publicPageOrAsset = libraryIndexes.has(name) || /^(?:assets|lessons|reference)\//.test(name) ||
+    const publicPageOrAsset = libraryIndexes.has(name) || /^(?:assets|lessons|reference)\//.test(name) || name === 'videos/index.html' ||
       (name.startsWith('docs/skill-samples/') && extname(path) === '.html');
     if (!publicPageOrAsset) {
       errors.push(...inspectPrivateIdentifiers(source, name));

@@ -6,8 +6,87 @@
     <atom:link href="https://aj-flynn.github.io/geometry-lessons/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New concept lessons, newest first. Each lesson teaches the idea with fresh examples and leaves the assigned work to the learner.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 19 Nov 2026 19:43:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:51:33 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Final review: sides, angles and the triangle inequality</title>
+      <link>https://aj-flynn.github.io/geometry-lessons/lessons/0018-final-review-triangle-inequalities.html</link>
+      <guid isPermaLink="true">https://aj-flynn.github.io/geometry-lessons/lessons/0018-final-review-triangle-inequalities.html</guid>
+      <pubDate>Sun, 13 Dec 2026 18:51:33 +0000</pubDate>
+      <description>Review for a semester final: order angles from side lengths and sides from angles, test whether three lengths make a triangle, find the range for a third side, and use the Hinge Theorem.</description>
+      <category>Geometry</category>
+      <category>Triangle inequality</category>
+      <category>Angle-side order</category>
+      <category>Hinge Theorem</category>
+    </item>
+    <item>
+      <title>Final review: dilations and similar triangles</title>
+      <link>https://aj-flynn.github.io/geometry-lessons/lessons/0017-final-review-similarity.html</link>
+      <guid isPermaLink="true">https://aj-flynn.github.io/geometry-lessons/lessons/0017-final-review-similarity.html</guid>
+      <pubDate>Sun, 13 Dec 2026 18:51:33 +0000</pubDate>
+      <description>Review dilations from the origin, scale drawings, angles of similar triangles, and missing lengths with parallel segments, angle bisectors and crossing triangles.</description>
+      <category>Geometry</category>
+      <category>Dilations</category>
+      <category>Scale drawings</category>
+      <category>Similar triangles</category>
+    </item>
+    <item>
+      <title>Final review: triangle angles and congruence</title>
+      <link>https://aj-flynn.github.io/geometry-lessons/lessons/0016-final-review-triangles-and-congruence.html</link>
+      <guid isPermaLink="true">https://aj-flynn.github.io/geometry-lessons/lessons/0016-final-review-triangles-and-congruence.html</guid>
+      <pubDate>Sun, 13 Dec 2026 18:51:33 +0000</pubDate>
+      <description>A semester final review of triangle angles and congruence: the angle sum, exterior angles, isosceles and equilateral triangles, congruence statements, and what each congruence shortcut needs.</description>
+      <category>Geometry</category>
+      <category>Triangle angle sum</category>
+      <category>Isosceles triangles</category>
+      <category>Congruence</category>
+    </item>
+    <item>
+      <title>Final review: transformations on the coordinate plane</title>
+      <link>https://aj-flynn.github.io/geometry-lessons/lessons/0015-final-review-transformations.html</link>
+      <guid isPermaLink="true">https://aj-flynn.github.io/geometry-lessons/lessons/0015-final-review-transformations.html</guid>
+      <pubDate>Sun, 13 Dec 2026 18:51:33 +0000</pubDate>
+      <description>Review translations, reflections, rotations about the origin and compositions on the coordinate plane, with worked examples, rules and fresh practice.</description>
+      <category>Geometry</category>
+      <category>Translations</category>
+      <category>Reflections</category>
+      <category>Rotations</category>
+      <category>Compositions</category>
+    </item>
+    <item>
+      <title>Final review: parallel lines and transversals</title>
+      <link>https://aj-flynn.github.io/geometry-lessons/lessons/0014-final-review-parallel-lines.html</link>
+      <guid isPermaLink="true">https://aj-flynn.github.io/geometry-lessons/lessons/0014-final-review-parallel-lines.html</guid>
+      <pubDate>Sun, 13 Dec 2026 18:51:33 +0000</pubDate>
+      <description>A semester-final review of parallel lines cut by a transversal: name the angle pairs, find all eight angles from one, solve for x so two lines are parallel, and write equations of parallel and perpendicular lines.</description>
+      <category>Geometry</category>
+      <category>Transversals</category>
+      <category>Angle pairs</category>
+      <category>Parallel and perpendicular lines</category>
+    </item>
+    <item>
+      <title>Final review: points, segments and angle pairs</title>
+      <link>https://aj-flynn.github.io/geometry-lessons/lessons/0013-final-review-foundations.html</link>
+      <guid isPermaLink="true">https://aj-flynn.github.io/geometry-lessons/lessons/0013-final-review-foundations.html</guid>
+      <pubDate>Sun, 13 Dec 2026 18:51:33 +0000</pubDate>
+      <description>Review points, lines and planes, segment addition, angle pairs, vertical angles and linear pairs, the distance formula, and conditional statements for a semester final.</description>
+      <category>Geometry</category>
+      <category>Segment addition</category>
+      <category>Angle pairs</category>
+      <category>Distance formula</category>
+      <category>Conditional statements</category>
+    </item>
+    <item>
+      <title>Final review: start here</title>
+      <link>https://aj-flynn.github.io/geometry-lessons/lessons/0012-final-review-start-here.html</link>
+      <guid isPermaLink="true">https://aj-flynn.github.io/geometry-lessons/lessons/0012-final-review-start-here.html</guid>
+      <pubDate>Sun, 13 Dec 2026 18:51:33 +0000</pubDate>
+      <description>A study plan for a first-semester geometry final: six review lessons, twenty short concept videos grouped by area, and a checklist to find what to practice first.</description>
+      <category>Geometry</category>
+      <category>Final exam review</category>
+      <category>Study plan</category>
+      <category>Concept videos</category>
+    </item>
     <item>
       <title>Equal sides, equal angles</title>
       <link>https://aj-flynn.github.io/geometry-lessons/lessons/0011-equal-sides-equal-angles.html</link>

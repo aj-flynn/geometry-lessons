@@ -1,8 +1,21 @@
 {
   "version": 2,
   "libraries": [
-    { "id": "main", "subjects": ["geometry", "science", "chemistry", "english", "spanish"] },
-    { "id": "mom", "theme": "early", "grades": "K-4" }
+    {
+      "id": "main",
+      "subjects": [
+        "geometry",
+        "science",
+        "chemistry",
+        "english",
+        "spanish"
+      ]
+    },
+    {
+      "id": "mom",
+      "theme": "early",
+      "grades": "K-4"
+    }
   ],
   "lessons": [
     {
@@ -694,6 +707,468 @@
           "templates/lesson.html": "ba85b91ae01dfc0ad31a2fc291b1d0d598d6b5c42e3944d05ee8d5308a500321",
           "tests/chemistry.test.mjs": "4ceaac3c3ba78ae04cac01eac937f2df28051d0c1339d64b997912453a2671c1",
           "tests/interactions.test.mjs": "55299b1c1228226b1d1a50bb5f9e25054d3dad0c0bea79d8931e3fa4679643d3",
+          "tests/subjects.test.mjs": "3b66f2b1cf87f1959581e4be5e41864720aaaf48f861198abc09b6c331756906",
+          "tests/test_docx.py": "d187972b2facb9ae106a86ee2a9c70cacace21f145c0dba6e1b55b6a9ad632de",
+          "tests/test_live.py": "8b053af2ee23072d3721cf478b11b43002ebbb3cad80ac467338eeea6dcb534c",
+          "tests/workflow.test.mjs": "2ded50ff296de6856789f7a8fad6035941b87ab2c79276cc78f6aa0ba9439ed3"
+        }
+      }
+    },
+    {
+      "file": "0012-final-review-start-here.html",
+      "library": "main",
+      "subject": "Geometry",
+      "title": "Final review: start here",
+      "summary": "A study plan for a first-semester geometry final: six review lessons, twenty short concept videos grouped by area, and a checklist to find what to practice first.",
+      "topics": [
+        "Final exam review",
+        "Study plan",
+        "Concept videos"
+      ],
+      "published": "2026-12-13T13:51:33-05:00",
+      "review": {
+        "privacy": true,
+        "homeworkSeparation": true,
+        "accuracy": true,
+        "accessibility": false,
+        "coreUsability": true,
+        "limitations": [
+          "Hub page reviewed by the publishing session; it links the six review lessons and the concept videos and holds no study guide content.",
+          "Actual reduced-motion preference testing, paginated print inspection and screen-reader use were outside the review scope."
+        ],
+        "sha256": "093a856d4b37abd4f0a84db5ab3b66843517260e7165d7501d3d2090c205019e",
+        "dependencies": {
+          "assets/0012-lesson.css": "a6818a25ac5f6ab0a061a7510ae6d599759f2098890dd64a365b113caf235c19",
+          "assets/lesson.js": "5523b0bb799abf758917d2383f409ae4b94c6ccb29acc755ea7a66a880e03b89",
+          "assets/site.css": "8f2db3ddd602f0187b7dad96defa48ed490aaef95e0857e6ac698c8f09d2ff24"
+        },
+        "contract": {
+          ".agents/skills/geometry-teach/SKILL.md": "8e71ab478c36e6da63dda80275d8a0e6085fe3f08f8781b852966bc2c008563e",
+          ".agents/skills/homework-teach/SKILL.md": "1c1879656982c882898f71ef7d1f4cfd64f63f4499bd91a56bcf42d6b400e397",
+          ".agents/skills/homework-teach/references/early-grades.md": "97b27b4c1266a5e0e30db5ff0fad58a94052dc5ed17911cbb55a18c801ef1280",
+          ".agents/skills/homework-teach/references/independent-refinement.md": "bd3c0fcd0925758560934381f6c099ae1fdd750d236da9523956ff662fc67de9",
+          ".agents/skills/homework-teach/references/lesson-workflow.md": "1cd401e1ea3324c5ce19fe7d4da6a8ee2f3cfa78c366fbc69a7b8b7244328960",
+          ".agents/skills/homework-teach/references/new-subject.md": "11ed5f5c93e2bc5f1f1196c935cfc9db5ded7d0e26cc019607e9388d90d47c4b",
+          ".agents/skills/homework-teach/references/routing.md": "bb8848336c0c444f4293a9ac90ec817e8e587e68a78f034204097ee9124818f2",
+          ".agents/skills/homework-teach/scripts/read-docx.py": "3536a0d30c23a4e572fe41a944dbbb3b70955249a2711c9c3f2d204d6469eaf7",
+          "AGENTS.md": "6a5230e53ba221f58867f30f58afd9d437b5c14a077984052508488d4e7da5ab",
+          "README.md": "98e6b50e6003c09f989bfe61ad917cc3455ed8a29cb6613ca3118c08da76c703",
+          "docs/REVIEW-RUBRIC.md": "e58d6b896caf34181e91d8b9c3b29cf2dab0f7410e57eb07c880b85fcb3994dc",
+          "package-lock.json": "495f440084573e4b2664f87f41500ae791ec9e29fac9d0fe171b0677f601f039",
+          "package.json": "91fa5082cc35c2d4e8aaef9be393478c38a82e88d232241aa5dd892aff31af00",
+          "scripts/build-index.mjs": "c1e378c8e8fb8d785733eb85deeb1291a4bbb8669f42c04aa0f5cd445d30c0ca",
+          "scripts/check-chemistry-browser.py": "c65a86fc2282a500068d00e45ff61fa232b83fb567ff36cbdfc556349affd90b",
+          "scripts/check-live.py": "ea78a0ee70d02de215f657e8e3d644103ced454e9b13434be44fbb69fd00ec1d",
+          "scripts/check-practice-browser.py": "eb9692cb6aa605a0b8252fec36716067b080354adc23cc1f12a73b69bd077b45",
+          "scripts/check.mjs": "1aeba058d4dd6ea991e86a67eabd232d2cceb5585805cf135b12d8d41b0dd794",
+          "scripts/review-candidate.mjs": "7e40f818ca6cf760e084ecbfa2727b8acb03204d0ff042d86d3541aa5b16aa5c",
+          "subjects.json": "b16e1daa6f6ec37613b98aaf2b586def6e371770f05ea24b76519bd991e971f5",
+          "templates/index-early.html": "81d06218f75d5db8921bbff9dc14f1d5e217dd4b67db98437c2b8bbd8ccf2d2f",
+          "templates/index.html": "e96f06ce9f23c4e432f27db6c2bf3872965f721e3c206ab848c54682dbc101d3",
+          "templates/lesson-early.html": "1eade994a69ec9e7b17c38400aa00b9565e461342662fc8512d5188ee8caa89d",
+          "templates/lesson.html": "29801cbd21acbc24a0a6ca7e1c40433c3588f4f305ed8f5dc31ab656b7b05785",
+          "tests/chemistry.test.mjs": "4ceaac3c3ba78ae04cac01eac937f2df28051d0c1339d64b997912453a2671c1",
+          "tests/interactions.test.mjs": "55299b1c1228226b1d1a50bb5f9e25054d3dad0c0bea79d8931e3fa4679643d3",
+          "tests/libraries.test.mjs": "c18ea9114ec427ff95242ca96656938bf09bbcddaeef2333c39cd98d4dd31ff6",
+          "tests/subjects.test.mjs": "3b66f2b1cf87f1959581e4be5e41864720aaaf48f861198abc09b6c331756906",
+          "tests/test_docx.py": "d187972b2facb9ae106a86ee2a9c70cacace21f145c0dba6e1b55b6a9ad632de",
+          "tests/test_live.py": "8b053af2ee23072d3721cf478b11b43002ebbb3cad80ac467338eeea6dcb534c",
+          "tests/workflow.test.mjs": "2ded50ff296de6856789f7a8fad6035941b87ab2c79276cc78f6aa0ba9439ed3"
+        }
+      }
+    },
+    {
+      "file": "0013-final-review-foundations.html",
+      "library": "main",
+      "subject": "Geometry",
+      "title": "Final review: points, segments and angle pairs",
+      "summary": "Review points, lines and planes, segment addition, angle pairs, vertical angles and linear pairs, the distance formula, and conditional statements for a semester final.",
+      "topics": [
+        "Segment addition",
+        "Angle pairs",
+        "Distance formula",
+        "Conditional statements"
+      ],
+      "published": "2026-12-13T13:51:33-05:00",
+      "review": {
+        "privacy": true,
+        "homeworkSeparation": true,
+        "accuracy": true,
+        "accessibility": false,
+        "coreUsability": true,
+        "limitations": [
+          "Independent review 2026-12-13: a reviewer who did not write the lesson checked it against the private study guide photos for homework separation, recomputed every number and figure coordinate, attempted the core tasks with comparisons closed, stepped every slideshow by keyboard, loaded it with scripts off, and checked rendered pages at 1280px and 390px wide; material findings were fixed and rechecked.",
+          "Concept videos are linked as MP4 files on the videos page, not embedded.",
+          "Actual reduced-motion preference testing, paginated print inspection and screen-reader use were outside the review scope."
+        ],
+        "sha256": "505770e5078f5d9ee57f4245cc07f8c53a63cba5d6851a174660597905e71e13",
+        "dependencies": {
+          "assets/0013-lesson.css": "507e0c5e67f6b14dd386de15c16eb7f62b62784dc9893b758a976b044cb3d92f",
+          "assets/lesson.js": "5523b0bb799abf758917d2383f409ae4b94c6ccb29acc755ea7a66a880e03b89",
+          "assets/site.css": "8f2db3ddd602f0187b7dad96defa48ed490aaef95e0857e6ac698c8f09d2ff24",
+          "assets/worked-example.css": "ac456ba08309453cc71a2691caedfeade37ce792770097f0043fb2ca48cc14c5",
+          "assets/worked-example.js": "2c3aed00eb582dec2677e636ec152bd23898b66c75a3117fa3d3b19f10bad4a2"
+        },
+        "contract": {
+          ".agents/skills/geometry-teach/SKILL.md": "8e71ab478c36e6da63dda80275d8a0e6085fe3f08f8781b852966bc2c008563e",
+          ".agents/skills/homework-teach/SKILL.md": "1c1879656982c882898f71ef7d1f4cfd64f63f4499bd91a56bcf42d6b400e397",
+          ".agents/skills/homework-teach/references/early-grades.md": "97b27b4c1266a5e0e30db5ff0fad58a94052dc5ed17911cbb55a18c801ef1280",
+          ".agents/skills/homework-teach/references/independent-refinement.md": "bd3c0fcd0925758560934381f6c099ae1fdd750d236da9523956ff662fc67de9",
+          ".agents/skills/homework-teach/references/lesson-workflow.md": "1cd401e1ea3324c5ce19fe7d4da6a8ee2f3cfa78c366fbc69a7b8b7244328960",
+          ".agents/skills/homework-teach/references/new-subject.md": "11ed5f5c93e2bc5f1f1196c935cfc9db5ded7d0e26cc019607e9388d90d47c4b",
+          ".agents/skills/homework-teach/references/routing.md": "bb8848336c0c444f4293a9ac90ec817e8e587e68a78f034204097ee9124818f2",
+          ".agents/skills/homework-teach/scripts/read-docx.py": "3536a0d30c23a4e572fe41a944dbbb3b70955249a2711c9c3f2d204d6469eaf7",
+          "AGENTS.md": "6a5230e53ba221f58867f30f58afd9d437b5c14a077984052508488d4e7da5ab",
+          "README.md": "98e6b50e6003c09f989bfe61ad917cc3455ed8a29cb6613ca3118c08da76c703",
+          "docs/REVIEW-RUBRIC.md": "e58d6b896caf34181e91d8b9c3b29cf2dab0f7410e57eb07c880b85fcb3994dc",
+          "package-lock.json": "495f440084573e4b2664f87f41500ae791ec9e29fac9d0fe171b0677f601f039",
+          "package.json": "91fa5082cc35c2d4e8aaef9be393478c38a82e88d232241aa5dd892aff31af00",
+          "scripts/build-index.mjs": "c1e378c8e8fb8d785733eb85deeb1291a4bbb8669f42c04aa0f5cd445d30c0ca",
+          "scripts/check-chemistry-browser.py": "c65a86fc2282a500068d00e45ff61fa232b83fb567ff36cbdfc556349affd90b",
+          "scripts/check-live.py": "ea78a0ee70d02de215f657e8e3d644103ced454e9b13434be44fbb69fd00ec1d",
+          "scripts/check-practice-browser.py": "eb9692cb6aa605a0b8252fec36716067b080354adc23cc1f12a73b69bd077b45",
+          "scripts/check.mjs": "1aeba058d4dd6ea991e86a67eabd232d2cceb5585805cf135b12d8d41b0dd794",
+          "scripts/review-candidate.mjs": "7e40f818ca6cf760e084ecbfa2727b8acb03204d0ff042d86d3541aa5b16aa5c",
+          "subjects.json": "b16e1daa6f6ec37613b98aaf2b586def6e371770f05ea24b76519bd991e971f5",
+          "templates/index-early.html": "81d06218f75d5db8921bbff9dc14f1d5e217dd4b67db98437c2b8bbd8ccf2d2f",
+          "templates/index.html": "e96f06ce9f23c4e432f27db6c2bf3872965f721e3c206ab848c54682dbc101d3",
+          "templates/lesson-early.html": "1eade994a69ec9e7b17c38400aa00b9565e461342662fc8512d5188ee8caa89d",
+          "templates/lesson.html": "29801cbd21acbc24a0a6ca7e1c40433c3588f4f305ed8f5dc31ab656b7b05785",
+          "tests/chemistry.test.mjs": "4ceaac3c3ba78ae04cac01eac937f2df28051d0c1339d64b997912453a2671c1",
+          "tests/interactions.test.mjs": "55299b1c1228226b1d1a50bb5f9e25054d3dad0c0bea79d8931e3fa4679643d3",
+          "tests/libraries.test.mjs": "c18ea9114ec427ff95242ca96656938bf09bbcddaeef2333c39cd98d4dd31ff6",
+          "tests/subjects.test.mjs": "3b66f2b1cf87f1959581e4be5e41864720aaaf48f861198abc09b6c331756906",
+          "tests/test_docx.py": "d187972b2facb9ae106a86ee2a9c70cacace21f145c0dba6e1b55b6a9ad632de",
+          "tests/test_live.py": "8b053af2ee23072d3721cf478b11b43002ebbb3cad80ac467338eeea6dcb534c",
+          "tests/workflow.test.mjs": "2ded50ff296de6856789f7a8fad6035941b87ab2c79276cc78f6aa0ba9439ed3"
+        }
+      }
+    },
+    {
+      "file": "0014-final-review-parallel-lines.html",
+      "library": "main",
+      "subject": "Geometry",
+      "title": "Final review: parallel lines and transversals",
+      "summary": "A semester-final review of parallel lines cut by a transversal: name the angle pairs, find all eight angles from one, solve for x so two lines are parallel, and write equations of parallel and perpendicular lines.",
+      "topics": [
+        "Transversals",
+        "Angle pairs",
+        "Parallel and perpendicular lines"
+      ],
+      "published": "2026-12-13T13:51:33-05:00",
+      "review": {
+        "privacy": true,
+        "homeworkSeparation": true,
+        "accuracy": true,
+        "accessibility": false,
+        "coreUsability": true,
+        "limitations": [
+          "Independent review 2026-12-13: a reviewer who did not write the lesson checked it against the private study guide photos for homework separation, recomputed every number and figure coordinate, attempted the core tasks with comparisons closed, stepped every slideshow by keyboard, loaded it with scripts off, and checked rendered pages at 1280px and 390px wide; material findings were fixed and rechecked.",
+          "Concept videos are linked as MP4 files on the videos page, not embedded.",
+          "Actual reduced-motion preference testing, paginated print inspection and screen-reader use were outside the review scope."
+        ],
+        "sha256": "65014a4ec470c1e09af04b2fff030f152787c510c137765945fb75cc454f7446",
+        "dependencies": {
+          "assets/0014-lesson.css": "5318cc3c7b45df53a274bfbe366f6bfddc403ff8718f65ff2e2df9e59a9a9cf3",
+          "assets/lesson.js": "5523b0bb799abf758917d2383f409ae4b94c6ccb29acc755ea7a66a880e03b89",
+          "assets/site.css": "8f2db3ddd602f0187b7dad96defa48ed490aaef95e0857e6ac698c8f09d2ff24",
+          "assets/worked-example.css": "ac456ba08309453cc71a2691caedfeade37ce792770097f0043fb2ca48cc14c5",
+          "assets/worked-example.js": "2c3aed00eb582dec2677e636ec152bd23898b66c75a3117fa3d3b19f10bad4a2"
+        },
+        "contract": {
+          ".agents/skills/geometry-teach/SKILL.md": "8e71ab478c36e6da63dda80275d8a0e6085fe3f08f8781b852966bc2c008563e",
+          ".agents/skills/homework-teach/SKILL.md": "1c1879656982c882898f71ef7d1f4cfd64f63f4499bd91a56bcf42d6b400e397",
+          ".agents/skills/homework-teach/references/early-grades.md": "97b27b4c1266a5e0e30db5ff0fad58a94052dc5ed17911cbb55a18c801ef1280",
+          ".agents/skills/homework-teach/references/independent-refinement.md": "bd3c0fcd0925758560934381f6c099ae1fdd750d236da9523956ff662fc67de9",
+          ".agents/skills/homework-teach/references/lesson-workflow.md": "1cd401e1ea3324c5ce19fe7d4da6a8ee2f3cfa78c366fbc69a7b8b7244328960",
+          ".agents/skills/homework-teach/references/new-subject.md": "11ed5f5c93e2bc5f1f1196c935cfc9db5ded7d0e26cc019607e9388d90d47c4b",
+          ".agents/skills/homework-teach/references/routing.md": "bb8848336c0c444f4293a9ac90ec817e8e587e68a78f034204097ee9124818f2",
+          ".agents/skills/homework-teach/scripts/read-docx.py": "3536a0d30c23a4e572fe41a944dbbb3b70955249a2711c9c3f2d204d6469eaf7",
+          "AGENTS.md": "6a5230e53ba221f58867f30f58afd9d437b5c14a077984052508488d4e7da5ab",
+          "README.md": "98e6b50e6003c09f989bfe61ad917cc3455ed8a29cb6613ca3118c08da76c703",
+          "docs/REVIEW-RUBRIC.md": "e58d6b896caf34181e91d8b9c3b29cf2dab0f7410e57eb07c880b85fcb3994dc",
+          "package-lock.json": "495f440084573e4b2664f87f41500ae791ec9e29fac9d0fe171b0677f601f039",
+          "package.json": "91fa5082cc35c2d4e8aaef9be393478c38a82e88d232241aa5dd892aff31af00",
+          "scripts/build-index.mjs": "c1e378c8e8fb8d785733eb85deeb1291a4bbb8669f42c04aa0f5cd445d30c0ca",
+          "scripts/check-chemistry-browser.py": "c65a86fc2282a500068d00e45ff61fa232b83fb567ff36cbdfc556349affd90b",
+          "scripts/check-live.py": "ea78a0ee70d02de215f657e8e3d644103ced454e9b13434be44fbb69fd00ec1d",
+          "scripts/check-practice-browser.py": "eb9692cb6aa605a0b8252fec36716067b080354adc23cc1f12a73b69bd077b45",
+          "scripts/check.mjs": "1aeba058d4dd6ea991e86a67eabd232d2cceb5585805cf135b12d8d41b0dd794",
+          "scripts/review-candidate.mjs": "7e40f818ca6cf760e084ecbfa2727b8acb03204d0ff042d86d3541aa5b16aa5c",
+          "subjects.json": "b16e1daa6f6ec37613b98aaf2b586def6e371770f05ea24b76519bd991e971f5",
+          "templates/index-early.html": "81d06218f75d5db8921bbff9dc14f1d5e217dd4b67db98437c2b8bbd8ccf2d2f",
+          "templates/index.html": "e96f06ce9f23c4e432f27db6c2bf3872965f721e3c206ab848c54682dbc101d3",
+          "templates/lesson-early.html": "1eade994a69ec9e7b17c38400aa00b9565e461342662fc8512d5188ee8caa89d",
+          "templates/lesson.html": "29801cbd21acbc24a0a6ca7e1c40433c3588f4f305ed8f5dc31ab656b7b05785",
+          "tests/chemistry.test.mjs": "4ceaac3c3ba78ae04cac01eac937f2df28051d0c1339d64b997912453a2671c1",
+          "tests/interactions.test.mjs": "55299b1c1228226b1d1a50bb5f9e25054d3dad0c0bea79d8931e3fa4679643d3",
+          "tests/libraries.test.mjs": "c18ea9114ec427ff95242ca96656938bf09bbcddaeef2333c39cd98d4dd31ff6",
+          "tests/subjects.test.mjs": "3b66f2b1cf87f1959581e4be5e41864720aaaf48f861198abc09b6c331756906",
+          "tests/test_docx.py": "d187972b2facb9ae106a86ee2a9c70cacace21f145c0dba6e1b55b6a9ad632de",
+          "tests/test_live.py": "8b053af2ee23072d3721cf478b11b43002ebbb3cad80ac467338eeea6dcb534c",
+          "tests/workflow.test.mjs": "2ded50ff296de6856789f7a8fad6035941b87ab2c79276cc78f6aa0ba9439ed3"
+        }
+      }
+    },
+    {
+      "file": "0015-final-review-transformations.html",
+      "library": "main",
+      "subject": "Geometry",
+      "title": "Final review: transformations on the coordinate plane",
+      "summary": "Review translations, reflections, rotations about the origin and compositions on the coordinate plane, with worked examples, rules and fresh practice.",
+      "topics": [
+        "Translations",
+        "Reflections",
+        "Rotations",
+        "Compositions"
+      ],
+      "published": "2026-12-13T13:51:33-05:00",
+      "review": {
+        "privacy": true,
+        "homeworkSeparation": true,
+        "accuracy": true,
+        "accessibility": false,
+        "coreUsability": true,
+        "limitations": [
+          "Independent review 2026-12-13: a reviewer who did not write the lesson checked it against the private study guide photos for homework separation, recomputed every number and figure coordinate, attempted the core tasks with comparisons closed, stepped every slideshow by keyboard, loaded it with scripts off, and checked rendered pages at 1280px and 390px wide; material findings were fixed and rechecked.",
+          "Concept videos are linked as MP4 files on the videos page, not embedded.",
+          "Actual reduced-motion preference testing, paginated print inspection and screen-reader use were outside the review scope."
+        ],
+        "sha256": "6e456c66e1cfac618e56929709624be7d7b1a7fa7099e7167280fcb7f4eb666d",
+        "dependencies": {
+          "assets/0015-lesson.css": "26300924066153c2a2d7770e920b3571a84c15fcb90908c763c4825d476042d7",
+          "assets/isosceles-check.js": "ada9989bc698938b253aaa047f95730d10ceeb57edd48a9949c35bbdcd93c98c",
+          "assets/lesson.js": "5523b0bb799abf758917d2383f409ae4b94c6ccb29acc755ea7a66a880e03b89",
+          "assets/site.css": "8f2db3ddd602f0187b7dad96defa48ed490aaef95e0857e6ac698c8f09d2ff24",
+          "assets/worked-example.css": "ac456ba08309453cc71a2691caedfeade37ce792770097f0043fb2ca48cc14c5",
+          "assets/worked-example.js": "2c3aed00eb582dec2677e636ec152bd23898b66c75a3117fa3d3b19f10bad4a2"
+        },
+        "contract": {
+          ".agents/skills/geometry-teach/SKILL.md": "8e71ab478c36e6da63dda80275d8a0e6085fe3f08f8781b852966bc2c008563e",
+          ".agents/skills/homework-teach/SKILL.md": "1c1879656982c882898f71ef7d1f4cfd64f63f4499bd91a56bcf42d6b400e397",
+          ".agents/skills/homework-teach/references/early-grades.md": "97b27b4c1266a5e0e30db5ff0fad58a94052dc5ed17911cbb55a18c801ef1280",
+          ".agents/skills/homework-teach/references/independent-refinement.md": "bd3c0fcd0925758560934381f6c099ae1fdd750d236da9523956ff662fc67de9",
+          ".agents/skills/homework-teach/references/lesson-workflow.md": "1cd401e1ea3324c5ce19fe7d4da6a8ee2f3cfa78c366fbc69a7b8b7244328960",
+          ".agents/skills/homework-teach/references/new-subject.md": "11ed5f5c93e2bc5f1f1196c935cfc9db5ded7d0e26cc019607e9388d90d47c4b",
+          ".agents/skills/homework-teach/references/routing.md": "bb8848336c0c444f4293a9ac90ec817e8e587e68a78f034204097ee9124818f2",
+          ".agents/skills/homework-teach/scripts/read-docx.py": "3536a0d30c23a4e572fe41a944dbbb3b70955249a2711c9c3f2d204d6469eaf7",
+          "AGENTS.md": "6a5230e53ba221f58867f30f58afd9d437b5c14a077984052508488d4e7da5ab",
+          "README.md": "98e6b50e6003c09f989bfe61ad917cc3455ed8a29cb6613ca3118c08da76c703",
+          "docs/REVIEW-RUBRIC.md": "e58d6b896caf34181e91d8b9c3b29cf2dab0f7410e57eb07c880b85fcb3994dc",
+          "package-lock.json": "495f440084573e4b2664f87f41500ae791ec9e29fac9d0fe171b0677f601f039",
+          "package.json": "91fa5082cc35c2d4e8aaef9be393478c38a82e88d232241aa5dd892aff31af00",
+          "scripts/build-index.mjs": "c1e378c8e8fb8d785733eb85deeb1291a4bbb8669f42c04aa0f5cd445d30c0ca",
+          "scripts/check-chemistry-browser.py": "c65a86fc2282a500068d00e45ff61fa232b83fb567ff36cbdfc556349affd90b",
+          "scripts/check-live.py": "ea78a0ee70d02de215f657e8e3d644103ced454e9b13434be44fbb69fd00ec1d",
+          "scripts/check-practice-browser.py": "eb9692cb6aa605a0b8252fec36716067b080354adc23cc1f12a73b69bd077b45",
+          "scripts/check.mjs": "1aeba058d4dd6ea991e86a67eabd232d2cceb5585805cf135b12d8d41b0dd794",
+          "scripts/review-candidate.mjs": "7e40f818ca6cf760e084ecbfa2727b8acb03204d0ff042d86d3541aa5b16aa5c",
+          "subjects.json": "b16e1daa6f6ec37613b98aaf2b586def6e371770f05ea24b76519bd991e971f5",
+          "templates/index-early.html": "81d06218f75d5db8921bbff9dc14f1d5e217dd4b67db98437c2b8bbd8ccf2d2f",
+          "templates/index.html": "e96f06ce9f23c4e432f27db6c2bf3872965f721e3c206ab848c54682dbc101d3",
+          "templates/lesson-early.html": "1eade994a69ec9e7b17c38400aa00b9565e461342662fc8512d5188ee8caa89d",
+          "templates/lesson.html": "29801cbd21acbc24a0a6ca7e1c40433c3588f4f305ed8f5dc31ab656b7b05785",
+          "tests/chemistry.test.mjs": "4ceaac3c3ba78ae04cac01eac937f2df28051d0c1339d64b997912453a2671c1",
+          "tests/interactions.test.mjs": "55299b1c1228226b1d1a50bb5f9e25054d3dad0c0bea79d8931e3fa4679643d3",
+          "tests/libraries.test.mjs": "c18ea9114ec427ff95242ca96656938bf09bbcddaeef2333c39cd98d4dd31ff6",
+          "tests/subjects.test.mjs": "3b66f2b1cf87f1959581e4be5e41864720aaaf48f861198abc09b6c331756906",
+          "tests/test_docx.py": "d187972b2facb9ae106a86ee2a9c70cacace21f145c0dba6e1b55b6a9ad632de",
+          "tests/test_live.py": "8b053af2ee23072d3721cf478b11b43002ebbb3cad80ac467338eeea6dcb534c",
+          "tests/workflow.test.mjs": "2ded50ff296de6856789f7a8fad6035941b87ab2c79276cc78f6aa0ba9439ed3"
+        }
+      }
+    },
+    {
+      "file": "0016-final-review-triangles-and-congruence.html",
+      "library": "main",
+      "subject": "Geometry",
+      "title": "Final review: triangle angles and congruence",
+      "summary": "A semester final review of triangle angles and congruence: the angle sum, exterior angles, isosceles and equilateral triangles, congruence statements, and what each congruence shortcut needs.",
+      "topics": [
+        "Triangle angle sum",
+        "Isosceles triangles",
+        "Congruence"
+      ],
+      "published": "2026-12-13T13:51:33-05:00",
+      "review": {
+        "privacy": true,
+        "homeworkSeparation": true,
+        "accuracy": true,
+        "accessibility": false,
+        "coreUsability": true,
+        "limitations": [
+          "Independent review 2026-12-13: a reviewer who did not write the lesson checked it against the private study guide photos for homework separation, recomputed every number and figure coordinate, attempted the core tasks with comparisons closed, stepped every slideshow by keyboard, loaded it with scripts off, and checked rendered pages at 1280px and 390px wide; material findings were fixed and rechecked.",
+          "Concept videos are linked as MP4 files on the videos page, not embedded.",
+          "Actual reduced-motion preference testing, paginated print inspection and screen-reader use were outside the review scope."
+        ],
+        "sha256": "7b58af8d014cf0ccd30b9120f0a294c7c3fa73ab95fc4beca71242ccc2b99225",
+        "dependencies": {
+          "assets/isosceles-check.js": "ada9989bc698938b253aaa047f95730d10ceeb57edd48a9949c35bbdcd93c98c",
+          "assets/lesson.js": "5523b0bb799abf758917d2383f409ae4b94c6ccb29acc755ea7a66a880e03b89",
+          "assets/site.css": "8f2db3ddd602f0187b7dad96defa48ed490aaef95e0857e6ac698c8f09d2ff24",
+          "assets/worked-example.css": "ac456ba08309453cc71a2691caedfeade37ce792770097f0043fb2ca48cc14c5",
+          "assets/worked-example.js": "2c3aed00eb582dec2677e636ec152bd23898b66c75a3117fa3d3b19f10bad4a2"
+        },
+        "contract": {
+          ".agents/skills/geometry-teach/SKILL.md": "8e71ab478c36e6da63dda80275d8a0e6085fe3f08f8781b852966bc2c008563e",
+          ".agents/skills/homework-teach/SKILL.md": "1c1879656982c882898f71ef7d1f4cfd64f63f4499bd91a56bcf42d6b400e397",
+          ".agents/skills/homework-teach/references/early-grades.md": "97b27b4c1266a5e0e30db5ff0fad58a94052dc5ed17911cbb55a18c801ef1280",
+          ".agents/skills/homework-teach/references/independent-refinement.md": "bd3c0fcd0925758560934381f6c099ae1fdd750d236da9523956ff662fc67de9",
+          ".agents/skills/homework-teach/references/lesson-workflow.md": "1cd401e1ea3324c5ce19fe7d4da6a8ee2f3cfa78c366fbc69a7b8b7244328960",
+          ".agents/skills/homework-teach/references/new-subject.md": "11ed5f5c93e2bc5f1f1196c935cfc9db5ded7d0e26cc019607e9388d90d47c4b",
+          ".agents/skills/homework-teach/references/routing.md": "bb8848336c0c444f4293a9ac90ec817e8e587e68a78f034204097ee9124818f2",
+          ".agents/skills/homework-teach/scripts/read-docx.py": "3536a0d30c23a4e572fe41a944dbbb3b70955249a2711c9c3f2d204d6469eaf7",
+          "AGENTS.md": "6a5230e53ba221f58867f30f58afd9d437b5c14a077984052508488d4e7da5ab",
+          "README.md": "98e6b50e6003c09f989bfe61ad917cc3455ed8a29cb6613ca3118c08da76c703",
+          "docs/REVIEW-RUBRIC.md": "e58d6b896caf34181e91d8b9c3b29cf2dab0f7410e57eb07c880b85fcb3994dc",
+          "package-lock.json": "495f440084573e4b2664f87f41500ae791ec9e29fac9d0fe171b0677f601f039",
+          "package.json": "91fa5082cc35c2d4e8aaef9be393478c38a82e88d232241aa5dd892aff31af00",
+          "scripts/build-index.mjs": "c1e378c8e8fb8d785733eb85deeb1291a4bbb8669f42c04aa0f5cd445d30c0ca",
+          "scripts/check-chemistry-browser.py": "c65a86fc2282a500068d00e45ff61fa232b83fb567ff36cbdfc556349affd90b",
+          "scripts/check-live.py": "ea78a0ee70d02de215f657e8e3d644103ced454e9b13434be44fbb69fd00ec1d",
+          "scripts/check-practice-browser.py": "eb9692cb6aa605a0b8252fec36716067b080354adc23cc1f12a73b69bd077b45",
+          "scripts/check.mjs": "1aeba058d4dd6ea991e86a67eabd232d2cceb5585805cf135b12d8d41b0dd794",
+          "scripts/review-candidate.mjs": "7e40f818ca6cf760e084ecbfa2727b8acb03204d0ff042d86d3541aa5b16aa5c",
+          "subjects.json": "b16e1daa6f6ec37613b98aaf2b586def6e371770f05ea24b76519bd991e971f5",
+          "templates/index-early.html": "81d06218f75d5db8921bbff9dc14f1d5e217dd4b67db98437c2b8bbd8ccf2d2f",
+          "templates/index.html": "e96f06ce9f23c4e432f27db6c2bf3872965f721e3c206ab848c54682dbc101d3",
+          "templates/lesson-early.html": "1eade994a69ec9e7b17c38400aa00b9565e461342662fc8512d5188ee8caa89d",
+          "templates/lesson.html": "29801cbd21acbc24a0a6ca7e1c40433c3588f4f305ed8f5dc31ab656b7b05785",
+          "tests/chemistry.test.mjs": "4ceaac3c3ba78ae04cac01eac937f2df28051d0c1339d64b997912453a2671c1",
+          "tests/interactions.test.mjs": "55299b1c1228226b1d1a50bb5f9e25054d3dad0c0bea79d8931e3fa4679643d3",
+          "tests/libraries.test.mjs": "c18ea9114ec427ff95242ca96656938bf09bbcddaeef2333c39cd98d4dd31ff6",
+          "tests/subjects.test.mjs": "3b66f2b1cf87f1959581e4be5e41864720aaaf48f861198abc09b6c331756906",
+          "tests/test_docx.py": "d187972b2facb9ae106a86ee2a9c70cacace21f145c0dba6e1b55b6a9ad632de",
+          "tests/test_live.py": "8b053af2ee23072d3721cf478b11b43002ebbb3cad80ac467338eeea6dcb534c",
+          "tests/workflow.test.mjs": "2ded50ff296de6856789f7a8fad6035941b87ab2c79276cc78f6aa0ba9439ed3"
+        }
+      }
+    },
+    {
+      "file": "0017-final-review-similarity.html",
+      "library": "main",
+      "subject": "Geometry",
+      "title": "Final review: dilations and similar triangles",
+      "summary": "Review dilations from the origin, scale drawings, angles of similar triangles, and missing lengths with parallel segments, angle bisectors and crossing triangles.",
+      "topics": [
+        "Dilations",
+        "Scale drawings",
+        "Similar triangles"
+      ],
+      "published": "2026-12-13T13:51:33-05:00",
+      "review": {
+        "privacy": true,
+        "homeworkSeparation": true,
+        "accuracy": true,
+        "accessibility": false,
+        "coreUsability": true,
+        "limitations": [
+          "Independent review 2026-12-13: a reviewer who did not write the lesson checked it against the private study guide photos for homework separation, recomputed every number and figure coordinate, attempted the core tasks with comparisons closed, stepped every slideshow by keyboard, loaded it with scripts off, and checked rendered pages at 1280px and 390px wide; material findings were fixed and rechecked.",
+          "Concept videos are linked as MP4 files on the videos page, not embedded.",
+          "Actual reduced-motion preference testing, paginated print inspection and screen-reader use were outside the review scope."
+        ],
+        "sha256": "e45c4d31b564f0b7c96b1ddb89899ac35ec7e3dcf6c0470c51994766693ae5f8",
+        "dependencies": {
+          "assets/0017-lesson.css": "1c4c809840bd839e4aed0f607e0e9b9cd3c5132b0e0df139ff6af1f84be5d71b",
+          "assets/lesson.js": "5523b0bb799abf758917d2383f409ae4b94c6ccb29acc755ea7a66a880e03b89",
+          "assets/site.css": "8f2db3ddd602f0187b7dad96defa48ed490aaef95e0857e6ac698c8f09d2ff24",
+          "assets/worked-example.css": "ac456ba08309453cc71a2691caedfeade37ce792770097f0043fb2ca48cc14c5",
+          "assets/worked-example.js": "2c3aed00eb582dec2677e636ec152bd23898b66c75a3117fa3d3b19f10bad4a2"
+        },
+        "contract": {
+          ".agents/skills/geometry-teach/SKILL.md": "8e71ab478c36e6da63dda80275d8a0e6085fe3f08f8781b852966bc2c008563e",
+          ".agents/skills/homework-teach/SKILL.md": "1c1879656982c882898f71ef7d1f4cfd64f63f4499bd91a56bcf42d6b400e397",
+          ".agents/skills/homework-teach/references/early-grades.md": "97b27b4c1266a5e0e30db5ff0fad58a94052dc5ed17911cbb55a18c801ef1280",
+          ".agents/skills/homework-teach/references/independent-refinement.md": "bd3c0fcd0925758560934381f6c099ae1fdd750d236da9523956ff662fc67de9",
+          ".agents/skills/homework-teach/references/lesson-workflow.md": "1cd401e1ea3324c5ce19fe7d4da6a8ee2f3cfa78c366fbc69a7b8b7244328960",
+          ".agents/skills/homework-teach/references/new-subject.md": "11ed5f5c93e2bc5f1f1196c935cfc9db5ded7d0e26cc019607e9388d90d47c4b",
+          ".agents/skills/homework-teach/references/routing.md": "bb8848336c0c444f4293a9ac90ec817e8e587e68a78f034204097ee9124818f2",
+          ".agents/skills/homework-teach/scripts/read-docx.py": "3536a0d30c23a4e572fe41a944dbbb3b70955249a2711c9c3f2d204d6469eaf7",
+          "AGENTS.md": "6a5230e53ba221f58867f30f58afd9d437b5c14a077984052508488d4e7da5ab",
+          "README.md": "98e6b50e6003c09f989bfe61ad917cc3455ed8a29cb6613ca3118c08da76c703",
+          "docs/REVIEW-RUBRIC.md": "e58d6b896caf34181e91d8b9c3b29cf2dab0f7410e57eb07c880b85fcb3994dc",
+          "package-lock.json": "495f440084573e4b2664f87f41500ae791ec9e29fac9d0fe171b0677f601f039",
+          "package.json": "91fa5082cc35c2d4e8aaef9be393478c38a82e88d232241aa5dd892aff31af00",
+          "scripts/build-index.mjs": "c1e378c8e8fb8d785733eb85deeb1291a4bbb8669f42c04aa0f5cd445d30c0ca",
+          "scripts/check-chemistry-browser.py": "c65a86fc2282a500068d00e45ff61fa232b83fb567ff36cbdfc556349affd90b",
+          "scripts/check-live.py": "ea78a0ee70d02de215f657e8e3d644103ced454e9b13434be44fbb69fd00ec1d",
+          "scripts/check-practice-browser.py": "eb9692cb6aa605a0b8252fec36716067b080354adc23cc1f12a73b69bd077b45",
+          "scripts/check.mjs": "1aeba058d4dd6ea991e86a67eabd232d2cceb5585805cf135b12d8d41b0dd794",
+          "scripts/review-candidate.mjs": "7e40f818ca6cf760e084ecbfa2727b8acb03204d0ff042d86d3541aa5b16aa5c",
+          "subjects.json": "b16e1daa6f6ec37613b98aaf2b586def6e371770f05ea24b76519bd991e971f5",
+          "templates/index-early.html": "81d06218f75d5db8921bbff9dc14f1d5e217dd4b67db98437c2b8bbd8ccf2d2f",
+          "templates/index.html": "e96f06ce9f23c4e432f27db6c2bf3872965f721e3c206ab848c54682dbc101d3",
+          "templates/lesson-early.html": "1eade994a69ec9e7b17c38400aa00b9565e461342662fc8512d5188ee8caa89d",
+          "templates/lesson.html": "29801cbd21acbc24a0a6ca7e1c40433c3588f4f305ed8f5dc31ab656b7b05785",
+          "tests/chemistry.test.mjs": "4ceaac3c3ba78ae04cac01eac937f2df28051d0c1339d64b997912453a2671c1",
+          "tests/interactions.test.mjs": "55299b1c1228226b1d1a50bb5f9e25054d3dad0c0bea79d8931e3fa4679643d3",
+          "tests/libraries.test.mjs": "c18ea9114ec427ff95242ca96656938bf09bbcddaeef2333c39cd98d4dd31ff6",
+          "tests/subjects.test.mjs": "3b66f2b1cf87f1959581e4be5e41864720aaaf48f861198abc09b6c331756906",
+          "tests/test_docx.py": "d187972b2facb9ae106a86ee2a9c70cacace21f145c0dba6e1b55b6a9ad632de",
+          "tests/test_live.py": "8b053af2ee23072d3721cf478b11b43002ebbb3cad80ac467338eeea6dcb534c",
+          "tests/workflow.test.mjs": "2ded50ff296de6856789f7a8fad6035941b87ab2c79276cc78f6aa0ba9439ed3"
+        }
+      }
+    },
+    {
+      "file": "0018-final-review-triangle-inequalities.html",
+      "library": "main",
+      "subject": "Geometry",
+      "title": "Final review: sides, angles and the triangle inequality",
+      "summary": "Review for a semester final: order angles from side lengths and sides from angles, test whether three lengths make a triangle, find the range for a third side, and use the Hinge Theorem.",
+      "topics": [
+        "Triangle inequality",
+        "Angle-side order",
+        "Hinge Theorem"
+      ],
+      "published": "2026-12-13T13:51:33-05:00",
+      "review": {
+        "privacy": true,
+        "homeworkSeparation": true,
+        "accuracy": true,
+        "accessibility": false,
+        "coreUsability": true,
+        "limitations": [
+          "Independent review 2026-12-13: a reviewer who did not write the lesson checked it against the private study guide photos for homework separation, recomputed every number and figure coordinate, attempted the core tasks with comparisons closed, stepped every slideshow by keyboard, loaded it with scripts off, and checked rendered pages at 1280px and 390px wide; material findings were fixed and rechecked.",
+          "Concept videos are linked as MP4 files on the videos page, not embedded.",
+          "Actual reduced-motion preference testing, paginated print inspection and screen-reader use were outside the review scope."
+        ],
+        "sha256": "398b9336bbbc0f9a8222b451cbb6feb0bc0213d724e72f24799be04cb42c8e39",
+        "dependencies": {
+          "assets/isosceles-check.js": "ada9989bc698938b253aaa047f95730d10ceeb57edd48a9949c35bbdcd93c98c",
+          "assets/lesson.js": "5523b0bb799abf758917d2383f409ae4b94c6ccb29acc755ea7a66a880e03b89",
+          "assets/site.css": "8f2db3ddd602f0187b7dad96defa48ed490aaef95e0857e6ac698c8f09d2ff24",
+          "assets/worked-example.css": "ac456ba08309453cc71a2691caedfeade37ce792770097f0043fb2ca48cc14c5",
+          "assets/worked-example.js": "2c3aed00eb582dec2677e636ec152bd23898b66c75a3117fa3d3b19f10bad4a2"
+        },
+        "contract": {
+          ".agents/skills/geometry-teach/SKILL.md": "8e71ab478c36e6da63dda80275d8a0e6085fe3f08f8781b852966bc2c008563e",
+          ".agents/skills/homework-teach/SKILL.md": "1c1879656982c882898f71ef7d1f4cfd64f63f4499bd91a56bcf42d6b400e397",
+          ".agents/skills/homework-teach/references/early-grades.md": "97b27b4c1266a5e0e30db5ff0fad58a94052dc5ed17911cbb55a18c801ef1280",
+          ".agents/skills/homework-teach/references/independent-refinement.md": "bd3c0fcd0925758560934381f6c099ae1fdd750d236da9523956ff662fc67de9",
+          ".agents/skills/homework-teach/references/lesson-workflow.md": "1cd401e1ea3324c5ce19fe7d4da6a8ee2f3cfa78c366fbc69a7b8b7244328960",
+          ".agents/skills/homework-teach/references/new-subject.md": "11ed5f5c93e2bc5f1f1196c935cfc9db5ded7d0e26cc019607e9388d90d47c4b",
+          ".agents/skills/homework-teach/references/routing.md": "bb8848336c0c444f4293a9ac90ec817e8e587e68a78f034204097ee9124818f2",
+          ".agents/skills/homework-teach/scripts/read-docx.py": "3536a0d30c23a4e572fe41a944dbbb3b70955249a2711c9c3f2d204d6469eaf7",
+          "AGENTS.md": "6a5230e53ba221f58867f30f58afd9d437b5c14a077984052508488d4e7da5ab",
+          "README.md": "98e6b50e6003c09f989bfe61ad917cc3455ed8a29cb6613ca3118c08da76c703",
+          "docs/REVIEW-RUBRIC.md": "e58d6b896caf34181e91d8b9c3b29cf2dab0f7410e57eb07c880b85fcb3994dc",
+          "package-lock.json": "495f440084573e4b2664f87f41500ae791ec9e29fac9d0fe171b0677f601f039",
+          "package.json": "91fa5082cc35c2d4e8aaef9be393478c38a82e88d232241aa5dd892aff31af00",
+          "scripts/build-index.mjs": "c1e378c8e8fb8d785733eb85deeb1291a4bbb8669f42c04aa0f5cd445d30c0ca",
+          "scripts/check-chemistry-browser.py": "c65a86fc2282a500068d00e45ff61fa232b83fb567ff36cbdfc556349affd90b",
+          "scripts/check-live.py": "ea78a0ee70d02de215f657e8e3d644103ced454e9b13434be44fbb69fd00ec1d",
+          "scripts/check-practice-browser.py": "eb9692cb6aa605a0b8252fec36716067b080354adc23cc1f12a73b69bd077b45",
+          "scripts/check.mjs": "1aeba058d4dd6ea991e86a67eabd232d2cceb5585805cf135b12d8d41b0dd794",
+          "scripts/review-candidate.mjs": "7e40f818ca6cf760e084ecbfa2727b8acb03204d0ff042d86d3541aa5b16aa5c",
+          "subjects.json": "b16e1daa6f6ec37613b98aaf2b586def6e371770f05ea24b76519bd991e971f5",
+          "templates/index-early.html": "81d06218f75d5db8921bbff9dc14f1d5e217dd4b67db98437c2b8bbd8ccf2d2f",
+          "templates/index.html": "e96f06ce9f23c4e432f27db6c2bf3872965f721e3c206ab848c54682dbc101d3",
+          "templates/lesson-early.html": "1eade994a69ec9e7b17c38400aa00b9565e461342662fc8512d5188ee8caa89d",
+          "templates/lesson.html": "29801cbd21acbc24a0a6ca7e1c40433c3588f4f305ed8f5dc31ab656b7b05785",
+          "tests/chemistry.test.mjs": "4ceaac3c3ba78ae04cac01eac937f2df28051d0c1339d64b997912453a2671c1",
+          "tests/interactions.test.mjs": "55299b1c1228226b1d1a50bb5f9e25054d3dad0c0bea79d8931e3fa4679643d3",
+          "tests/libraries.test.mjs": "c18ea9114ec427ff95242ca96656938bf09bbcddaeef2333c39cd98d4dd31ff6",
           "tests/subjects.test.mjs": "3b66f2b1cf87f1959581e4be5e41864720aaaf48f861198abc09b6c331756906",
           "tests/test_docx.py": "d187972b2facb9ae106a86ee2a9c70cacace21f145c0dba6e1b55b6a9ad632de",
           "tests/test_live.py": "8b053af2ee23072d3721cf478b11b43002ebbb3cad80ac467338eeea6dcb534c",

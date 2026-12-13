@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Review points, lines and planes, segment addition, angle pairs, vertical angles and linear pairs, the distance formula, and conditional statements for a semester final.">
+  <title>Final review: points, segments and angle pairs</title>
+  <link rel="stylesheet" href="../assets/site.css?v=20261119-d1">
+  <link rel="stylesheet" href="../assets/worked-example.css?v=20261119-d1">
+  <link rel="stylesheet" href="../assets/0013-lesson.css">
+  <script src="../assets/lesson.js?v=20261105-r9" defer></script>
+  <script src="../assets/worked-example.js?v=20261119-d1" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="lesson">
+    <header>
+      <a class="return-link" href="../index.html">← Lesson library</a>
+      <p class="subject-tag" data-subject="geometry">Geometry · Final review · Foundations</p>
+      <h1>Final review: points, segments and angle pairs</h1>
+      <p class="lead">This review walks back through the first ideas of the course so you can work them quickly on a semester final: naming points and planes, adding segments and angles, angle pairs where lines cross, distance on a grid, and if-then statements.</p>
+      <h2 class="jump-title" id="contents-title">What’s in this review</h2>
+      <ul class="jump-nav" aria-labelledby="contents-title">
+        <li><a href="#videos">Concept videos</a></li>
+        <li><a href="#warmup">Warm-up</a></li>
+        <li><a href="#points">Points and planes</a></li>
+        <li><a href="#segments">Segment addition</a></li>
+        <li><a href="#angle-names">Angle pairs</a></li>
+        <li><a href="#angle-addition">Angle addition</a></li>
+        <li><a href="#crossing">Crossing lines</a></li>
+        <li><a href="#x-and-y">Find x and y</a></li>
+        <li><a href="#distance">Distance</a></li>
+        <li><a href="#conditionals">If-then statements</a></li>
+        <li><a href="#practice">Your turn</a></li>
+        <li><a href="#glossary">Glossary</a></li>
+      </ul>
+    </header>
+
+    <section id="videos" aria-labelledby="videos-title">
+      <h2 id="videos-title">Concept videos</h2>
+      <p>Each short video walks one idea from this review with its own example. Watch one before its section, or after, to hear it a second way.</p>
+      <ul class="video-list">
+        <li><a href="../videos/index.html#v-segment-addition">Segment addition with algebra</a></li>
+        <li><a href="../videos/index.html#v-angle-pairs">Complementary, supplementary, linear and vertical angles</a></li>
+        <li><a href="../videos/index.html#v-distance-formula">The distance formula</a></li>
+        <li><a href="../videos/index.html#v-conditionals">Conditionals, converses and biconditionals</a></li>
+      </ul>
+      <p><a href="#glossary">Open the glossary</a> for any word or symbol you want to check.</p>
+    </section>
+
+    <section id="warmup" aria-labelledby="warmup-title">
+      <h2 id="warmup-title">Warm-up</h2>
+      <p>Most problems below end in a one-step or two-step equation, or in a square and a square root. Try these two before you start.</p>
+      <ol class="practice-list lettered">
+        <li><p class="statement">1. Solve 3n + 5 = n + 19.</p><div class="blank" aria-hidden="true"></div></li>
+        <li><p class="statement">2. Find (−7)² and 4 − (−9).</p><div class="blank" aria-hidden="true"></div></li>
+      </ol>
+      <details class="comparison"><summary>Compare the warm-up</summary><p>1. Subtract n from both sides: 2n + 5 = 19. Subtract 5: 2n = 14. Divide by 2: <strong>n = 7</strong>. Check: 3(7) + 5 = 26 and 7 + 19 = 26.</p><p>2. (−7)² = (−7)(−7) = <strong>49</strong>, positive. 4 − (−9) = 4 + 9 = <strong>13</strong>. If you wrote −49 or −5, watch the signs: both mistakes come back in the distance formula.</p></details>
+    </section>
+
+    <section class="define-block" id="points" aria-labelledby="points-title">
+      <p class="eyebrow">Words to know</p>
+      <h2 id="points-title">Points, lines and planes on a box</h2>
+      <p>A box is a good test of these words because its faces are flat <a href="#plane">planes</a> and its edges lie on <a href="#line">lines</a>. Each corner is a <a href="#point">point</a>.</p>
+      <div class="define-grid">
+        <figure class="labeled-diagram"><svg viewBox="0 0 580 340" role="img" aria-labelledby="s1-t" aria-describedby="s1-d"><title id="s1-t">A box with lettered corners and one extra point</title><desc id="s1-d">A rectangular box drawn in perspective. Front face S R V W, with S top left, R top right, V bottom right and W bottom left. Back corners P, Q, U and T sit up and to the right of S, R, V and W. Edges from T are hidden and drawn dashed. Point M is the midpoint of the top front edge S R. The front face is shaded and labeled plane S R V. Points S, M and R are highlighted on one line and labeled collinear. Point Q is labeled as not in plane S R V.</desc><path class="dg-fill" d="M 110.00 140.00 L 350.00 140.00 L 350.00 290.00 L 110.00 290.00 Z"/><path class="dg-faint" d="M 210.00 70.00 L 210.00 220.00"/><path class="dg-faint" d="M 210.00 220.00 L 450.00 220.00"/><path class="dg-faint" d="M 210.00 220.00 L 110.00 290.00"/><path class="dg-line" d="M 110.00 140.00 L 350.00 140.00"/><path class="dg-line" d="M 350.00 140.00 L 350.00 290.00"/><path class="dg-line" d="M 350.00 290.00 L 110.00 290.00"/><path class="dg-line" d="M 110.00 290.00 L 110.00 140.00"/><path class="dg-line" d="M 110.00 140.00 L 210.00 70.00"/><path class="dg-line" d="M 210.00 70.00 L 450.00 70.00"/><path class="dg-line" d="M 450.00 70.00 L 350.00 140.00"/><path class="dg-line" d="M 450.00 70.00 L 450.00 220.00"/><path class="dg-line" d="M 450.00 220.00 L 350.00 290.00"/><path class="dg-red" d="M 110.00 140.00 L 350.00 140.00"/><circle class="dg-ring-sun" cx="450.00" cy="70.00" r="9"/><circle class="dg-dot" cx="110.00" cy="140.00" r="4.5"/><circle class="dg-dot" cx="350.00" cy="140.00" r="4.5"/><circle class="dg-dot" cx="350.00" cy="290.00" r="4.5"/><circle class="dg-dot" cx="110.00" cy="290.00" r="4.5"/><circle class="dg-dot" cx="210.00" cy="70.00" r="4.5"/><circle class="dg-dot" cx="450.00" cy="70.00" r="4.5"/><circle class="dg-dot" cx="450.00" cy="220.00" r="4.5"/><circle class="dg-dot" cx="210.00" cy="220.00" r="4.5"/><circle class="dg-dot" cx="230.00" cy="140.00" r="4.5"/><text class="dg-label" x="88.00" y="144.00">S</text><text class="dg-label" x="358.00" y="160.00">R</text><text class="dg-label" x="358.00" y="308.00">V</text><text class="dg-label" x="88.00" y="308.00">W</text><text class="dg-label" x="190.00" y="64.00">P</text><text class="dg-label" x="458.00" y="64.00">Q</text><text class="dg-label" x="458.00" y="226.00">U</text><text class="dg-label" x="218.00" y="212.00">T</text><text class="dg-label" x="224.00" y="164.00">M</text><path class="dg-leader" d="M 200.00 134.00 L 80 42"/><text class="dg-label-red" x="18.00" y="34.00">S, M, R: collinear</text><path class="dg-leader" d="M 230 250 L 230 312"/><text class="dg-label-blue" x="230.00" y="330.00" text-anchor="middle">plane SRV (front face): coplanar</text><path class="dg-leader" d="M 462 76 L 486 104"/><text class="dg-small" x="470.00" y="122.00">Q: not in</text><text class="dg-small" x="470.00" y="140.00">plane SRV</text></svg><figcaption>The front face is plane SRV. S, M and R are on one edge. Q is a back corner, off the front face.</figcaption></figure>
+        <dl class="define-list">
+          <div><dt><span class="key key-red" aria-hidden="true"></span><a href="#collinear">Collinear points</a></dt><dd>Points that all lie on one line.<span class="in-diagram">In the diagram: S, M and R, on the top front edge.</span></dd></div>
+          <div><dt><span class="key key-blue" aria-hidden="true"></span><a href="#coplanar">Coplanar points</a></dt><dd>Points that all lie in one plane.<span class="in-diagram">In the diagram: S, R, V, W and M, all on the shaded front face.</span></dd></div>
+          <div><dt><span class="key key-sun" aria-hidden="true"></span>Not coplanar</dt><dd>A set of points that no single plane holds.<span class="in-diagram">In the diagram: S, R, V and Q. The front face holds S, R and V, but Q is behind it.</span></dd></div>
+          <div><dt><span class="key" aria-hidden="true"></span><a href="#line">Line</a> and <a href="#plane">plane</a></dt><dd>A line is named by two of its points; a plane by three points that are not on one line.<span class="in-diagram">In the diagram: line SR runs along the red edge; plane SRV is the shaded face.</span></dd></div>
+        </dl>
+      </div>
+      <p class="rule"><strong>Two postulates to lean on</strong> Through any two points there is exactly one line. Through any three points that are not on one line there is exactly one plane. So any three points are always coplanar; four points might not be.</p>
+      <p>Two traps on a box. First, no three corners of a box are collinear: you need a point that sits partway along an edge, like M. Second, a plane does not have to be a face. The four corners at the ends of two parallel edges, such as S, R, U and T, lie in one slanted plane that cuts through the box.</p>
+      <article class="task" aria-labelledby="box-task-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="box-task-title">Read the box</h3>
+        <div class="task-split">
+          <figure><svg viewBox="80 40 400 270" role="img" aria-labelledby="s2-t" aria-describedby="s2-d"><title id="s2-t">The same lettered box</title><desc id="s2-d">The same rectangular box: front face S R V W, back corners P, Q, U and T, hidden edges from T dashed, and point M at the midpoint of edge S R. Nothing is highlighted.</desc><path class="dg-faint" d="M 210.00 70.00 L 210.00 220.00"/><path class="dg-faint" d="M 210.00 220.00 L 450.00 220.00"/><path class="dg-faint" d="M 210.00 220.00 L 110.00 290.00"/><path class="dg-line" d="M 110.00 140.00 L 350.00 140.00"/><path class="dg-line" d="M 350.00 140.00 L 350.00 290.00"/><path class="dg-line" d="M 350.00 290.00 L 110.00 290.00"/><path class="dg-line" d="M 110.00 290.00 L 110.00 140.00"/><path class="dg-line" d="M 110.00 140.00 L 210.00 70.00"/><path class="dg-line" d="M 210.00 70.00 L 450.00 70.00"/><path class="dg-line" d="M 450.00 70.00 L 350.00 140.00"/><path class="dg-line" d="M 450.00 70.00 L 450.00 220.00"/><path class="dg-line" d="M 450.00 220.00 L 350.00 290.00"/><circle class="dg-dot" cx="110.00" cy="140.00" r="4.5"/><circle class="dg-dot" cx="350.00" cy="140.00" r="4.5"/><circle class="dg-dot" cx="350.00" cy="290.00" r="4.5"/><circle class="dg-dot" cx="110.00" cy="290.00" r="4.5"/><circle class="dg-dot" cx="210.00" cy="70.00" r="4.5"/><circle class="dg-dot" cx="450.00" cy="70.00" r="4.5"/><circle class="dg-dot" cx="450.00" cy="220.00" r="4.5"/><circle class="dg-dot" cx="210.00" cy="220.00" r="4.5"/><circle class="dg-dot" cx="230.00" cy="140.00" r="4.5"/><text class="dg-label" x="88.00" y="144.00">S</text><text class="dg-label" x="358.00" y="160.00">R</text><text class="dg-label" x="358.00" y="308.00">V</text><text class="dg-label" x="88.00" y="308.00">W</text><text class="dg-label" x="190.00" y="64.00">P</text><text class="dg-label" x="458.00" y="64.00">Q</text><text class="dg-label" x="458.00" y="226.00">U</text><text class="dg-label" x="218.00" y="212.00">T</text><text class="dg-label" x="224.00" y="164.00">M</text></svg><figcaption>Front face S R V W; back corners P, Q, U, T; M is the midpoint of edge S R. Hidden edges are dashed.</figcaption></figure>
+          <div>
+            <ol class="practice-list lettered">
+              <li><p class="statement">A. Are P, Q and M collinear? Say how you know.</p><div class="blank" aria-hidden="true"></div></li>
+              <li><p class="statement">B. Name four or more coplanar points that include both M and T.</p><div class="blank" aria-hidden="true"></div></li>
+              <li><p class="statement">C. Are W, V, U and Q coplanar?</p><div class="blank" aria-hidden="true"></div></li>
+            </ol>
+            <details class="hint"><summary>Hint · Look for edges, then faces, then slanted planes</summary><p>For collinear, all the points must sit on one straight edge or line. For coplanar, first check the six faces. If no face works, look for two parallel edges: their four ends make a plane.</p></details>
+            <details class="comparison"><summary>Compare A</summary><p>No. P and Q are on the back top edge; M is on the front top edge. No single line passes through all three. (They are coplanar, though: all three are on the top face.)</p></details>
+            <details class="comparison"><summary>Compare B</summary><p>No face holds both M (front top edge) and T (back bottom corner). Use the parallel edges SR and TU: <strong>S, M, R, U and T</strong> all lie in one slanted plane. Any four of them that include M and T work.</p></details>
+            <details class="comparison"><summary>Compare C</summary><p>No. W, V and U are not on one line, so exactly one plane holds them: the bottom face. Q is on the top face, above U, so it is not in that plane. No plane holds all four.</p></details>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="worked" id="segments" aria-labelledby="seg-title">
+      <header class="worked-head">
+        <p class="eyebrow">Problem type 1</p>
+        <h2 id="seg-title">Segment addition with algebra</h2>
+        <p class="worked-goal">Use this when a point is <a href="#between">between</a> the endpoints of a <a href="#segment">segment</a> and the lengths are numbers or expressions. The rule is the <a href="#seg-add">Segment Addition Postulate</a>: part + part = whole.</p>
+      </header>
+      
+      <div class="deck" data-deck aria-roledescription="slideshow" aria-labelledby="seg-title">
+        <ol class="deck-slides">
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 360 200" role="img" aria-labelledby="s3-t" aria-describedby="s3-d"><title id="s3-t">Q between P and R</title><desc id="s3-d">Segment P R with point Q between P and R. Above P Q: 2x + 3. Above Q R: 5x − 4. A bracket under the whole segment P R reads 6x + 5. Point Q is highlighted.</desc><path class="dg-line" d="M 30.00 96.00 L 139.76 96.00"/><path class="dg-line" d="M 139.76 96.00 L 330.00 96.00"/><circle class="dg-dot" cx="30.00" cy="96.00" r="4.5"/><circle class="dg-ring-red" cx="139.76" cy="96.00" r="6"/><circle class="dg-dot" cx="330.00" cy="96.00" r="4.5"/><text class="dg-label" x="24.00" y="124.00">P</text><text class="dg-label" x="133.76" y="124.00">Q</text><text class="dg-label" x="324.00" y="124.00">R</text><text class="dg-small" x="84.88" y="80.00" text-anchor="middle">2x + 3</text><text class="dg-small" x="234.88" y="80.00" text-anchor="middle">5x − 4</text><path class="dg-thin" d="M 30 140 L 30 150 L 330 150 L 330 140"/><text class="dg-small" x="180.00" y="176.00" text-anchor="middle">6x + 5</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Read the picture</p><h3>Q is between P and R</h3><p class="slide-math">PQ = 2x + 3, QR = 5x − 4, PR = 6x + 5</p><p>Q sits on the segment, so the two short pieces make the long one. All three lengths are written with x.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 360 200" role="img" aria-labelledby="s4-t" aria-describedby="s4-d"><title id="s4-t">Both pieces and the whole</title><desc id="s4-d">Segment P R with point Q between P and R. Above P Q: 2x + 3. Above Q R: 5x − 4. A bracket under the whole segment P R reads 6x + 5. Both pieces are highlighted in red and the bracket is red.</desc><path class="dg-red" d="M 30.00 96.00 L 139.76 96.00"/><path class="dg-red" d="M 139.76 96.00 L 330.00 96.00"/><circle class="dg-dot" cx="30.00" cy="96.00" r="4.5"/><circle class="dg-dot" cx="139.76" cy="96.00" r="4.5"/><circle class="dg-dot" cx="330.00" cy="96.00" r="4.5"/><text class="dg-label" x="24.00" y="124.00">P</text><text class="dg-label" x="133.76" y="124.00">Q</text><text class="dg-label" x="324.00" y="124.00">R</text><text class="dg-label-red" x="84.88" y="80.00" text-anchor="middle">2x + 3</text><text class="dg-label-red" x="234.88" y="80.00" text-anchor="middle">5x − 4</text><path class="dg-red-thin" d="M 30 140 L 30 150 L 330 150 L 330 140"/><text class="dg-label-red" x="180.00" y="176.00" text-anchor="middle">6x + 5</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Use the postulate</p><h3>Part + part = whole</h3><p class="slide-math">PQ + QR = PR</p><p>This is the Segment Addition Postulate. Write it with letters first, so you know which length goes where.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 360 200" role="img" aria-labelledby="s5-t" aria-describedby="s5-d"><title id="s5-t">The expressions in use</title><desc id="s5-d">Segment P R with point Q between P and R. Above P Q: 2x + 3. Above Q R: 5x − 4. A bracket under the whole segment P R reads 6x + 5. All three expressions are red.</desc><path class="dg-line" d="M 30.00 96.00 L 139.76 96.00"/><path class="dg-line" d="M 139.76 96.00 L 330.00 96.00"/><circle class="dg-dot" cx="30.00" cy="96.00" r="4.5"/><circle class="dg-dot" cx="139.76" cy="96.00" r="4.5"/><circle class="dg-dot" cx="330.00" cy="96.00" r="4.5"/><text class="dg-label" x="24.00" y="124.00">P</text><text class="dg-label" x="133.76" y="124.00">Q</text><text class="dg-label" x="324.00" y="124.00">R</text><text class="dg-label-red" x="84.88" y="80.00" text-anchor="middle">2x + 3</text><text class="dg-label-red" x="234.88" y="80.00" text-anchor="middle">5x − 4</text><path class="dg-thin" d="M 30 140 L 30 150 L 330 150 L 330 140"/><text class="dg-label-red" x="180.00" y="176.00" text-anchor="middle">6x + 5</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Substitute</p><h3>Put the expressions in</h3><p class="slide-math">(2x + 3) + (5x − 4) = 6x + 5</p><p>Combine like terms on the left: 2x + 5x = 7x and 3 − 4 = −1.</p><p>That gives 7x − 1 = 6x + 5.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 360 200" role="img" aria-labelledby="s6-t" aria-describedby="s6-d"><title id="s6-t">x found</title><desc id="s6-d">Segment P R with point Q between P and R. Above P Q: 2x + 3. Above Q R: 5x − 4. A bracket under the whole segment P R reads 6x + 5. A blue note under the figure reads x = 6.</desc><path class="dg-line" d="M 30.00 96.00 L 139.76 96.00"/><path class="dg-line" d="M 139.76 96.00 L 330.00 96.00"/><circle class="dg-dot" cx="30.00" cy="96.00" r="4.5"/><circle class="dg-dot" cx="139.76" cy="96.00" r="4.5"/><circle class="dg-dot" cx="330.00" cy="96.00" r="4.5"/><text class="dg-label" x="24.00" y="124.00">P</text><text class="dg-label" x="133.76" y="124.00">Q</text><text class="dg-label" x="324.00" y="124.00">R</text><text class="dg-small" x="84.88" y="80.00" text-anchor="middle">2x + 3</text><text class="dg-small" x="234.88" y="80.00" text-anchor="middle">5x − 4</text><path class="dg-thin" d="M 30 140 L 30 150 L 330 150 L 330 140"/><text class="dg-small" x="180.00" y="176.00" text-anchor="middle">6x + 5</text><text class="dg-label-blue" x="180.00" y="196.00" text-anchor="middle">x = 6</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Solve for x</p><h3>Get x alone</h3><p class="slide-math">7x − 1 = 6x + 5 → x = 6</p><p>Subtract 6x from both sides: x − 1 = 5. Add 1: x = 6.</p><p>x is not a length. It is only the key to the lengths.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 360 200" role="img" aria-labelledby="s7-t" aria-describedby="s7-d"><title id="s7-t">The three lengths</title><desc id="s7-d">Segment P R with Q between P and R, drawn to scale. P Q is labeled 15, Q R is labeled 26 and the whole P R is labeled 41, all in blue.</desc><path class="dg-blue" d="M 30.00 96.00 L 139.76 96.00"/><path class="dg-blue" d="M 139.76 96.00 L 330.00 96.00"/><circle class="dg-dot" cx="30.00" cy="96.00" r="4.5"/><circle class="dg-dot" cx="139.76" cy="96.00" r="4.5"/><circle class="dg-dot" cx="330.00" cy="96.00" r="4.5"/><text class="dg-label" x="24.00" y="124.00">P</text><text class="dg-label" x="133.76" y="124.00">Q</text><text class="dg-label" x="324.00" y="124.00">R</text><text class="dg-label-blue" x="84.88" y="80.00" text-anchor="middle">PQ = 15</text><text class="dg-label-blue" x="234.88" y="80.00" text-anchor="middle">QR = 26</text><path class="dg-blue-thin" d="M 30 140 L 30 150 L 330 150 L 330 140"/><text class="dg-label-blue" x="180.00" y="176.00" text-anchor="middle">PR = 41</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Substitute back</p><h3>Find each length</h3><p class="slide-math">PQ = 15, QR = 26, PR = 41</p><p>PQ = 2(6) + 3 = 15. QR = 5(6) − 4 = 26. PR = 6(6) + 5 = 41.</p><p>Check: 15 + 26 = 41. The parts add to the whole.</p></div>
+          </li>
+        </ol>
+        <div class="deck-controls" data-deck-controls hidden>
+          <button type="button" class="secondary" data-deck-prev><span aria-hidden="true">←</span> Back</button>
+          <p class="deck-count" data-deck-count aria-live="polite"></p>
+          <button type="button" data-deck-next>Next step <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="deck-dots" data-deck-dots hidden></div>
+        <p class="deck-hint" data-deck-hint hidden>Tip: the arrow keys also move through the steps.</p>
+      </div>
+      
+      <div class="steps-block">
+        <h3>The steps</h3>
+        <ol class="steps">
+          <li><p class="step-do">Write the postulate with letters.</p><p class="step-math">PQ + QR = PR</p><details class="why"><summary>Why?</summary><p>The Segment Addition Postulate says that if Q is between P and R, the two pieces add up to the whole segment. Writing letters first keeps the whole on its own side.</p></details></li>
+          <li><p class="step-do">Substitute the expressions.</p><p class="step-math">(2x + 3) + (5x − 4) = 6x + 5</p><details class="why"><summary>Why?</summary><p>Each length is equal to its expression, so you can replace one with the other.</p></details></li>
+          <li><p class="step-do">Combine like terms and solve for x.</p><p class="step-math">7x − 1 = 6x + 5 → x = 6</p><details class="why"><summary>Why?</summary><p>Doing the same operation to both sides keeps the equation balanced (the properties of equality).</p></details></li>
+          <li><p class="step-do">Substitute x back into every length you were asked for.</p><p class="step-math">PQ = 15, QR = 26, PR = 41</p><details class="why"><summary>Why?</summary><p>The question asks for lengths, not x. A common slip is to stop at x = 6.</p></details></li>
+          <li><p class="step-do">Check that the parts add to the whole.</p><p class="step-math">15 + 26 = 41 ✓</p><details class="why"><summary>Why?</summary><p>If the check fails, there is an arithmetic or sign error. Also check every length is positive: a segment cannot have a negative length.</p></details></li>
+        </ol>
+      </div>
+      <p>With plain numbers the same rule works with subtraction: if the whole is known and one part is known, the other part is whole − part.</p>
+      <article class="task" aria-labelledby="seg-task-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="seg-task-title">Lengths with x on both sides</h3>
+        <div class="task-split">
+          <figure><svg viewBox="0 0 360 200" role="img" aria-labelledby="s8-t" aria-describedby="s8-d"><title id="s8-t">E between D and F</title><desc id="s8-d">Segment D F with point E between D and F. Above D E: 4x + 1. Above E F: 3x + 7. A bracket under the whole segment D F reads 9x − 10.</desc><path class="dg-line" d="M 30.00 96.00 L 186.34 96.00"/><path class="dg-line" d="M 186.34 96.00 L 330.00 96.00"/><circle class="dg-dot" cx="30.00" cy="96.00" r="4.5"/><circle class="dg-dot" cx="186.34" cy="96.00" r="4.5"/><circle class="dg-dot" cx="330.00" cy="96.00" r="4.5"/><text class="dg-label" x="24.00" y="124.00">D</text><text class="dg-label" x="180.34" y="124.00">E</text><text class="dg-label" x="324.00" y="124.00">F</text><text class="dg-small" x="108.17" y="80.00" text-anchor="middle">4x + 1</text><text class="dg-small" x="258.17" y="80.00" text-anchor="middle">3x + 7</text><path class="dg-thin" d="M 30 140 L 30 150 L 330 150 L 330 140"/><text class="dg-small" x="180.00" y="176.00" text-anchor="middle">9x − 10</text></svg><figcaption>E is between D and F. DE = 4x + 1, EF = 3x + 7 and DF = 9x − 10.</figcaption></figure>
+          <div>
+            <p>Find x, then find DE, EF and DF. Write the postulate with letters first.</p>
+            <div class="blank" aria-hidden="true"></div>
+            <details class="hint"><summary>Hint · After you substitute</summary><p>Combine the left side into one expression. Then move the x-terms to one side and the numbers to the other.</p></details>
+            <form class="practice" data-practice data-expected="9"
+              data-hint="Write DE + EF = DF, substitute, and combine like terms before solving. Try again."
+              data-mistakes='{"37":"37 is a length. This check asks for x. Find x first, then use it for each length.","-9":"Check the signs when you move terms across the equals sign, then retry."}'
+              data-success="That value of x fits. Now find all three lengths and check that the parts add to the whole.">
+              <label for="seg-x">Value of x</label>
+              <input id="seg-x" type="number" step="any" required>
+              <button type="submit" disabled>Check this new example</button>
+              <p data-feedback role="status" aria-live="polite"></p>
+            </form>
+            <details class="comparison"><summary>Compare your reasoning</summary><p>DE + EF = DF, so (4x + 1) + (3x + 7) = 9x − 10. Then 7x + 8 = 9x − 10. Subtract 7x: 8 = 2x − 10. Add 10: 18 = 2x, so <strong>x = 9</strong>. DE = 4(9) + 1 = 37, EF = 3(9) + 7 = 34, DF = 9(9) − 10 = 71. Check: 37 + 34 = 71. If you stopped at x = 9, go back: the question asked for lengths too.</p></details>
+          </div>
+        </div>
+      </article>
+      <p class="watch-link"><a href="../videos/index.html#v-segment-addition">Watch: Segment addition with algebra</a></p>
+    </section>
+
+    <section class="define-block" id="angle-names" aria-labelledby="pairs-title">
+      <p class="eyebrow">Words to know</p>
+      <h2 id="pairs-title">Name the angle pairs</h2>
+      <p>An <a href="#angle">angle</a> is named with three letters, vertex in the middle: ∠EOD has its corner at O. Each pair below is about two angles and how they sit or what they add to.</p>
+      <div class="define-grid">
+        <figure class="labeled-diagram"><svg viewBox="78 36 424 306" role="img" aria-labelledby="s9-t" aria-describedby="s9-d"><title id="s9-t">Rays from one point O</title><desc id="s9-d">Two lines cross at O: line A E runs left to right, and line B F slants from upper left to lower right. Two more rays start at O: O D, 35 degrees above O E, and O C, straight up, with a right-angle box between O E and O C. Angle E O D is marked 35 degrees with a red arc and angle D O C is marked 55 degrees with a blue arc; these two are adjacent and complementary. Angle C O B is marked 35 degrees. Angle B O A and angle E O F are each marked 55 degrees with yellow arcs; they are vertical angles. A large green dashed arc marks angle B O E, 125 degrees, which forms a linear pair with angle B O A. Rays O A and O E are opposite rays.</desc><path class="dg-line" d="M 120.00 190.00 L 460.00 190.00"/><path class="dg-line" d="M 203.96 67.13 L 376.04 312.87"/><path class="dg-line" d="M 290.00 190.00 L 290.00 60.00"/><path class="dg-line" d="M 290.00 190.00 L 400.59 112.57"/><path class="dg-thin" d="M 306.00 190.00 L 306.00 174.00 L 290.00 174.00"/><path class="dg-green" d="M 390.00 190.00 A 100 100 0 0 0 232.64 108.08"/><path class="dg-red" d="M 342.00 190.00 A 52 52 0 0 0 332.60 160.17"/><path class="dg-blue" d="M 332.60 160.17 A 52 52 0 0 0 290.00 138.00"/><path class="dg-thin" d="M 290.00 150.00 A 40 40 0 0 0 267.06 157.23"/><path class="dg-sun" d="M 264.76 153.96 A 44 44 0 0 0 246.00 190.00"/><path class="dg-sun" d="M 315.24 226.04 A 44 44 0 0 0 334.00 190.00"/><text class="dg-label-red" x="364.00" y="178.00" text-anchor="middle">35°</text><text class="dg-label-blue" x="323.25" y="131.14" text-anchor="middle">55°</text><text class="dg-small" x="265.50" y="119.00" text-anchor="middle">35°</text><text class="dg-small" x="231.46" y="164.52" text-anchor="middle">55°</text><text class="dg-small" x="348.54" y="225.48" text-anchor="middle">55°</text><text class="dg-label-green" x="331.04" y="82.24" text-anchor="middle">125°</text><circle class="dg-dot" cx="290.00" cy="190.00" r="4.5"/><circle class="dg-dot" cx="120.00" cy="190.00" r="4.5"/><circle class="dg-dot" cx="460.00" cy="190.00" r="4.5"/><circle class="dg-dot" cx="203.96" cy="67.13" r="4.5"/><circle class="dg-dot" cx="376.04" cy="312.87" r="4.5"/><circle class="dg-dot" cx="290.00" cy="60.00" r="4.5"/><circle class="dg-dot" cx="400.59" cy="112.57" r="4.5"/><text class="dg-label" x="98.00" y="196.00">A</text><text class="dg-label" x="468.00" y="196.00">E</text><text class="dg-label" x="181.96" y="67.13">B</text><text class="dg-label" x="384.04" y="318.87">F</text><text class="dg-label" x="298.00" y="58.00">C</text><text class="dg-label" x="408.59" y="108.57">D</text><text class="dg-label" x="264.00" y="214.00">O</text><path class="dg-leader" d="M 165 194 L 160 214"/><text class="dg-small" x="160.00" y="232.00" text-anchor="middle">opposite rays</text><path class="dg-leader" d="M 420 194 L 428 214"/><text class="dg-small" x="432.00" y="232.00" text-anchor="middle">opposite rays</text></svg><figcaption>Line AE and line BF cross at O. OC is straight up (right angle with OE); OD is 35° above OE.</figcaption></figure>
+        <dl class="define-list">
+          <div><dt><span class="key key-red" aria-hidden="true"></span><span class="key key-blue" aria-hidden="true"></span><a href="#adjacent">Adjacent angles</a></dt><dd>Share a vertex and a side, with no overlap.<span class="in-diagram">In the diagram: ∠EOD and ∠DOC share side OD.</span></dd></div>
+          <div><dt><span class="key key-red" aria-hidden="true"></span><span class="key key-blue" aria-hidden="true"></span><a href="#complementary">Complementary angles</a></dt><dd>Add to 90°.<span class="in-diagram">In the diagram: ∠EOD (35°) and ∠DOC (55°) fill the right angle EOC.</span></dd></div>
+          <div><dt><span class="key key-green" aria-hidden="true"></span><a href="#supplementary">Supplementary angles</a></dt><dd>Add to 180°.<span class="in-diagram">In the diagram: ∠BOA (55°) and ∠BOE (125°, green arc).</span></dd></div>
+          <div><dt><span class="key key-green" aria-hidden="true"></span><a href="#linear-pair">Linear pair</a></dt><dd>Adjacent angles whose outer sides are <a href="#opposite-rays">opposite rays</a>.<span class="in-diagram">In the diagram: ∠BOA and ∠BOE share OB, and OA and OE point opposite ways.</span></dd></div>
+          <div><dt><span class="key key-sun" aria-hidden="true"></span><a href="#vertical">Vertical angles</a></dt><dd>Across from each other where two lines cross.<span class="in-diagram">In the diagram: ∠BOA and ∠EOF, both 55° (yellow arcs).</span></dd></div>
+        </dl>
+      </div>
+      <p class="rule"><strong>Linear Pair Postulate and Vertical Angles Theorem</strong> If two angles form a linear pair, then they are supplementary. Vertical angles are <a href="#congruent">congruent</a>.</p>
+      <p>Memory hook: C comes before S in the alphabet, and 90 comes before 180. <strong>C</strong>omplementary = 90°, <strong>S</strong>upplementary = 180°. Complementary and supplementary angles do <em>not</em> have to touch; adjacent, linear pairs and vertical angles are about position.</p>
+      <article class="task" aria-labelledby="names-task-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="names-task-title">Name the pairs in a new figure</h3>
+        <div class="task-split">
+          <figure><svg viewBox="0 0 340 220" role="img" aria-labelledby="s10-t" aria-describedby="s10-d"><title id="s10-t">Rays from point H</title><desc id="s10-d">Line G K runs left to right through H. Ray H J rises up and to the right; angle K H J is marked 62 degrees. Ray H L rises up and to the left. A right-angle box sits between rays H J and H L. Angle L H G, between ray H L and ray H G, has no measure written on it.</desc><path class="dg-line" d="M 20.00 172.00 L 320.00 172.00"/><path class="dg-line" d="M 170.00 172.00 L 235.73 48.39"/><path class="dg-line" d="M 170.00 172.00 L 46.39 106.27"/><path class="dg-thin" d="M 176.57 159.64 L 164.21 153.07 L 157.64 165.43"/><path class="dg-thin" d="M 204.00 172.00 A 34 34 0 0 0 185.96 141.98"/><text class="dg-small" x="214.57" y="150.22" text-anchor="middle">62°</text><circle class="dg-dot" cx="170.00" cy="172.00" r="4.5"/><circle class="dg-dot" cx="20.00" cy="172.00" r="4.5"/><circle class="dg-dot" cx="320.00" cy="172.00" r="4.5"/><circle class="dg-dot" cx="235.73" cy="48.39" r="4.5"/><circle class="dg-dot" cx="46.39" cy="106.27" r="4.5"/><text class="dg-label" x="16.00" y="198.00">G</text><text class="dg-label" x="310.00" y="198.00">K</text><text class="dg-label" x="243.73" y="52.39">J</text><text class="dg-label" x="38.39" y="96.27">L</text><text class="dg-label" x="164.00" y="198.00">H</text></svg><figcaption>G, H and K are on one line. m∠KHJ = 62°. ∠JHL is a right angle.</figcaption></figure>
+          <div>
+            <ol class="practice-list lettered">
+              <li><p class="statement">A. Name a complement of ∠KHJ.</p><div class="blank" aria-hidden="true"></div></li>
+              <li><p class="statement">B. Name a supplement of ∠KHJ, and find its measure.</p><div class="blank" aria-hidden="true"></div></li>
+              <li><p class="statement">C. Name an angle adjacent to ∠JHL.</p><div class="blank" aria-hidden="true"></div></li>
+            </ol>
+            <details class="hint"><summary>Hint · Find every angle first</summary><p>The three angles along the line, ∠KHJ, ∠JHL and ∠LHG, fill a straight angle of 180°. Find the one with no number. Then ask which angle adds to 62° to make 90°, and which adds to make 180°.</p></details>
+            <details class="comparison"><summary>Compare A</summary><p>m∠LHG = 180° − 62° − 90° = 28°, and 62° + 28° = 90°. So <strong>∠LHG</strong> is a complement of ∠KHJ, even though the two angles do not touch.</p></details>
+            <details class="comparison"><summary>Compare B</summary><p><strong>∠JHG</strong>, which measures 180° − 62° = 118°. ∠KHJ and ∠JHG also form a linear pair, because HK and HG are opposite rays.</p></details>
+            <details class="comparison"><summary>Compare C</summary><p><strong>∠KHJ</strong> (shares side HJ) or <strong>∠LHG</strong> (shares side HL). Both have vertex H, share one side with ∠JHL and do not overlap it.</p></details>
+          </div>
+        </div>
+      </article>
+      <p class="watch-link"><a href="../videos/index.html#v-angle-pairs">Watch: Complementary, supplementary, linear and vertical angles</a></p>
+    </section>
+
+    <section class="worked" id="angle-addition" aria-labelledby="add-title">
+      <header class="worked-head">
+        <p class="eyebrow">Problem type 2</p>
+        <h2 id="add-title">Angle addition: find a part or the whole</h2>
+        <p class="worked-goal">Use this when a ray sits inside an angle. The <a href="#angle-add">Angle Addition Postulate</a> works like segment addition: part + part = whole.</p>
+      </header>
+      
+      <div class="deck" data-deck aria-roledescription="slideshow" aria-labelledby="add-title">
+        <ol class="deck-slides">
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 240" role="img" aria-labelledby="s11-t" aria-describedby="s11-d"><title id="s11-t">A right angle split by a ray</title><desc id="s11-d">Rays O R, to the right, and O T, straight up, form a right angle at O, marked with a box. Ray O S lies between them. Angle R O S is labeled (2x + 5) degrees and angle S O T is labeled (4x − 11) degrees. The two outer rays and the box are red.</desc><path class="dg-red" d="M 60.00 205.00 L 310.00 205.00"/><path class="dg-red" d="M 60.00 205.00 L 60.00 30.00"/><path class="dg-line" d="M 60.00 205.00 L 227.71 78.62"/><path class="dg-red-thin" d="M 76.00 205.00 L 76.00 189.00 L 60.00 189.00"/><path class="dg-thin" d="M 122.00 205.00 A 62 62 0 0 0 109.52 167.69"/><path class="dg-thin" d="M 109.52 167.69 A 62 62 0 0 0 60.00 143.00"/><text class="dg-small" x="148.87" y="181.19">(2x + 5)°</text><text class="dg-small" x="96.00" y="120.00">(4x − 11)°</text><circle class="dg-dot" cx="60.00" cy="205.00" r="4.5"/><circle class="dg-dot" cx="310.00" cy="205.00" r="4.5"/><circle class="dg-dot" cx="60.00" cy="30.00" r="4.5"/><circle class="dg-dot" cx="227.71" cy="78.62" r="4.5"/><text class="dg-label" x="36.00" y="213.00">O</text><text class="dg-label" x="304.00" y="231.00">R</text><text class="dg-label" x="70.00" y="36.00">T</text><text class="dg-label" x="235.71" y="74.62">S</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Read the marks</p><h3>The whole angle is a right angle</h3><p class="slide-math">m∠ROT = 90°</p><p>The box at O means ∠ROT is a right angle. That box is the only number for the whole angle, so read it as 90°.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 240" role="img" aria-labelledby="s12-t" aria-describedby="s12-d"><title id="s12-t">The two parts</title><desc id="s12-d">Rays O R, to the right, and O T, straight up, form a right angle at O, marked with a box. Ray O S lies between them. Angle R O S is labeled (2x + 5) degrees and angle S O T is labeled (4x − 11) degrees. The arcs of both smaller angles are red.</desc><path class="dg-line" d="M 60.00 205.00 L 310.00 205.00"/><path class="dg-line" d="M 60.00 205.00 L 60.00 30.00"/><path class="dg-line" d="M 60.00 205.00 L 227.71 78.62"/><path class="dg-thin" d="M 76.00 205.00 L 76.00 189.00 L 60.00 189.00"/><path class="dg-red" d="M 122.00 205.00 A 62 62 0 0 0 109.52 167.69"/><path class="dg-red" d="M 109.52 167.69 A 62 62 0 0 0 60.00 143.00"/><text class="dg-label-red" x="148.87" y="181.19">(2x + 5)°</text><text class="dg-label-red" x="96.00" y="120.00">(4x − 11)°</text><circle class="dg-dot" cx="60.00" cy="205.00" r="4.5"/><circle class="dg-dot" cx="310.00" cy="205.00" r="4.5"/><circle class="dg-dot" cx="60.00" cy="30.00" r="4.5"/><circle class="dg-dot" cx="227.71" cy="78.62" r="4.5"/><text class="dg-label" x="36.00" y="213.00">O</text><text class="dg-label" x="304.00" y="231.00">R</text><text class="dg-label" x="70.00" y="36.00">T</text><text class="dg-label" x="235.71" y="74.62">S</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Use the postulate</p><h3>Part + part = whole, for angles</h3><p class="slide-math">m∠ROS + m∠SOT = m∠ROT</p><p>Ray OS is inside ∠ROT, so the two smaller angles add up to the whole. This is the Angle Addition Postulate.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 240" role="img" aria-labelledby="s13-t" aria-describedby="s13-d"><title id="s13-t">Expressions in use</title><desc id="s13-d">Rays O R, to the right, and O T, straight up, form a right angle at O, marked with a box. Ray O S lies between them. Angle R O S is labeled (2x + 5) degrees and angle S O T is labeled (4x − 11) degrees. Both labels are red.</desc><path class="dg-line" d="M 60.00 205.00 L 310.00 205.00"/><path class="dg-line" d="M 60.00 205.00 L 60.00 30.00"/><path class="dg-line" d="M 60.00 205.00 L 227.71 78.62"/><path class="dg-thin" d="M 76.00 205.00 L 76.00 189.00 L 60.00 189.00"/><path class="dg-thin" d="M 122.00 205.00 A 62 62 0 0 0 109.52 167.69"/><path class="dg-thin" d="M 109.52 167.69 A 62 62 0 0 0 60.00 143.00"/><text class="dg-label-red" x="148.87" y="181.19">(2x + 5)°</text><text class="dg-label-red" x="96.00" y="120.00">(4x − 11)°</text><circle class="dg-dot" cx="60.00" cy="205.00" r="4.5"/><circle class="dg-dot" cx="310.00" cy="205.00" r="4.5"/><circle class="dg-dot" cx="60.00" cy="30.00" r="4.5"/><circle class="dg-dot" cx="227.71" cy="78.62" r="4.5"/><text class="dg-label" x="36.00" y="213.00">O</text><text class="dg-label" x="304.00" y="231.00">R</text><text class="dg-label" x="70.00" y="36.00">T</text><text class="dg-label" x="235.71" y="74.62">S</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Substitute</p><h3>Write one equation</h3><p class="slide-math">(2x + 5) + (4x − 11) = 90</p><p>Combine like terms: 6x − 6 = 90.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 240" role="img" aria-labelledby="s14-t" aria-describedby="s14-d"><title id="s14-t">x found</title><desc id="s14-d">Rays O R, to the right, and O T, straight up, form a right angle at O, marked with a box. Ray O S lies between them. Angle R O S is labeled (2x + 5) degrees and angle S O T is labeled (4x − 11) degrees. A blue note reads x = 16.</desc><path class="dg-line" d="M 60.00 205.00 L 310.00 205.00"/><path class="dg-line" d="M 60.00 205.00 L 60.00 30.00"/><path class="dg-line" d="M 60.00 205.00 L 227.71 78.62"/><path class="dg-thin" d="M 76.00 205.00 L 76.00 189.00 L 60.00 189.00"/><path class="dg-thin" d="M 122.00 205.00 A 62 62 0 0 0 109.52 167.69"/><path class="dg-thin" d="M 109.52 167.69 A 62 62 0 0 0 60.00 143.00"/><text class="dg-small" x="148.87" y="181.19">(2x + 5)°</text><text class="dg-small" x="96.00" y="120.00">(4x − 11)°</text><circle class="dg-dot" cx="60.00" cy="205.00" r="4.5"/><circle class="dg-dot" cx="310.00" cy="205.00" r="4.5"/><circle class="dg-dot" cx="60.00" cy="30.00" r="4.5"/><circle class="dg-dot" cx="227.71" cy="78.62" r="4.5"/><text class="dg-label" x="36.00" y="213.00">O</text><text class="dg-label" x="304.00" y="231.00">R</text><text class="dg-label" x="70.00" y="36.00">T</text><text class="dg-label" x="235.71" y="74.62">S</text><text class="dg-label-blue" x="200.00" y="160.00" text-anchor="middle">x = 16</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Solve</p><h3>Find x</h3><p class="slide-math">6x = 96 → x = 16</p><p>Add 6 to both sides, then divide by 6.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 240" role="img" aria-labelledby="s15-t" aria-describedby="s15-d"><title id="s15-t">The two angle measures</title><desc id="s15-d">The same right angle at O with ray O S between O R and O T, drawn to scale. Angle R O S is labeled 37 degrees and angle S O T is labeled 53 degrees, both in blue.</desc><path class="dg-line" d="M 60.00 205.00 L 310.00 205.00"/><path class="dg-line" d="M 60.00 205.00 L 60.00 30.00"/><path class="dg-line" d="M 60.00 205.00 L 227.71 78.62"/><path class="dg-thin" d="M 76.00 205.00 L 76.00 189.00 L 60.00 189.00"/><path class="dg-blue" d="M 122.00 205.00 A 62 62 0 0 0 109.52 167.69"/><path class="dg-blue" d="M 109.52 167.69 A 62 62 0 0 0 60.00 143.00"/><text class="dg-label-blue" x="148.87" y="181.19">37°</text><text class="dg-label-blue" x="96.00" y="120.00">53°</text><circle class="dg-dot" cx="60.00" cy="205.00" r="4.5"/><circle class="dg-dot" cx="310.00" cy="205.00" r="4.5"/><circle class="dg-dot" cx="60.00" cy="30.00" r="4.5"/><circle class="dg-dot" cx="227.71" cy="78.62" r="4.5"/><text class="dg-label" x="36.00" y="213.00">O</text><text class="dg-label" x="304.00" y="231.00">R</text><text class="dg-label" x="70.00" y="36.00">T</text><text class="dg-label" x="235.71" y="74.62">S</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Substitute back</p><h3>Find each angle</h3><p class="slide-math">m∠ROS = 37°, m∠SOT = 53°</p><p>2(16) + 5 = 37 and 4(16) − 11 = 53. Check: 37 + 53 = 90.</p><p>Two angles that add to 90° are complementary.</p></div>
+          </li>
+        </ol>
+        <div class="deck-controls" data-deck-controls hidden>
+          <button type="button" class="secondary" data-deck-prev><span aria-hidden="true">←</span> Back</button>
+          <p class="deck-count" data-deck-count aria-live="polite"></p>
+          <button type="button" data-deck-next>Next step <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="deck-dots" data-deck-dots hidden></div>
+        <p class="deck-hint" data-deck-hint hidden>Tip: the arrow keys also move through the steps.</p>
+      </div>
+      
+      <div class="steps-block">
+        <h3>The steps</h3>
+        <ol class="steps">
+          <li><p class="step-do">Read the whole angle from the marks or the given.</p><p class="step-math">m∠ROT = 90°</p><details class="why"><summary>Why?</summary><p>A box marks a <a href="#right-angle">right angle</a>, which measures 90°. A straight line would mean 180°.</p></details></li>
+          <li><p class="step-do">Write the Angle Addition Postulate with angle names.</p><p class="step-math">m∠ROS + m∠SOT = m∠ROT</p><details class="why"><summary>Why?</summary><p>If S is in the interior of ∠ROT, the two smaller angles add up to the whole angle.</p></details></li>
+          <li><p class="step-do">Substitute and solve for x.</p><p class="step-math">6x − 6 = 90 → x = 16</p><details class="why"><summary>Why?</summary><p>Replace each measure with its expression, combine like terms, and use the properties of equality.</p></details></li>
+          <li><p class="step-do">Substitute back and check the sum.</p><p class="step-math">37° + 53° = 90° ✓</p><details class="why"><summary>Why?</summary><p>The question asks for angle measures. The check catches sign slips. Each measure must be positive.</p></details></li>
+        </ol>
+      </div>
+      <p>If a part is unknown but every other measure is a number, subtract: missing part = whole − known part.</p>
+      <article class="task" aria-labelledby="add-task-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="add-task-title">A missing part, then its supplement</h3>
+        <div class="task-split">
+          <figure><svg viewBox="0 0 340 215" role="img" aria-labelledby="s16-t" aria-describedby="s16-d"><title id="s16-t">Four rays from V</title><desc id="s16-d">Line W Z runs left to right through V, with W on the right and Z on the left. Ray V X rises steeply to the right and ray V Y rises to the left. A large outer arc from V W to V Y is labeled 150 degrees. A smaller arc from V X to V Y is labeled 78 degrees.</desc><path class="dg-line" d="M 20.00 182.00 L 320.00 182.00"/><path class="dg-line" d="M 170.00 182.00 L 216.35 39.34"/><path class="dg-line" d="M 170.00 182.00 L 40.10 107.00"/><path class="dg-thin" d="M 246.00 182.00 A 76 76 0 0 0 104.18 144.00"/><path class="dg-thin" d="M 183.60 140.15 A 44 44 0 0 0 131.89 160.00"/><text class="dg-small" x="263.90" y="167.04" text-anchor="middle">150°</text><text class="dg-small" x="148.50" y="130.99" text-anchor="middle">78°</text><circle class="dg-dot" cx="170.00" cy="182.00" r="4.5"/><circle class="dg-dot" cx="320.00" cy="182.00" r="4.5"/><circle class="dg-dot" cx="216.35" cy="39.34" r="4.5"/><circle class="dg-dot" cx="40.10" cy="107.00" r="4.5"/><circle class="dg-dot" cx="20.00" cy="182.00" r="4.5"/><text class="dg-label" x="310.00" y="208.00">W</text><text class="dg-label" x="18.00" y="208.00">Z</text><text class="dg-label" x="224.35" y="43.34">X</text><text class="dg-label" x="32.10" y="97.00">Y</text><text class="dg-label" x="164.00" y="208.00">V</text></svg><figcaption>W, V and Z are on one line. m∠WVY = 150° and m∠XVY = 78°.</figcaption></figure>
+          <div>
+            <p>Find m∠WVX. Then name a supplement of ∠WVX and give its measure.</p>
+            <div class="blank" aria-hidden="true"></div>
+            <details class="hint"><summary>Hint · Which angle is the whole?</summary><p>Ray VX is inside ∠WVY. So ∠WVX and ∠XVY are the parts, and ∠WVY is the whole.</p></details>
+            <form class="practice" data-practice data-expected="72"
+              data-hint="Write m∠WVX + m∠XVY = m∠WVY and solve for the missing part. Try again."
+              data-mistakes='{"228":"That adds the two given angles. ∠WVY is the whole, so subtract the part you know from it, then retry.","30":"30° is ∠YVZ, the angle beyond Y. Look for the angle between W and X, then retry."}'
+              data-success="That fits. Now name the angle that makes a linear pair with ∠WVX and find its measure.">
+              <label for="add-part">m∠WVX in degrees</label>
+              <input id="add-part" type="number" step="any" required>
+              <button type="submit" disabled>Check this new example</button>
+              <p data-feedback role="status" aria-live="polite"></p>
+            </form>
+            <details class="comparison"><summary>Compare your reasoning</summary><p>m∠WVX + m∠XVY = m∠WVY, so m∠WVX = 150° − 78° = <strong>72°</strong>. VW and VZ are opposite rays, so ∠WVX and ∠XVZ form a linear pair. The supplement is <strong>∠XVZ = 180° − 72° = 108°</strong>. (Check: ∠XVZ = 78° + 30° = 108°, since ∠YVZ = 180° − 150° = 30°.)</p></details>
+          </div>
+        </div>
+      </article>
+      <p class="watch-link"><a href="../videos/index.html#v-angle-pairs">Watch: Complementary, supplementary, linear and vertical angles</a></p>
+    </section>
+
+    <section class="worked" id="crossing" aria-labelledby="cross-title">
+      <header class="worked-head">
+        <p class="eyebrow">Problem type 3</p>
+        <h2 id="cross-title">Two crossing lines: one angle gives all four</h2>
+        <p class="worked-goal">Use this when two lines cross and one angle is known. Across is <a href="#vertical">vertical</a>: equal. Beside on a line is a <a href="#linear-pair">linear pair</a>: add to 180°.</p>
+      </header>
+      
+      <div class="deck" data-deck aria-roledescription="slideshow" aria-labelledby="cross-title">
+        <ol class="deck-slides">
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 250" role="img" aria-labelledby="s17-t" aria-describedby="s17-d"><title id="s17-t">One angle given</title><desc id="s17-d">One line runs left to right and a second line crosses it, rising to the right at 63 degrees. The four angles are numbered 1 at upper right, 2 at upper left, 3 at lower left and 4 at lower right. Angle 1 has a red arc and is labeled 63 degrees.</desc><path class="dg-line" d="M 282.00 122.00 L 58.00 122.00"/><path class="dg-line" d="M 220.85 22.21 L 119.15 221.79"/><path class="dg-red" d="M 194.00 122.00 A 24 24 0 0 0 180.90 100.62"/><text class="dg-label-red" x="231.39" y="89.38" text-anchor="middle">63°</text><text class="dg-label" x="204.11" y="106.10" text-anchor="middle">1</text><text class="dg-label" x="149.10" y="92.89" text-anchor="middle">2</text><text class="dg-label" x="135.89" y="147.90" text-anchor="middle">3</text><text class="dg-label" x="190.90" y="161.11" text-anchor="middle">4</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/></svg></figure>
+            <div class="slide-body"><p class="slide-step">Read the given</p><h3>Start from the angle you know</h3><p class="slide-math">m∠1 = 63°</p><p>Two lines cross, so four angles meet at one point. Only one measure is given.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 250" role="img" aria-labelledby="s18-t" aria-describedby="s18-d"><title id="s18-t">Across from angle 1</title><desc id="s18-d">One line runs left to right and a second line crosses it, rising to the right at 63 degrees. The four angles are numbered 1 at upper right, 2 at upper left, 3 at lower left and 4 at lower right. Angle 1 is red. Angle 3, across from it, has a blue arc and is labeled 63 degrees.</desc><path class="dg-line" d="M 282.00 122.00 L 58.00 122.00"/><path class="dg-line" d="M 220.85 22.21 L 119.15 221.79"/><path class="dg-red" d="M 194.00 122.00 A 24 24 0 0 0 180.90 100.62"/><text class="dg-label-red" x="231.39" y="89.38" text-anchor="middle">63°</text><path class="dg-blue" d="M 146.00 122.00 A 24 24 0 0 0 159.10 143.38"/><text class="dg-label-blue" x="108.61" y="164.62" text-anchor="middle">63°</text><text class="dg-label" x="204.11" y="106.10" text-anchor="middle">1</text><text class="dg-label" x="149.10" y="92.89" text-anchor="middle">2</text><text class="dg-label" x="135.89" y="147.90" text-anchor="middle">3</text><text class="dg-label" x="190.90" y="161.11" text-anchor="middle">4</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/></svg></figure>
+            <div class="slide-body"><p class="slide-step">Go across</p><h3>Vertical angles are equal</h3><p class="slide-math">m∠3 = m∠1 = 63°</p><p>∠3 is across the crossing point from ∠1. Their sides make two straight lines, so they are vertical angles, and vertical angles are congruent.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 250" role="img" aria-labelledby="s19-t" aria-describedby="s19-d"><title id="s19-t">Beside angle 1</title><desc id="s19-d">One line runs left to right and a second line crosses it, rising to the right at 63 degrees. The four angles are numbered 1 at upper right, 2 at upper left, 3 at lower left and 4 at lower right. Angle 1 is red. Angle 2, beside it on the straight line, has a blue arc and is labeled 117 degrees.</desc><path class="dg-line" d="M 282.00 122.00 L 58.00 122.00"/><path class="dg-line" d="M 220.85 22.21 L 119.15 221.79"/><path class="dg-red" d="M 194.00 122.00 A 24 24 0 0 0 180.90 100.62"/><text class="dg-label-red" x="231.39" y="89.38" text-anchor="middle">63°</text><path class="dg-blue" d="M 180.90 100.62 A 24 24 0 0 0 146.00 122.00"/><text class="dg-label-blue" x="131.34" y="63.90" text-anchor="middle">117°</text><text class="dg-label" x="204.11" y="106.10" text-anchor="middle">1</text><text class="dg-label" x="149.10" y="92.89" text-anchor="middle">2</text><text class="dg-label" x="135.89" y="147.90" text-anchor="middle">3</text><text class="dg-label" x="190.90" y="161.11" text-anchor="middle">4</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/></svg></figure>
+            <div class="slide-body"><p class="slide-step">Go beside</p><h3>A linear pair adds to 180°</h3><p class="slide-math">m∠2 = 180° − 63° = 117°</p><p>∠1 and ∠2 sit side by side on the straight line, so they form a linear pair. Together they make a straight angle.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 250" role="img" aria-labelledby="s20-t" aria-describedby="s20-d"><title id="s20-t">Across from angle 2</title><desc id="s20-d">One line runs left to right and a second line crosses it, rising to the right at 63 degrees. The four angles are numbered 1 at upper right, 2 at upper left, 3 at lower left and 4 at lower right. Angle 2 is red and labeled 117 degrees. Angle 4, across from it, is blue and labeled 117 degrees.</desc><path class="dg-line" d="M 282.00 122.00 L 58.00 122.00"/><path class="dg-line" d="M 220.85 22.21 L 119.15 221.79"/><path class="dg-red" d="M 180.90 100.62 A 24 24 0 0 0 146.00 122.00"/><text class="dg-label-red" x="131.34" y="63.90" text-anchor="middle">117°</text><path class="dg-blue" d="M 159.10 143.38 A 24 24 0 0 0 194.00 122.00"/><text class="dg-label-blue" x="208.66" y="190.10" text-anchor="middle">117°</text><text class="dg-label" x="204.11" y="106.10" text-anchor="middle">1</text><text class="dg-label" x="149.10" y="92.89" text-anchor="middle">2</text><text class="dg-label" x="135.89" y="147.90" text-anchor="middle">3</text><text class="dg-label" x="190.90" y="161.11" text-anchor="middle">4</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/></svg></figure>
+            <div class="slide-body"><p class="slide-step">Go across again</p><h3>The last angle</h3><p class="slide-math">m∠4 = m∠2 = 117°</p><p>∠4 is across from ∠2, so it is also 117°.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 250" role="img" aria-labelledby="s21-t" aria-describedby="s21-d"><title id="s21-t">All four angles</title><desc id="s21-d">One line runs left to right and a second line crosses it, rising to the right at 63 degrees. The four angles are numbered 1 at upper right, 2 at upper left, 3 at lower left and 4 at lower right. Angles 1 and 3 are labeled 63 degrees; angles 2 and 4 are labeled 117 degrees, all in blue.</desc><path class="dg-line" d="M 282.00 122.00 L 58.00 122.00"/><path class="dg-line" d="M 220.85 22.21 L 119.15 221.79"/><path class="dg-blue" d="M 194.00 122.00 A 24 24 0 0 0 180.90 100.62"/><text class="dg-label-blue" x="231.39" y="89.38" text-anchor="middle">63°</text><path class="dg-blue" d="M 180.90 100.62 A 24 24 0 0 0 146.00 122.00"/><text class="dg-label-blue" x="131.34" y="63.90" text-anchor="middle">117°</text><path class="dg-blue" d="M 146.00 122.00 A 24 24 0 0 0 159.10 143.38"/><text class="dg-label-blue" x="108.61" y="164.62" text-anchor="middle">63°</text><path class="dg-blue" d="M 159.10 143.38 A 24 24 0 0 0 194.00 122.00"/><text class="dg-label-blue" x="208.66" y="190.10" text-anchor="middle">117°</text><text class="dg-label" x="204.11" y="106.10" text-anchor="middle">1</text><text class="dg-label" x="149.10" y="92.89" text-anchor="middle">2</text><text class="dg-label" x="135.89" y="147.90" text-anchor="middle">3</text><text class="dg-label" x="190.90" y="161.11" text-anchor="middle">4</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/></svg></figure>
+            <div class="slide-body"><p class="slide-step">Check</p><h3>All the way around is 360°</h3><p class="slide-math">63 + 117 + 63 + 117 = 360</p><p>The four angles fill the full turn around the point. Across: equal. Beside: add to 180°.</p></div>
+          </li>
+        </ol>
+        <div class="deck-controls" data-deck-controls hidden>
+          <button type="button" class="secondary" data-deck-prev><span aria-hidden="true">←</span> Back</button>
+          <p class="deck-count" data-deck-count aria-live="polite"></p>
+          <button type="button" data-deck-next>Next step <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="deck-dots" data-deck-dots hidden></div>
+        <p class="deck-hint" data-deck-hint hidden>Tip: the arrow keys also move through the steps.</p>
+      </div>
+      
+      <div class="steps-block">
+        <h3>The steps</h3>
+        <ol class="steps">
+          <li><p class="step-do">Mark the given angle.</p><p class="step-math">m∠1 = 63°</p><details class="why"><summary>Why?</summary><p>Everything else at this crossing follows from one angle, because the two lines are straight.</p></details></li>
+          <li><p class="step-do">Copy it to the angle across the point.</p><p class="step-math">m∠3 = 63°</p><details class="why"><summary>Why?</summary><p>Vertical Angles Theorem: vertical angles are congruent. Each one is supplementary to the same neighbor, so they must be equal.</p></details></li>
+          <li><p class="step-do">Subtract from 180° for an angle beside it.</p><p class="step-math">m∠2 = 180° − 63° = 117°</p><details class="why"><summary>Why?</summary><p>Linear Pair Postulate: angles that form a linear pair are supplementary.</p></details></li>
+          <li><p class="step-do">Copy that to the last angle and check the total.</p><p class="step-math">m∠4 = 117°; total 360°</p><details class="why"><summary>Why?</summary><p>∠4 and ∠2 are vertical angles. The four angles around a point add to 360°.</p></details></li>
+        </ol>
+      </div>
+      <article class="task" aria-labelledby="cross-task-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="cross-task-title">Start from an obtuse angle</h3>
+        <div class="task-split">
+          <figure><svg viewBox="0 0 340 250" role="img" aria-labelledby="s22-t" aria-describedby="s22-d"><title id="s22-t">Two steep lines crossing</title><desc id="s22-d">Two steep lines cross at one point. The four angles are numbered 5 at the top, 6 at the right, 7 at the bottom and 8 at the left. Angle 6 has an arc and is labeled 141 degrees.</desc><path class="dg-line" d="M 207.39 16.42 L 132.61 227.58"/><path class="dg-line" d="M 132.61 16.42 L 207.39 227.58"/><path class="dg-thin" d="M 178.01 144.62 A 24 24 0 0 0 178.01 99.38"/><text class="dg-small" x="246.00" y="127.00" text-anchor="middle">141°</text><text class="dg-label" x="170.00" y="65.00" text-anchor="middle">5</text><text class="dg-label" x="210.00" y="127.00" text-anchor="middle">6</text><text class="dg-label" x="170.00" y="189.00" text-anchor="middle">7</text><text class="dg-label" x="130.00" y="127.00" text-anchor="middle">8</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/></svg><figcaption>Angles numbered 5 (top), 6 (right), 7 (bottom) and 8 (left). m∠6 = 141°.</figcaption></figure>
+          <div>
+            <p>Find m∠5, m∠7 and m∠8. For each one, say whether you used “across” or “beside”.</p>
+            <div class="blank" aria-hidden="true"></div>
+            <form class="practice" data-practice data-expected="39"
+              data-hint="∠5 sits beside ∠6 along a line. Use a linear pair. Try again."
+              data-mistakes='{"141":"141° belongs to the angle across from ∠6. ∠5 is beside ∠6, so the two add to 180°. Retry.","49":"Check the subtraction: 180 − 141. Retry."}'
+              data-success="That fits. Now find ∠7 and ∠8 and name the rule you used for each.">
+              <label for="cross-5">m∠5 in degrees</label>
+              <input id="cross-5" type="number" step="any" required>
+              <button type="submit" disabled>Check this new example</button>
+              <p data-feedback role="status" aria-live="polite"></p>
+            </form>
+            <details class="comparison"><summary>Compare your reasoning</summary><p>∠5 is beside ∠6: m∠5 = 180° − 141° = <strong>39°</strong> (linear pair). ∠8 is across from ∠6: <strong>141°</strong> (vertical). ∠7 is across from ∠5: <strong>39°</strong> (vertical). Check: 39 + 141 + 39 + 141 = 360.</p></details>
+          </div>
+        </div>
+      </article>
+      <p class="watch-link"><a href="../videos/index.html#v-angle-pairs">Watch: Complementary, supplementary, linear and vertical angles</a></p>
+    </section>
+
+    <section class="worked" id="x-and-y" aria-labelledby="xy-title">
+      <header class="worked-head">
+        <p class="eyebrow">Problem type 4</p>
+        <h2 id="xy-title">Find x and y from angle expressions</h2>
+        <p class="worked-goal">Use this when the angles at a crossing are written with variables. Decide for each pair: across (set equal) or beside (add to 180°).</p>
+      </header>
+      
+      <div class="deck" data-deck aria-roledescription="slideshow" aria-labelledby="xy-title">
+        <ol class="deck-slides">
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 260" role="img" aria-labelledby="s23-t" aria-describedby="s23-d"><title id="s23-t">The vertical pair</title><desc id="s23-d">Two lines cross in an X shape. The top angle is labeled (5x + 12) degrees, the bottom angle (7x − 20) degrees, and the left angle (2y + 8) degrees. The right angle has no label. The top and bottom angles have red arcs.</desc><path class="dg-line" d="M 267.11 28.22 L 72.89 215.78"/><path class="dg-line" d="M 72.89 28.22 L 267.11 215.78"/><path class="dg-red" d="M 188.70 103.94 A 26 26 0 0 0 151.30 103.94"/><path class="dg-red" d="M 151.30 140.06 A 26 26 0 0 0 188.70 140.06"/><text class="dg-label-red" x="170.00" y="64.00" text-anchor="middle">(5x + 12)°</text><text class="dg-label-red" x="170.00" y="192.00" text-anchor="middle">(7x − 20)°</text><text class="dg-small" x="112.00" y="128.00" text-anchor="end">(2y + 8)°</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/></svg></figure>
+            <div class="slide-body"><p class="slide-step">Find the across pair</p><h3>Which expressions must be equal?</h3><p class="slide-math">5x + 12 = 7x − 20</p><p>The top and bottom angles are across from each other: vertical angles. Vertical angles are congruent, so set their expressions equal.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 260" role="img" aria-labelledby="s24-t" aria-describedby="s24-d"><title id="s24-t">x found</title><desc id="s24-d">Two lines cross in an X shape. The top angle is labeled (5x + 12) degrees, the bottom angle (7x − 20) degrees, and the left angle (2y + 8) degrees. The right angle has no label. A blue note reads x = 16.</desc><path class="dg-line" d="M 267.11 28.22 L 72.89 215.78"/><path class="dg-line" d="M 72.89 28.22 L 267.11 215.78"/><text class="dg-small" x="170.00" y="64.00" text-anchor="middle">(5x + 12)°</text><text class="dg-small" x="170.00" y="192.00" text-anchor="middle">(7x − 20)°</text><text class="dg-small" x="112.00" y="128.00" text-anchor="end">(2y + 8)°</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/><text class="dg-label-blue" x="170.00" y="250.00" text-anchor="middle">x = 16</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Solve for x</p><h3>Get x alone</h3><p class="slide-math">32 = 2x → x = 16</p><p>Subtract 5x from both sides and add 20: 32 = 2x. Divide by 2.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 260" role="img" aria-labelledby="s25-t" aria-describedby="s25-d"><title id="s25-t">The top and bottom angles found</title><desc id="s25-d">The same X. The top and bottom angles have blue arcs and are each labeled 92 degrees. The left angle is still labeled (2y + 8) degrees.</desc><path class="dg-line" d="M 267.11 28.22 L 72.89 215.78"/><path class="dg-line" d="M 72.89 28.22 L 267.11 215.78"/><path class="dg-blue" d="M 188.70 103.94 A 26 26 0 0 0 151.30 103.94"/><path class="dg-blue" d="M 151.30 140.06 A 26 26 0 0 0 188.70 140.06"/><text class="dg-label-blue" x="170.00" y="64.00" text-anchor="middle">92°</text><text class="dg-label-blue" x="170.00" y="192.00" text-anchor="middle">92°</text><text class="dg-small" x="112.00" y="128.00" text-anchor="end">(2y + 8)°</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/></svg></figure>
+            <div class="slide-body"><p class="slide-step">Find the angle</p><h3>Put x back in</h3><p class="slide-math">5(16) + 12 = 92°</p><p>Check with the other expression: 7(16) − 20 = 92. Both give 92°, as vertical angles should.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 260" role="img" aria-labelledby="s26-t" aria-describedby="s26-d"><title id="s26-t">The linear pair</title><desc id="s26-d">The same X. The top angle, 92 degrees, and the left angle, (2y + 8) degrees, have red arcs.</desc><path class="dg-line" d="M 267.11 28.22 L 72.89 215.78"/><path class="dg-line" d="M 72.89 28.22 L 267.11 215.78"/><path class="dg-red" d="M 188.70 103.94 A 26 26 0 0 0 151.30 103.94"/><path class="dg-red" d="M 151.30 103.94 A 26 26 0 0 0 151.30 140.06"/><text class="dg-label-red" x="170.00" y="64.00" text-anchor="middle">92°</text><text class="dg-small" x="170.00" y="192.00" text-anchor="middle">92°</text><text class="dg-label-red" x="112.00" y="128.00" text-anchor="end">(2y + 8)°</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/></svg></figure>
+            <div class="slide-body"><p class="slide-step">Find the beside pair</p><h3>Use a linear pair for y</h3><p class="slide-math">92 + (2y + 8) = 180</p><p>The top angle and the left angle sit side by side along one line. A linear pair adds to 180°.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 260" role="img" aria-labelledby="s27-t" aria-describedby="s27-d"><title id="s27-t">y found</title><desc id="s27-d">The same X. The left angle has a blue arc and is labeled 88 degrees. A blue note reads y = 40.</desc><path class="dg-line" d="M 267.11 28.22 L 72.89 215.78"/><path class="dg-line" d="M 72.89 28.22 L 267.11 215.78"/><path class="dg-blue" d="M 151.30 103.94 A 26 26 0 0 0 151.30 140.06"/><text class="dg-small" x="170.00" y="64.00" text-anchor="middle">92°</text><text class="dg-small" x="170.00" y="192.00" text-anchor="middle">92°</text><text class="dg-label-blue" x="112.00" y="128.00" text-anchor="end">88°</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/><text class="dg-label-blue" x="170.00" y="250.00" text-anchor="middle">y = 40</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Solve for y</p><h3>Get y alone</h3><p class="slide-math">2y + 100 = 180 → y = 40</p><p>Subtract 100, then divide by 2. The left angle is 2(40) + 8 = 88°.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 260" role="img" aria-labelledby="s28-t" aria-describedby="s28-d"><title id="s28-t">All four angles</title><desc id="s28-d">The same X with all four angles labeled in blue: top 92 degrees, right 88 degrees, bottom 92 degrees, left 88 degrees.</desc><path class="dg-line" d="M 267.11 28.22 L 72.89 215.78"/><path class="dg-line" d="M 72.89 28.22 L 267.11 215.78"/><text class="dg-label-blue" x="170.00" y="64.00" text-anchor="middle">92°</text><text class="dg-label-blue" x="170.00" y="192.00" text-anchor="middle">92°</text><text class="dg-label-blue" x="112.00" y="128.00" text-anchor="end">88°</text><text class="dg-label-blue" x="228.00" y="128.00" text-anchor="start">88°</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/></svg></figure>
+            <div class="slide-body"><p class="slide-step">Check</p><h3>Across equal, beside 180°</h3><p class="slide-math">92 + 88 = 180 ✓</p><p>The right angle is across from the left one, so it is also 88°. The four angles are 92°, 88°, 92°, 88°, and they add to 360°.</p></div>
+          </li>
+        </ol>
+        <div class="deck-controls" data-deck-controls hidden>
+          <button type="button" class="secondary" data-deck-prev><span aria-hidden="true">←</span> Back</button>
+          <p class="deck-count" data-deck-count aria-live="polite"></p>
+          <button type="button" data-deck-next>Next step <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="deck-dots" data-deck-dots hidden></div>
+        <p class="deck-hint" data-deck-hint hidden>Tip: the arrow keys also move through the steps.</p>
+      </div>
+      
+      <div class="steps-block">
+        <h3>The steps</h3>
+        <ol class="steps">
+          <li><p class="step-do">Find a pair whose relationship you know, and write its equation.</p><p class="step-math">vertical: 5x + 12 = 7x − 20</p><details class="why"><summary>Why?</summary><p>Vertical angles are congruent, so their expressions are equal. Beside angles would instead add to 180°.</p></details></li>
+          <li><p class="step-do">Solve, then substitute to get the angle.</p><p class="step-math">x = 16 → 92°</p><details class="why"><summary>Why?</summary><p>The variable is only a step. Plug it into both expressions as a check: vertical angles must give the same number.</p></details></li>
+          <li><p class="step-do">Use a linear pair to set up the other variable.</p><p class="step-math">92 + (2y + 8) = 180</p><details class="why"><summary>Why?</summary><p>The top and left angles are adjacent along one line, so they form a linear pair and are supplementary.</p></details></li>
+          <li><p class="step-do">Solve and check all four angles.</p><p class="step-math">y = 40 → 88°; 92 + 88 = 180 ✓</p><details class="why"><summary>Why?</summary><p>Across pairs match and beside pairs add to 180°. For each equation, first name the pair: across means set the two expressions equal; beside means add them and set the sum to 180°. Start with a pair that has only one unknown letter.</p></details></li>
+        </ol>
+      </div>
+      <details class="hint"><summary>What if both expressions in an across pair use the same letter?</summary><p>Set them equal and solve, just as in the first slide. If the two letters are in different across pairs, each pair gives its own equation. Before you solve, check that the angle measures you get are positive and that beside pairs still add to 180°.</p></details>
+      <article class="task" aria-labelledby="xy-task-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="xy-task-title">Start with the beside pair</h3>
+        <div class="task-split">
+          <figure><svg viewBox="0 0 340 260" role="img" aria-labelledby="s29-t" aria-describedby="s29-d"><title id="s29-t">Two lines crossing with expressions</title><desc id="s29-d">Two lines cross. The top angle is labeled (y + 25) degrees, the right angle (3y − 5) degrees and the left angle (2x + 15) degrees. The bottom angle has no label.</desc><path class="dg-line" d="M 242.54 8.14 L 97.46 235.86"/><path class="dg-line" d="M 97.46 8.14 L 242.54 235.86"/><text class="dg-small" x="170.00" y="40.00" text-anchor="middle">(y + 25)°</text><text class="dg-small" x="222.00" y="128.00" text-anchor="start">(3y − 5)°</text><text class="dg-small" x="118.00" y="128.00" text-anchor="end">(2x + 15)°</text><circle class="dg-dot" cx="170.00" cy="122.00" r="4.5"/></svg><figcaption>Top: (y + 25)°. Right: (3y − 5)°. Left: (2x + 15)°. Bottom: no label.</figcaption></figure>
+          <div>
+            <p>Find y, then x. Before each equation, write “across” or “beside”.</p>
+            <div class="blank" aria-hidden="true"></div>
+            <details class="hint"><summary>Hint · Which pair has only one letter?</summary><p>The top and right angles both use y and sit beside each other. Start there. Then the left angle is across from the right angle.</p></details>
+            <details class="comparison"><summary>Compare your reasoning</summary><p>Beside: (y + 25) + (3y − 5) = 180, so 4y + 20 = 180, 4y = 160, <strong>y = 40</strong>. Top = 65°, right = 115°. Across: the left angle is vertical to the right angle, so 2x + 15 = 115, 2x = 100, <strong>x = 50</strong>. All four: 65°, 115°, 65°, 115°. If you set the top and right expressions equal, look again: they are beside each other, not across.</p></details>
+          </div>
+        </div>
+      </article>
+      <p class="watch-link"><a href="../videos/index.html#v-angle-pairs">Watch: Complementary, supplementary, linear and vertical angles</a></p>
+    </section>
+
+    <section class="worked" id="distance" aria-labelledby="dist-title">
+      <header class="worked-head">
+        <p class="eyebrow">Problem type 5</p>
+        <h2 id="dist-title">The distance between two points</h2>
+        <p class="worked-goal">Use this when two points are given by coordinates. The <a href="#distance-formula">distance formula</a> is d = √((x₂ − x₁)² + (y₂ − y₁)²).</p>
+      </header>
+      
+      <div class="deck" data-deck aria-roledescription="slideshow" aria-labelledby="dist-title">
+        <ol class="deck-slides">
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 270" role="img" aria-labelledby="s30-t" aria-describedby="s30-d"><title id="s30-t">Two points on a grid</title><desc id="s30-d">A coordinate grid from x = −4 to 6 and y = −3 to 5. Point C is at (−3, 4) and point D is at (5, −2). Both points are red.</desc><path class="dg-grid" d="M 30.00 244.00 L 30.00 20.00"/><path class="dg-grid" d="M 58.00 244.00 L 58.00 20.00"/><path class="dg-grid" d="M 86.00 244.00 L 86.00 20.00"/><path class="dg-grid" d="M 114.00 244.00 L 114.00 20.00"/><path class="dg-grid" d="M 142.00 244.00 L 142.00 20.00"/><path class="dg-grid" d="M 170.00 244.00 L 170.00 20.00"/><path class="dg-grid" d="M 198.00 244.00 L 198.00 20.00"/><path class="dg-grid" d="M 226.00 244.00 L 226.00 20.00"/><path class="dg-grid" d="M 254.00 244.00 L 254.00 20.00"/><path class="dg-grid" d="M 282.00 244.00 L 282.00 20.00"/><path class="dg-grid" d="M 310.00 244.00 L 310.00 20.00"/><path class="dg-grid" d="M 30.00 244.00 L 310.00 244.00"/><path class="dg-grid" d="M 30.00 216.00 L 310.00 216.00"/><path class="dg-grid" d="M 30.00 188.00 L 310.00 188.00"/><path class="dg-grid" d="M 30.00 160.00 L 310.00 160.00"/><path class="dg-grid" d="M 30.00 132.00 L 310.00 132.00"/><path class="dg-grid" d="M 30.00 104.00 L 310.00 104.00"/><path class="dg-grid" d="M 30.00 76.00 L 310.00 76.00"/><path class="dg-grid" d="M 30.00 48.00 L 310.00 48.00"/><path class="dg-grid" d="M 30.00 20.00 L 310.00 20.00"/><path class="dg-axis" d="M 30.00 160.00 L 310.00 160.00"/><path class="dg-axis" d="M 142.00 244.00 L 142.00 20.00"/><text class="dg-small" x="316.00" y="165.00">x</text><text class="dg-small" x="148.00" y="24.00">y</text><text class="dg-tiny" x="86.00" y="178.00" text-anchor="middle">−2</text><text class="dg-tiny" x="198.00" y="178.00" text-anchor="middle">2</text><text class="dg-tiny" x="254.00" y="178.00" text-anchor="middle">4</text><text class="dg-tiny" x="134.00" y="220.00" text-anchor="end">−2</text><text class="dg-tiny" x="134.00" y="108.00" text-anchor="end">2</text><circle class="dg-ring-red" cx="58.00" cy="48.00" r="6"/><circle class="dg-ring-red" cx="282.00" cy="216.00" r="6"/><text class="dg-small" x="52.00" y="36.00" text-anchor="middle">C(−3, 4)</text><text class="dg-small" x="274.00" y="240.00" text-anchor="middle">D(5, −2)</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Label the points</p><h3>Name the coordinates</h3><p class="slide-math">(x₁, y₁) = (−3, 4), (x₂, y₂) = (5, −2)</p><p>Pick one point to be first. Either order works, as long as you keep it the same for x and for y.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 270" role="img" aria-labelledby="s31-t" aria-describedby="s31-d"><title id="s31-t">The horizontal change</title><desc id="s31-d">A coordinate grid from x = −4 to 6 and y = −3 to 5. Point C is at (−3, 4) and point D is at (5, −2). A blue horizontal segment runs from C to (5, 4) and is labeled 8.</desc><path class="dg-grid" d="M 30.00 244.00 L 30.00 20.00"/><path class="dg-grid" d="M 58.00 244.00 L 58.00 20.00"/><path class="dg-grid" d="M 86.00 244.00 L 86.00 20.00"/><path class="dg-grid" d="M 114.00 244.00 L 114.00 20.00"/><path class="dg-grid" d="M 142.00 244.00 L 142.00 20.00"/><path class="dg-grid" d="M 170.00 244.00 L 170.00 20.00"/><path class="dg-grid" d="M 198.00 244.00 L 198.00 20.00"/><path class="dg-grid" d="M 226.00 244.00 L 226.00 20.00"/><path class="dg-grid" d="M 254.00 244.00 L 254.00 20.00"/><path class="dg-grid" d="M 282.00 244.00 L 282.00 20.00"/><path class="dg-grid" d="M 310.00 244.00 L 310.00 20.00"/><path class="dg-grid" d="M 30.00 244.00 L 310.00 244.00"/><path class="dg-grid" d="M 30.00 216.00 L 310.00 216.00"/><path class="dg-grid" d="M 30.00 188.00 L 310.00 188.00"/><path class="dg-grid" d="M 30.00 160.00 L 310.00 160.00"/><path class="dg-grid" d="M 30.00 132.00 L 310.00 132.00"/><path class="dg-grid" d="M 30.00 104.00 L 310.00 104.00"/><path class="dg-grid" d="M 30.00 76.00 L 310.00 76.00"/><path class="dg-grid" d="M 30.00 48.00 L 310.00 48.00"/><path class="dg-grid" d="M 30.00 20.00 L 310.00 20.00"/><path class="dg-axis" d="M 30.00 160.00 L 310.00 160.00"/><path class="dg-axis" d="M 142.00 244.00 L 142.00 20.00"/><text class="dg-small" x="316.00" y="165.00">x</text><text class="dg-small" x="148.00" y="24.00">y</text><text class="dg-tiny" x="86.00" y="178.00" text-anchor="middle">−2</text><text class="dg-tiny" x="198.00" y="178.00" text-anchor="middle">2</text><text class="dg-tiny" x="254.00" y="178.00" text-anchor="middle">4</text><text class="dg-tiny" x="134.00" y="220.00" text-anchor="end">−2</text><text class="dg-tiny" x="134.00" y="108.00" text-anchor="end">2</text><path class="dg-blue" d="M 58.00 48.00 L 282.00 48.00"/><text class="dg-label-blue" x="170.00" y="38.00" text-anchor="middle">8</text><circle class="dg-dot" cx="58.00" cy="48.00" r="5"/><circle class="dg-dot" cx="282.00" cy="216.00" r="5"/><text class="dg-small" x="52.00" y="36.00" text-anchor="middle">C(−3, 4)</text><text class="dg-small" x="274.00" y="240.00" text-anchor="middle">D(5, −2)</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Across</p><h3>Find the change in x</h3><p class="slide-math">x₂ − x₁ = 5 − (−3) = 8</p><p>Subtracting a negative adds: 5 − (−3) = 5 + 3. On the grid, that is 8 squares across.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 270" role="img" aria-labelledby="s32-t" aria-describedby="s32-d"><title id="s32-t">The vertical change</title><desc id="s32-d">A coordinate grid from x = −4 to 6 and y = −3 to 5. Point C is at (−3, 4) and point D is at (5, −2). The horizontal segment of 8 is red. A blue vertical segment runs from (5, 4) down to D and is labeled −6.</desc><path class="dg-grid" d="M 30.00 244.00 L 30.00 20.00"/><path class="dg-grid" d="M 58.00 244.00 L 58.00 20.00"/><path class="dg-grid" d="M 86.00 244.00 L 86.00 20.00"/><path class="dg-grid" d="M 114.00 244.00 L 114.00 20.00"/><path class="dg-grid" d="M 142.00 244.00 L 142.00 20.00"/><path class="dg-grid" d="M 170.00 244.00 L 170.00 20.00"/><path class="dg-grid" d="M 198.00 244.00 L 198.00 20.00"/><path class="dg-grid" d="M 226.00 244.00 L 226.00 20.00"/><path class="dg-grid" d="M 254.00 244.00 L 254.00 20.00"/><path class="dg-grid" d="M 282.00 244.00 L 282.00 20.00"/><path class="dg-grid" d="M 310.00 244.00 L 310.00 20.00"/><path class="dg-grid" d="M 30.00 244.00 L 310.00 244.00"/><path class="dg-grid" d="M 30.00 216.00 L 310.00 216.00"/><path class="dg-grid" d="M 30.00 188.00 L 310.00 188.00"/><path class="dg-grid" d="M 30.00 160.00 L 310.00 160.00"/><path class="dg-grid" d="M 30.00 132.00 L 310.00 132.00"/><path class="dg-grid" d="M 30.00 104.00 L 310.00 104.00"/><path class="dg-grid" d="M 30.00 76.00 L 310.00 76.00"/><path class="dg-grid" d="M 30.00 48.00 L 310.00 48.00"/><path class="dg-grid" d="M 30.00 20.00 L 310.00 20.00"/><path class="dg-axis" d="M 30.00 160.00 L 310.00 160.00"/><path class="dg-axis" d="M 142.00 244.00 L 142.00 20.00"/><text class="dg-small" x="316.00" y="165.00">x</text><text class="dg-small" x="148.00" y="24.00">y</text><text class="dg-tiny" x="86.00" y="178.00" text-anchor="middle">−2</text><text class="dg-tiny" x="198.00" y="178.00" text-anchor="middle">2</text><text class="dg-tiny" x="254.00" y="178.00" text-anchor="middle">4</text><text class="dg-tiny" x="134.00" y="220.00" text-anchor="end">−2</text><text class="dg-tiny" x="134.00" y="108.00" text-anchor="end">2</text><path class="dg-red" d="M 58.00 48.00 L 282.00 48.00"/><path class="dg-blue" d="M 282.00 48.00 L 282.00 216.00"/><text class="dg-label-red" x="170.00" y="38.00" text-anchor="middle">8</text><text class="dg-label-blue" x="290.00" y="136.00" text-anchor="start">−6</text><circle class="dg-dot" cx="58.00" cy="48.00" r="5"/><circle class="dg-dot" cx="282.00" cy="216.00" r="5"/><text class="dg-small" x="52.00" y="36.00" text-anchor="middle">C(−3, 4)</text><text class="dg-small" x="274.00" y="240.00" text-anchor="middle">D(5, −2)</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Up and down</p><h3>Find the change in y</h3><p class="slide-math">y₂ − y₁ = −2 − 4 = −6</p><p>The change is −6: down 6 squares. The sign will not matter once you square it.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 270" role="img" aria-labelledby="s33-t" aria-describedby="s33-d"><title id="s33-t">Both legs in use</title><desc id="s33-d">A coordinate grid from x = −4 to 6 and y = −3 to 5. Point C is at (−3, 4) and point D is at (5, −2). The horizontal leg, 8, and the vertical leg, −6, are both red and form a right triangle with C D.</desc><path class="dg-grid" d="M 30.00 244.00 L 30.00 20.00"/><path class="dg-grid" d="M 58.00 244.00 L 58.00 20.00"/><path class="dg-grid" d="M 86.00 244.00 L 86.00 20.00"/><path class="dg-grid" d="M 114.00 244.00 L 114.00 20.00"/><path class="dg-grid" d="M 142.00 244.00 L 142.00 20.00"/><path class="dg-grid" d="M 170.00 244.00 L 170.00 20.00"/><path class="dg-grid" d="M 198.00 244.00 L 198.00 20.00"/><path class="dg-grid" d="M 226.00 244.00 L 226.00 20.00"/><path class="dg-grid" d="M 254.00 244.00 L 254.00 20.00"/><path class="dg-grid" d="M 282.00 244.00 L 282.00 20.00"/><path class="dg-grid" d="M 310.00 244.00 L 310.00 20.00"/><path class="dg-grid" d="M 30.00 244.00 L 310.00 244.00"/><path class="dg-grid" d="M 30.00 216.00 L 310.00 216.00"/><path class="dg-grid" d="M 30.00 188.00 L 310.00 188.00"/><path class="dg-grid" d="M 30.00 160.00 L 310.00 160.00"/><path class="dg-grid" d="M 30.00 132.00 L 310.00 132.00"/><path class="dg-grid" d="M 30.00 104.00 L 310.00 104.00"/><path class="dg-grid" d="M 30.00 76.00 L 310.00 76.00"/><path class="dg-grid" d="M 30.00 48.00 L 310.00 48.00"/><path class="dg-grid" d="M 30.00 20.00 L 310.00 20.00"/><path class="dg-axis" d="M 30.00 160.00 L 310.00 160.00"/><path class="dg-axis" d="M 142.00 244.00 L 142.00 20.00"/><text class="dg-small" x="316.00" y="165.00">x</text><text class="dg-small" x="148.00" y="24.00">y</text><text class="dg-tiny" x="86.00" y="178.00" text-anchor="middle">−2</text><text class="dg-tiny" x="198.00" y="178.00" text-anchor="middle">2</text><text class="dg-tiny" x="254.00" y="178.00" text-anchor="middle">4</text><text class="dg-tiny" x="134.00" y="220.00" text-anchor="end">−2</text><text class="dg-tiny" x="134.00" y="108.00" text-anchor="end">2</text><path class="dg-red" d="M 58.00 48.00 L 282.00 48.00"/><path class="dg-red" d="M 282.00 48.00 L 282.00 216.00"/><path class="dg-faint" d="M 58.00 48.00 L 282.00 216.00"/><text class="dg-label-red" x="170.00" y="38.00" text-anchor="middle">8</text><text class="dg-label-red" x="290.00" y="136.00" text-anchor="start">−6</text><circle class="dg-dot" cx="58.00" cy="48.00" r="5"/><circle class="dg-dot" cx="282.00" cy="216.00" r="5"/><text class="dg-small" x="52.00" y="36.00" text-anchor="middle">C(−3, 4)</text><text class="dg-small" x="274.00" y="240.00" text-anchor="middle">D(5, −2)</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Square and add</p><h3>Use both changes</h3><p class="slide-math">8² + (−6)² = 64 + 36 = 100</p><p>Put the −6 in parentheses before squaring: (−6)² = 36, a positive number.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 270" role="img" aria-labelledby="s34-t" aria-describedby="s34-d"><title id="s34-t">The distance</title><desc id="s34-d">A coordinate grid from x = −4 to 6 and y = −3 to 5. Point C is at (−3, 4) and point D is at (5, −2). The slanted segment from C to D is blue and labeled 10. The legs 8 and 6 are faint.</desc><path class="dg-grid" d="M 30.00 244.00 L 30.00 20.00"/><path class="dg-grid" d="M 58.00 244.00 L 58.00 20.00"/><path class="dg-grid" d="M 86.00 244.00 L 86.00 20.00"/><path class="dg-grid" d="M 114.00 244.00 L 114.00 20.00"/><path class="dg-grid" d="M 142.00 244.00 L 142.00 20.00"/><path class="dg-grid" d="M 170.00 244.00 L 170.00 20.00"/><path class="dg-grid" d="M 198.00 244.00 L 198.00 20.00"/><path class="dg-grid" d="M 226.00 244.00 L 226.00 20.00"/><path class="dg-grid" d="M 254.00 244.00 L 254.00 20.00"/><path class="dg-grid" d="M 282.00 244.00 L 282.00 20.00"/><path class="dg-grid" d="M 310.00 244.00 L 310.00 20.00"/><path class="dg-grid" d="M 30.00 244.00 L 310.00 244.00"/><path class="dg-grid" d="M 30.00 216.00 L 310.00 216.00"/><path class="dg-grid" d="M 30.00 188.00 L 310.00 188.00"/><path class="dg-grid" d="M 30.00 160.00 L 310.00 160.00"/><path class="dg-grid" d="M 30.00 132.00 L 310.00 132.00"/><path class="dg-grid" d="M 30.00 104.00 L 310.00 104.00"/><path class="dg-grid" d="M 30.00 76.00 L 310.00 76.00"/><path class="dg-grid" d="M 30.00 48.00 L 310.00 48.00"/><path class="dg-grid" d="M 30.00 20.00 L 310.00 20.00"/><path class="dg-axis" d="M 30.00 160.00 L 310.00 160.00"/><path class="dg-axis" d="M 142.00 244.00 L 142.00 20.00"/><text class="dg-small" x="316.00" y="165.00">x</text><text class="dg-small" x="148.00" y="24.00">y</text><text class="dg-tiny" x="86.00" y="178.00" text-anchor="middle">−2</text><text class="dg-tiny" x="198.00" y="178.00" text-anchor="middle">2</text><text class="dg-tiny" x="254.00" y="178.00" text-anchor="middle">4</text><text class="dg-tiny" x="134.00" y="220.00" text-anchor="end">−2</text><text class="dg-tiny" x="134.00" y="108.00" text-anchor="end">2</text><path class="dg-faint" d="M 58.00 48.00 L 282.00 48.00"/><path class="dg-faint" d="M 282.00 48.00 L 282.00 216.00"/><path class="dg-blue" d="M 58.00 48.00 L 282.00 216.00"/><text class="dg-label-blue" x="222.00" y="112.00" text-anchor="middle">CD = 10</text><circle class="dg-dot" cx="58.00" cy="48.00" r="5"/><circle class="dg-dot" cx="282.00" cy="216.00" r="5"/><text class="dg-small" x="52.00" y="36.00" text-anchor="middle">C(−3, 4)</text><text class="dg-small" x="274.00" y="240.00" text-anchor="middle">D(5, −2)</text></svg></figure>
+            <div class="slide-body"><p class="slide-step">Square root</p><h3>Take the root</h3><p class="slide-math">CD = √100 = 10</p><p>The distance is the slanted side of the right triangle. That is why the formula is the Pythagorean Theorem in disguise.</p></div>
+          </li>
+        </ol>
+        <div class="deck-controls" data-deck-controls hidden>
+          <button type="button" class="secondary" data-deck-prev><span aria-hidden="true">←</span> Back</button>
+          <p class="deck-count" data-deck-count aria-live="polite"></p>
+          <button type="button" data-deck-next>Next step <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="deck-dots" data-deck-dots hidden></div>
+        <p class="deck-hint" data-deck-hint hidden>Tip: the arrow keys also move through the steps.</p>
+      </div>
+      
+      <div class="steps-block">
+        <h3>The steps</h3>
+        <ol class="steps">
+          <li><p class="step-do">Label the points (x₁, y₁) and (x₂, y₂).</p><p class="step-math">(−3, 4) and (5, −2)</p><details class="why"><summary>Why?</summary><p>Labels keep each x with its own y. Swapping which point is first changes the signs of the differences but not their squares.</p></details></li>
+          <li><p class="step-do">Subtract the x-values, then the y-values, in the same order.</p><p class="step-math">5 − (−3) = 8; −2 − 4 = −6</p><details class="why"><summary>Why?</summary><p>These are the horizontal and vertical legs of a right triangle whose slanted side is the distance.</p></details></li>
+          <li><p class="step-do">Square each difference and add.</p><p class="step-math">8² + (−6)² = 64 + 36 = 100</p><details class="why"><summary>Why?</summary><p>Pythagorean Theorem: leg² + leg² = hypotenuse². Squaring makes both terms positive.</p></details></li>
+          <li><p class="step-do">Take the square root. Simplify or round as asked.</p><p class="step-math">d = √100 = 10</p><details class="why"><summary>Why?</summary><p>The hypotenuse is the square root of the sum. If the sum is not a perfect square, leave a radical such as √52 = 2√13, or round, such as ≈ 7.21.</p></details></li>
+        </ol>
+      </div>
+      <article class="task" aria-labelledby="dist-task-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="dist-task-title">A distance that is not a whole number</h3>
+        <div class="task-split">
+          <figure><svg viewBox="0 0 340 270" role="img" aria-labelledby="s35-t" aria-describedby="s35-d"><title id="s35-t">Two new points on a grid</title><desc id="s35-d">A coordinate grid from x = −4 to 6 and y = −3 to 5. Point G is at (−2, 3) and point H is at (4, −1).</desc><path class="dg-grid" d="M 30.00 244.00 L 30.00 20.00"/><path class="dg-grid" d="M 58.00 244.00 L 58.00 20.00"/><path class="dg-grid" d="M 86.00 244.00 L 86.00 20.00"/><path class="dg-grid" d="M 114.00 244.00 L 114.00 20.00"/><path class="dg-grid" d="M 142.00 244.00 L 142.00 20.00"/><path class="dg-grid" d="M 170.00 244.00 L 170.00 20.00"/><path class="dg-grid" d="M 198.00 244.00 L 198.00 20.00"/><path class="dg-grid" d="M 226.00 244.00 L 226.00 20.00"/><path class="dg-grid" d="M 254.00 244.00 L 254.00 20.00"/><path class="dg-grid" d="M 282.00 244.00 L 282.00 20.00"/><path class="dg-grid" d="M 310.00 244.00 L 310.00 20.00"/><path class="dg-grid" d="M 30.00 244.00 L 310.00 244.00"/><path class="dg-grid" d="M 30.00 216.00 L 310.00 216.00"/><path class="dg-grid" d="M 30.00 188.00 L 310.00 188.00"/><path class="dg-grid" d="M 30.00 160.00 L 310.00 160.00"/><path class="dg-grid" d="M 30.00 132.00 L 310.00 132.00"/><path class="dg-grid" d="M 30.00 104.00 L 310.00 104.00"/><path class="dg-grid" d="M 30.00 76.00 L 310.00 76.00"/><path class="dg-grid" d="M 30.00 48.00 L 310.00 48.00"/><path class="dg-grid" d="M 30.00 20.00 L 310.00 20.00"/><path class="dg-axis" d="M 30.00 160.00 L 310.00 160.00"/><path class="dg-axis" d="M 142.00 244.00 L 142.00 20.00"/><text class="dg-small" x="316.00" y="165.00">x</text><text class="dg-small" x="148.00" y="24.00">y</text><text class="dg-tiny" x="86.00" y="178.00" text-anchor="middle">−2</text><text class="dg-tiny" x="198.00" y="178.00" text-anchor="middle">2</text><text class="dg-tiny" x="254.00" y="178.00" text-anchor="middle">4</text><text class="dg-tiny" x="134.00" y="220.00" text-anchor="end">−2</text><text class="dg-tiny" x="134.00" y="108.00" text-anchor="end">2</text><circle class="dg-dot" cx="86.00" cy="76.00" r="5"/><circle class="dg-dot" cx="254.00" cy="188.00" r="5"/><text class="dg-small" x="86.00" y="64.00" text-anchor="middle">G(−2, 3)</text><text class="dg-small" x="254.00" y="212.00" text-anchor="middle">H(4, −1)</text></svg><figcaption>G(−2, 3) and H(4, −1).</figcaption></figure>
+          <div>
+            <p>Find GH. Give the exact answer as a square root, then round to the nearest hundredth.</p>
+            <div class="blank" aria-hidden="true"></div>
+            <details class="hint"><summary>Hint · Watch the signs</summary><p>4 − (−2) is 4 + 2. Put each difference in parentheses before you square it.</p></details>
+            <form class="practice" data-practice data-expected="7.211" data-tolerance="0.006"
+              data-hint="Find the change in x and the change in y, square both, add, then take the square root. Try again."
+              data-mistakes='{"52":"52 is the sum of the squares. Take its square root to finish, then retry.","2.83":"That uses 4 + (−2) and −1 + 3. The formula subtracts the coordinates. Retry with 4 − (−2).","10":"10 adds the two leg lengths. The slanted distance needs squares and a square root. Retry."}'
+              data-success="That fits. Write the exact form too, and simplify the square root if you can.">
+              <label for="dist-gh">GH, rounded to the nearest hundredth</label>
+              <input id="dist-gh" type="number" step="any" required>
+              <button type="submit" disabled>Check this new example</button>
+              <p data-feedback role="status" aria-live="polite"></p>
+            </form>
+            <details class="comparison"><summary>Compare your reasoning</summary><p>x₂ − x₁ = 4 − (−2) = 6 and y₂ − y₁ = −1 − 3 = −4. Then 6² + (−4)² = 36 + 16 = 52, so GH = <strong>√52 = 2√13 ≈ 7.21</strong>. (√52 = √(4 · 13) = 2√13.)</p></details>
+          </div>
+        </div>
+      </article>
+      <p class="watch-link"><a href="../videos/index.html#v-distance-formula">Watch: The distance formula</a></p>
+    </section>
+
+    <section class="worked" id="conditionals" aria-labelledby="cond-title">
+      <header class="worked-head">
+        <p class="eyebrow">Problem type 6</p>
+        <h2 id="cond-title">Conditional, converse and biconditional</h2>
+        <p class="worked-goal">Use this when you must rewrite a sentence as a <a href="#conditional">conditional statement</a> (if-then), mark its <a href="#hypothesis">hypothesis</a> and <a href="#conclusion">conclusion</a>, swap them to form the <a href="#converse">converse</a>, test it with a <a href="#counterexample">counterexample</a> if needed, and decide whether a <a href="#biconditional">biconditional</a> (“if and only if”) is true.</p>
+      </header>
+      
+      <div class="deck" data-deck aria-roledescription="slideshow" aria-labelledby="cond-title">
+        <ol class="deck-slides">
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 300 200" role="img" aria-labelledby="s36-t" aria-describedby="s36-d"><title id="s36-t">A pair of vertical angles</title><desc id="s36-d">Two lines cross in an X. The left angle and the right angle, which are across from each other, each have an arc.</desc><path class="dg-line" d="M 258.76 49.29 L 41.24 150.71"/><path class="dg-line" d="M 41.24 49.29 L 258.76 150.71"/><path class="dg-thin" d="M 122.81 87.32 A 30 30 0 0 0 122.81 112.68"/><path class="dg-thin" d="M 177.19 112.68 A 30 30 0 0 0 177.19 87.32"/><circle class="dg-dot" cx="150.00" cy="100.00" r="4.5"/></svg><blockquote class="passage"><mark class="hl-red">Vertical angles</mark> are <mark class="hl-blue">congruent</mark>.</blockquote><ul class="gloss"><li><mark class="hl-red">red</mark>: the situation (hypothesis)</li><li><mark class="hl-blue">blue</mark>: the claim (conclusion)</li></ul></figure>
+            <div class="slide-body"><p class="slide-step">Find the parts</p><h3>What is the statement about?</h3><p class="slide-math">hypothesis: two angles are vertical angles</p><p>Start with the sentence “Vertical angles are congruent.” The part that sets up the situation is the hypothesis. The part that is claimed is the conclusion.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 300 200" role="img" aria-labelledby="s37-t" aria-describedby="s37-d"><title id="s37-t">A pair of vertical angles</title><desc id="s37-d">Two lines cross in an X. The left angle and the right angle, which are across from each other, each have an arc. Both arcs are red.</desc><path class="dg-line" d="M 258.76 49.29 L 41.24 150.71"/><path class="dg-line" d="M 41.24 49.29 L 258.76 150.71"/><path class="dg-red" d="M 122.81 87.32 A 30 30 0 0 0 122.81 112.68"/><path class="dg-red" d="M 177.19 112.68 A 30 30 0 0 0 177.19 87.32"/><circle class="dg-dot" cx="150.00" cy="100.00" r="4.5"/></svg><blockquote class="passage">If <mark class="hl-red">two angles are vertical angles</mark>, then <mark class="hl-blue">they are congruent</mark>.</blockquote><ul class="gloss"><li><mark class="hl-red">hypothesis</mark> (p): after “if”, without the word “if”</li><li><mark class="hl-blue">conclusion</mark> (q): after “then”, without the word “then”</li></ul></figure>
+            <div class="slide-body"><p class="slide-step">Write if-then</p><h3>Put it in conditional form</h3><p class="slide-math">If p, then q.</p><p>Put the hypothesis after “if” and the conclusion after “then.” Make each part a full clause: two angles are …, they are ….</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 300 200" role="img" aria-labelledby="s38-t" aria-describedby="s38-d"><title id="s38-t">Two marked angles</title><desc id="s38-d">Two lines cross in an X. The left angle and the right angle, which are across from each other, each have an arc. Both arcs are blue.</desc><path class="dg-line" d="M 258.76 49.29 L 41.24 150.71"/><path class="dg-line" d="M 41.24 49.29 L 258.76 150.71"/><path class="dg-blue" d="M 122.81 87.32 A 30 30 0 0 0 122.81 112.68"/><path class="dg-blue" d="M 177.19 112.68 A 30 30 0 0 0 177.19 87.32"/><circle class="dg-dot" cx="150.00" cy="100.00" r="4.5"/></svg><blockquote class="passage">If <mark class="hl-blue">two angles are congruent</mark>, then <mark class="hl-red">they are vertical angles</mark>.</blockquote><ul class="gloss"><li><mark class="hl-blue">old conclusion</mark> now comes first</li><li><mark class="hl-red">old hypothesis</mark> now comes last</li></ul></figure>
+            <div class="slide-body"><p class="slide-step">Swap</p><h3>Write the converse</h3><p class="slide-math">If q, then p.</p><p>The converse swaps the hypothesis and the conclusion. The words “if” and “then” stay where they are.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 340 200" role="img" aria-labelledby="s39-t" aria-describedby="s39-d"><title id="s39-t">Two separate 65 degree angles</title><desc id="s39-d">Two angles drawn apart from each other, each marked 65 degrees in red. They do not share a vertex, so they are not vertical angles.</desc><path class="dg-line" d="M 40.00 160.00 L 150.00 160.00"/><path class="dg-line" d="M 40.00 160.00 L 80.15 73.90"/><path class="dg-red" d="M 74.00 160.00 A 34 34 0 0 0 54.37 129.19"/><text class="dg-label-red" x="87.23" y="134.91" text-anchor="middle">65°</text><path class="dg-line" d="M 240.00 175.00 L 301.79 78.01"/><path class="dg-line" d="M 240.00 175.00 L 178.21 78.01"/><path class="dg-red" d="M 258.27 146.32 A 34 34 0 0 0 221.73 146.32"/><text class="dg-label-red" x="240.00" y="122.00" text-anchor="middle">65°</text><circle class="dg-dot" cx="40.00" cy="160.00" r="4.5"/><circle class="dg-dot" cx="240.00" cy="175.00" r="4.5"/></svg><blockquote class="passage">Congruent? <mark class="hl-red">Yes.</mark> Vertical? <mark class="hl-blue">No.</mark></blockquote></figure>
+            <div class="slide-body"><p class="slide-step">Test it</p><h3>Look for a counterexample</h3><p class="slide-math">two 65° angles, not vertical → converse false</p><p>One example where the hypothesis is true and the conclusion is false proves a statement false. Two separate 65° angles are congruent but not vertical.</p></div>
+          </li>
+          <li class="slide">
+            <figure class="slide-figure"><svg viewBox="0 0 300 200" role="img" aria-labelledby="s40-t" aria-describedby="s40-d"><title id="s40-t">A pair of vertical angles</title><desc id="s40-d">Two lines cross in an X. The left angle and the right angle, which are across from each other, each have an arc. Both arcs are thin.</desc><path class="dg-line" d="M 258.76 49.29 L 41.24 150.71"/><path class="dg-line" d="M 41.24 49.29 L 258.76 150.71"/><path class="dg-thin" d="M 122.81 87.32 A 30 30 0 0 0 122.81 112.68"/><path class="dg-thin" d="M 177.19 112.68 A 30 30 0 0 0 177.19 87.32"/><circle class="dg-dot" cx="150.00" cy="100.00" r="4.5"/></svg><blockquote class="passage">Statement: <mark class="hl-blue">true</mark>. Converse: <mark class="hl-red">false</mark>. Biconditional: not true.</blockquote></figure>
+            <div class="slide-body"><p class="slide-step">Decide</p><h3>Biconditional only if both ways are true</h3><p class="slide-math">p if and only if q — only when both are true</p><p>A biconditional joins a statement and its converse with “if and only if.” Here the converse is false, so no true biconditional can be written.</p><p>Compare: “A ray bisects an angle if and only if it splits the angle into two congruent angles.” That works, because both directions are true.</p></div>
+          </li>
+        </ol>
+        <div class="deck-controls" data-deck-controls hidden>
+          <button type="button" class="secondary" data-deck-prev><span aria-hidden="true">←</span> Back</button>
+          <p class="deck-count" data-deck-count aria-live="polite"></p>
+          <button type="button" data-deck-next>Next step <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="deck-dots" data-deck-dots hidden></div>
+        <p class="deck-hint" data-deck-hint hidden>Tip: the arrow keys also move through the steps.</p>
+      </div>
+      
+      <div class="steps-block">
+        <h3>The steps</h3>
+        <ol class="steps">
+          <li><p class="step-do">Find the situation and the claim in the sentence.</p><p class="step-math">vertical angles | congruent</p><details class="why"><summary>Why?</summary><p>The hypothesis is the situation you assume; the conclusion is what follows from it.</p></details></li>
+          <li><p class="step-do">Write “If …, then ….” with full clauses.</p><p class="step-math">If two angles are vertical angles, then they are congruent.</p><details class="why"><summary>Why?</summary><p>Each part must be a full idea that can be true or false, so add words such as “two angles are” and “they are”.</p></details></li>
+          <li><p class="step-do">Mark the hypothesis and the conclusion, leaving out “if” and “then”.</p><p class="step-math">p: two angles are vertical angles; q: they are congruent</p><details class="why"><summary>Why?</summary><p>The words “if” and “then” are the frame, not part of either piece. Underline (or highlight) only what comes after them.</p></details></li>
+          <li><p class="step-do">Swap the parts to write the converse, then test it.</p><p class="step-math">If two angles are congruent, then they are vertical angles. False.</p><details class="why"><summary>Why?</summary><p>A converse needs its own check. One counterexample (two separate 65° angles) shows it is false.</p></details></li>
+          <li><p class="step-do">Write a biconditional only if both directions are true.</p><p class="step-math">p if and only if q</p><details class="why"><summary>Why?</summary><p>A biconditional says the statement and its converse are both true. Definitions work both ways, so a definition can always be written as a biconditional.</p></details></li>
+        </ol>
+      </div>
+      <article class="task" aria-labelledby="cond-task-title">
+        <p class="eyebrow">Try it</p>
+        <h3 id="cond-task-title">Rewrite a definition</h3>
+        <p>Use this sentence: <strong>“Perpendicular lines meet to form right angles.”</strong></p>
+        <ol class="practice-list lettered">
+          <li><p class="statement">A. Write it as a conditional statement.</p><div class="blank" aria-hidden="true"></div></li>
+          <li><p class="statement">B. Underline the hypothesis once and the conclusion twice.</p><div class="blank" aria-hidden="true"></div></li>
+          <li><p class="statement">C. Write the converse. Is it true?</p><div class="blank" aria-hidden="true"></div></li>
+          <li><p class="statement">D. If you can, write the statement as a biconditional.</p><div class="blank" aria-hidden="true"></div></li>
+        </ol>
+        <details class="hint"><summary>Hint · Find the subject first</summary><p>The sentence is about “perpendicular lines”. That is the situation, so it goes after “if”. Write it as a clause: two lines are perpendicular.</p></details>
+        <details class="comparison"><summary>Compare your reasoning</summary><p>A. If <u>two lines are perpendicular</u>, then <u class="double">they meet to form right angles</u>.</p><p>B. Hypothesis: two lines are perpendicular. Conclusion: they meet to form right angles. Neither part includes “if” or “then”.</p><p>C. Converse: If two lines meet to form right angles, then they are perpendicular. True: this is what perpendicular means.</p><p>D. Two lines are perpendicular if and only if they meet to form right angles.</p><p>A weak answer to repair: “Hypothesis: if perpendicular lines.” Fix it by dropping “if” and writing a full clause: “two lines are perpendicular.” Retry with “Collinear points lie on the same line.”</p><details><summary>Compare the retry</summary><p>If points are collinear, then they lie on the same line. Converse: if points lie on the same line, then they are collinear. True: that is what “collinear” means. So: Points are collinear if and only if they lie on the same line.</p></details></details>
+      </article>
+      <p class="watch-link"><a href="../videos/index.html#v-conditionals">Watch: Conditionals, converses and biconditionals</a></p>
+    </section>
+
+    <section id="practice" aria-labelledby="practice-title">
+      <p class="eyebrow">Mixed practice</p>
+      <h2 id="practice-title">Your turn</h2>
+      <p>These are mixed on purpose. For each one, first write which tool you will use: segment or angle addition, across or beside, the distance formula, or if-then. Try them all before opening any comparison.</p>
+      <ol class="practice-list lettered">
+        <li><p class="statement">A. Y is between X and Z. XZ = 23 and XY = 9.5. Find YZ.</p><div class="blank" aria-hidden="true"></div></li>
+        <li><p class="statement">B. K is the <a href="#midpoint">midpoint</a> of <span class="seg">JL</span>. JK = 3x + 4 and KL = 5x − 10. Find x and JL.</p><div class="blank" aria-hidden="true"></div></li>
+        <li><p class="statement">C. ∠1 and ∠2 are complementary. m∠1 = (4x + 2)° and m∠2 = (2x + 4)°. Find both angles.</p><div class="blank" aria-hidden="true"></div></li>
+        <li><p class="statement">D. Two lines cross. One angle is (6a − 14)° and the angle across from it is (4a + 22)°. Find all four angles.</p><div class="blank" aria-hidden="true"></div></li>
+        <li><p class="statement">E. Find the distance between (0, −5) and (−3, 2). Give the exact value and round to the nearest hundredth.</p><div class="blank" aria-hidden="true"></div></li>
+        <li><p class="statement">F. An angle measures 104°. Find its supplement. Does it have a complement?</p><div class="blank" aria-hidden="true"></div></li>
+        <li><p class="statement">G. “Every square is a rectangle.” Write it as a conditional and write its converse. Can it be a biconditional?</p><div class="blank" aria-hidden="true"></div></li>
+        <li><p class="statement">H. True or false: any three points are coplanar. Any four points are coplanar.</p><div class="blank" aria-hidden="true"></div></li>
+      </ol>
+      <details class="comparison"><summary>Compare A</summary><p>Segment addition with a number: YZ = XZ − XY = 23 − 9.5 = <strong>13.5</strong>.</p></details>
+      <details class="comparison"><summary>Compare B</summary><p>A midpoint makes two equal halves, so set them equal: 3x + 4 = 5x − 10, 14 = 2x, <strong>x = 7</strong>. JK = 25, so JL = 25 + 25 = <strong>50</strong>. (Not 7, and not 25: the question asks for the whole.)</p></details>
+      <details class="comparison"><summary>Compare C</summary><p>Complementary means a sum of 90°: 6x + 6 = 90, x = 14. m∠1 = <strong>58°</strong>, m∠2 = <strong>32°</strong>. Check: 58 + 32 = 90.</p></details>
+      <details class="comparison"><summary>Compare D</summary><p>Across means equal: 6a − 14 = 4a + 22, 2a = 36, a = 18. The pair measures 6(18) − 14 = 94°. The other two angles are each 180° − 94° = 86°. All four: <strong>94°, 86°, 94°, 86°</strong>.</p></details>
+      <details class="comparison"><summary>Compare E</summary><p>Changes: −3 − 0 = −3 and 2 − (−5) = 7. Squares: 9 + 49 = 58. Distance = <strong>√58 ≈ 7.62</strong>. √58 does not simplify, because 58 = 2 · 29 has no square factor.</p></details>
+      <details class="comparison"><summary>Compare F</summary><p>Supplement: 180° − 104° = <strong>76°</strong>. No complement: a complement would need 90° − 104°, a negative angle. Only acute angles have complements.</p></details>
+      <details class="comparison"><summary>Compare G</summary><p>If a figure is a square, then it is a rectangle (true). Converse: If a figure is a rectangle, then it is a square. <strong>False</strong>: a 2 cm by 5 cm rectangle is a counterexample. So no true biconditional can be written.</p></details>
+      <details class="comparison"><summary>Compare H</summary><p>Three points: <strong>true</strong>. If they are not on one line, exactly one plane holds them; if they are, many planes do. Four points: <strong>false</strong>, as with S, R, V and Q on the box.</p></details>
+      <aside class="callout" aria-labelledby="checklist-title">
+        <h3 id="checklist-title">Before the final</h3>
+        <ul class="checklist">
+          <li>Collinear needs one straight line through every point; on a box that usually means a point partway along an edge.</li>
+          <li>For segments and angles: part + part = whole. After finding x, substitute back for every length or angle asked.</li>
+          <li>Complementary = 90°, supplementary = 180°. Neither has to touch.</li>
+          <li>At a crossing: across means equal (vertical), beside means 180° (linear pair).</li>
+          <li>Distance: subtract in the same order, square, add, then square root. Keep the parentheses on negatives.</li>
+          <li>Hypothesis and conclusion leave out “if” and “then”. The converse swaps them. “If and only if” needs both directions true.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="remember" aria-labelledby="remember-title">
+      <h2 id="remember-title">Keep the idea</h2>
+      <p>In a day or two, before opening this page, try these from memory. Two angles form a linear pair, and one is four times the other. Find both. Then find the distance from (1, −2) to (7, 6).</p>
+      <div class="blank" aria-hidden="true"></div>
+      <details class="comparison"><summary>Compare the recall questions</summary><p>A linear pair adds to 180°: n + 4n = 180, so n = 36. The angles are <strong>36° and 144°</strong>. Distance: changes 6 and 8, so √(36 + 64) = √100 = <strong>10</strong>. If either felt shaky, reread its problem type above.</p></details>
+      <p>If something is still unclear, ask a follow-up question in the private chat and describe where your thinking got stuck.</p>
+    </section>
+
+    <section class="print-only print-bank" data-print-bank="auto" aria-label="Comparisons for paper">
+      <h2>Comparisons for paper</h2>
+      <p>Try each task first. These comparisons are printed here, after the tasks, so the answers stay out of sight while you work.</p>
+      <div class="print-bank-item"><h3>Warm-up: Compare the warm-up</h3><p>1. Subtract n from both sides: 2n + 5 = 19. Subtract 5: 2n = 14. Divide by 2: <strong>n = 7</strong>. Check: 3(7) + 5 = 26 and 7 + 19 = 26.</p><p>2. (−7)² = (−7)(−7) = <strong>49</strong>, positive. 4 − (−9) = 4 + 9 = <strong>13</strong>. If you wrote −49 or −5, watch the signs: both mistakes come back in the distance formula.</p></div>
+      <div class="print-bank-item"><h3>Read the box: Compare A</h3><p>No. P and Q are on the back top edge; M is on the front top edge. No single line passes through all three. (They are coplanar, though: all three are on the top face.)</p></div>
+      <div class="print-bank-item"><h3>Read the box: Compare B</h3><p>No face holds both M (front top edge) and T (back bottom corner). Use the parallel edges SR and TU: <strong>S, M, R, U and T</strong> all lie in one slanted plane. Any four of them that include M and T work.</p></div>
+      <div class="print-bank-item"><h3>Read the box: Compare C</h3><p>No. W, V and U are not on one line, so exactly one plane holds them: the bottom face. Q is on the top face, above U, so it is not in that plane. No plane holds all four.</p></div>
+      <div class="print-bank-item"><h3>Lengths with x on both sides: Compare your reasoning</h3><p>DE + EF = DF, so (4x + 1) + (3x + 7) = 9x − 10. Then 7x + 8 = 9x − 10. Subtract 7x: 8 = 2x − 10. Add 10: 18 = 2x, so <strong>x = 9</strong>. DE = 4(9) + 1 = 37, EF = 3(9) + 7 = 34, DF = 9(9) − 10 = 71. Check: 37 + 34 = 71. If you stopped at x = 9, go back: the question asked for lengths too.</p></div>
+      <div class="print-bank-item"><h3>Name the pairs: Compare A</h3><p>m∠LHG = 180° − 62° − 90° = 28°, and 62° + 28° = 90°. So <strong>∠LHG</strong> is a complement of ∠KHJ, even though the two angles do not touch.</p></div>
+      <div class="print-bank-item"><h3>Name the pairs: Compare B</h3><p><strong>∠JHG</strong>, which measures 180° − 62° = 118°. ∠KHJ and ∠JHG also form a linear pair, because HK and HG are opposite rays.</p></div>
+      <div class="print-bank-item"><h3>Name the pairs: Compare C</h3><p><strong>∠KHJ</strong> (shares side HJ) or <strong>∠LHG</strong> (shares side HL). Both have vertex H, share one side with ∠JHL and do not overlap it.</p></div>
+      <div class="print-bank-item"><h3>A missing part, then its supplement: Compare your reasoning</h3><p>m∠WVX + m∠XVY = m∠WVY, so m∠WVX = 150° − 78° = <strong>72°</strong>. VW and VZ are opposite rays, so ∠WVX and ∠XVZ form a linear pair. The supplement is <strong>∠XVZ = 180° − 72° = 108°</strong>. (Check: ∠XVZ = 78° + 30° = 108°, since ∠YVZ = 180° − 150° = 30°.)</p></div>
+      <div class="print-bank-item"><h3>Start from an obtuse angle: Compare your reasoning</h3><p>∠5 is beside ∠6: m∠5 = 180° − 141° = <strong>39°</strong> (linear pair). ∠8 is across from ∠6: <strong>141°</strong> (vertical). ∠7 is across from ∠5: <strong>39°</strong> (vertical). Check: 39 + 141 + 39 + 141 = 360.</p></div>
+      <div class="print-bank-item"><h3>Start with the beside pair: Compare your reasoning</h3><p>Beside: (y + 25) + (3y − 5) = 180, so 4y + 20 = 180, 4y = 160, <strong>y = 40</strong>. Top = 65°, right = 115°. Across: the left angle is vertical to the right angle, so 2x + 15 = 115, 2x = 100, <strong>x = 50</strong>. All four: 65°, 115°, 65°, 115°. If you set the top and right expressions equal, look again: they are beside each other, not across.</p></div>
+      <div class="print-bank-item"><h3>A distance that is not a whole number: Compare your reasoning</h3><p>x₂ − x₁ = 4 − (−2) = 6 and y₂ − y₁ = −1 − 3 = −4. Then 6² + (−4)² = 36 + 16 = 52, so GH = <strong>√52 = 2√13 ≈ 7.21</strong>. (√52 = √(4 · 13) = 2√13.)</p></div>
+      <div class="print-bank-item"><h3>Rewrite a definition: Compare your reasoning</h3><p>A. If <u>two lines are perpendicular</u>, then <u class="double">they meet to form right angles</u>.</p><p>B. Hypothesis: two lines are perpendicular. Conclusion: they meet to form right angles. Neither part includes “if” or “then”.</p><p>C. Converse: If two lines meet to form right angles, then they are perpendicular. True: this is what perpendicular means.</p><p>D. Two lines are perpendicular if and only if they meet to form right angles.</p><p>A weak answer to repair: “Hypothesis: if perpendicular lines.” Fix it by dropping “if” and writing a full clause: “two lines are perpendicular.” Retry with “Collinear points lie on the same line.”</p><details><summary>Compare the retry</summary><p>If points are collinear, then they lie on the same line. Converse: if points lie on the same line, then they are collinear. True: that is what “collinear” means. So: Points are collinear if and only if they lie on the same line.</p></details></div>
+      <div class="print-bank-item"><h3>Your turn: Compare A</h3><p>Segment addition with a number: YZ = XZ − XY = 23 − 9.5 = <strong>13.5</strong>.</p></div>
+      <div class="print-bank-item"><h3>Your turn: Compare B</h3><p>A midpoint makes two equal halves, so set them equal: 3x + 4 = 5x − 10, 14 = 2x, <strong>x = 7</strong>. JK = 25, so JL = 25 + 25 = <strong>50</strong>. (Not 7, and not 25: the question asks for the whole.)</p></div>
+      <div class="print-bank-item"><h3>Your turn: Compare C</h3><p>Complementary means a sum of 90°: 6x + 6 = 90, x = 14. m∠1 = <strong>58°</strong>, m∠2 = <strong>32°</strong>. Check: 58 + 32 = 90.</p></div>
+      <div class="print-bank-item"><h3>Your turn: Compare D</h3><p>Across means equal: 6a − 14 = 4a + 22, 2a = 36, a = 18. The pair measures 6(18) − 14 = 94°. The other two angles are each 180° − 94° = 86°. All four: <strong>94°, 86°, 94°, 86°</strong>.</p></div>
+      <div class="print-bank-item"><h3>Your turn: Compare E</h3><p>Changes: −3 − 0 = −3 and 2 − (−5) = 7. Squares: 9 + 49 = 58. Distance = <strong>√58 ≈ 7.62</strong>. √58 does not simplify, because 58 = 2 · 29 has no square factor.</p></div>
+      <div class="print-bank-item"><h3>Your turn: Compare F</h3><p>Supplement: 180° − 104° = <strong>76°</strong>. No complement: a complement would need 90° − 104°, a negative angle. Only acute angles have complements.</p></div>
+      <div class="print-bank-item"><h3>Your turn: Compare G</h3><p>If a figure is a square, then it is a rectangle (true). Converse: If a figure is a rectangle, then it is a square. <strong>False</strong>: a 2 cm by 5 cm rectangle is a counterexample. So no true biconditional can be written.</p></div>
+      <div class="print-bank-item"><h3>Your turn: Compare H</h3><p>Three points: <strong>true</strong>. If they are not on one line, exactly one plane holds them; if they are, many planes do. Four points: <strong>false</strong>, as with S, R, V and Q on the box.</p></div>
+      <div class="print-bank-item"><h3>Keep the idea: Compare the recall questions</h3><p>A linear pair adds to 180°: n + 4n = 180, so n = 36. The angles are <strong>36° and 144°</strong>. Distance: changes 6 and 8, so √(36 + 64) = √100 = <strong>10</strong>. If either felt shaky, reread its problem type above.</p></div>
+    </section>
+
+    <section id="glossary" aria-labelledby="glossary-title">
+      <h2 id="glossary-title">Glossary</h2>
+      <dl>
+        <dt id="point">Point</dt><dd>An exact location with no size. Named with a capital letter, such as point M.</dd>
+        <dt id="line">Line</dt><dd>A straight path of points that goes on forever both ways. Named by two of its points, such as line SR.</dd>
+        <dt id="plane">Plane</dt><dd>A flat surface that goes on forever. Named by three points in it that are not on one line, such as plane SRV.</dd>
+        <dt id="collinear">Collinear points</dt><dd>Points that all lie on one line.</dd>
+        <dt id="coplanar">Coplanar points</dt><dd>Points that all lie in one plane.</dd>
+        <dt id="segment">Segment</dt><dd>Part of a line between two endpoints. Segment PQ is written with a bar, <span class="seg">PQ</span>; its length is written PQ, with no bar.</dd>
+        <dt id="between">Between</dt><dd>Point Q is between P and R when all three are collinear and Q lies on <span class="seg">PR</span>.</dd>
+        <dt id="seg-add">Segment Addition Postulate</dt><dd>If Q is between P and R, then PQ + QR = PR.</dd>
+        <dt id="midpoint">Midpoint</dt><dd>The point that splits a segment into two congruent halves.</dd>
+        <dt id="angle">Angle</dt><dd>Two rays with the same endpoint, called the vertex. ∠ROS has vertex O; the middle letter is always the vertex. m∠ROS means its measure in degrees.</dd>
+        <dt id="right-angle">Right angle</dt><dd>An angle that measures exactly 90°. A small box at the vertex marks it.</dd>
+        <dt id="angle-add">Angle Addition Postulate</dt><dd>If S is in the interior of ∠ROT, then m∠ROS + m∠SOT = m∠ROT.</dd>
+        <dt id="adjacent">Adjacent angles</dt><dd>Two angles that share a vertex and one side, and do not overlap.</dd>
+        <dt id="complementary">Complementary angles</dt><dd>Two angles whose measures add to 90°. Each is the complement of the other. They do not have to touch.</dd>
+        <dt id="supplementary">Supplementary angles</dt><dd>Two angles whose measures add to 180°. Each is the supplement of the other. They do not have to touch.</dd>
+        <dt id="opposite-rays">Opposite rays</dt><dd>Two rays with the same endpoint that point in exactly opposite directions, together forming a line.</dd>
+        <dt id="linear-pair">Linear pair</dt><dd>Two adjacent angles whose outer sides are opposite rays. A linear pair is always supplementary.</dd>
+        <dt id="vertical">Vertical angles</dt><dd>Two angles across from each other where two lines cross. Their sides form two pairs of opposite rays. Vertical angles are always congruent.</dd>
+        <dt id="congruent">Congruent</dt><dd>Same size. Congruent segments have equal lengths; congruent angles have equal measures. Written ≅.</dd>
+        <dt id="distance-formula">Distance formula</dt><dd>The distance between (x₁, y₁) and (x₂, y₂) is d = √((x₂ − x₁)² + (y₂ − y₁)²).</dd>
+        <dt id="conditional">Conditional statement</dt><dd>A statement in if-then form: “If p, then q.”</dd>
+        <dt id="hypothesis">Hypothesis</dt><dd>The “if” part of a conditional, written without the word “if”.</dd>
+        <dt id="conclusion">Conclusion</dt><dd>The “then” part of a conditional, written without the word “then”.</dd>
+        <dt id="converse">Converse</dt><dd>The statement made by swapping the hypothesis and the conclusion: “If q, then p.” A converse can be false even when the original is true.</dd>
+        <dt id="counterexample">Counterexample</dt><dd>One example where the hypothesis is true but the conclusion is false. One counterexample is enough to show a statement is false.</dd>
+        <dt id="biconditional">Biconditional</dt><dd>A statement that uses “if and only if.” It is true only when the conditional and its converse are both true.</dd>
+      </dl>
+    </section>
+
+    <section class="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">Read a little more</h2>
+      <p><a href="https://k12.libretexts.org/Bookshelves/Mathematics/Geometry/01%3A_Basics_of_Geometry/1.03%3A_Definition_of_Line_segments">CK-12 on LibreTexts: Definition of Line Segments</a> states the Segment Addition Postulate and works examples with it. The same Basics of Geometry chapter has short sections on complementary, supplementary and vertical angles. For vertical angles used inside triangles, see the earlier lesson <a href="0011-equal-sides-equal-angles.html">Equal sides, equal angles</a>.</p>
+    </section>
+  </main>
+</body>
+</html>

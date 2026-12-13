@@ -1,0 +1,26 @@
+/* Lesson 0017 only: coordinate grids and filled points for the dilation and review diagrams. */
+.dg-grid { fill: none; stroke: #e4dccb; stroke-width: 1; }
+.dg-axis { fill: none; stroke: var(--ink-2); stroke-width: 1.6; }
+.dg-axis-label { fill: var(--ink-2); font: 600 11px var(--font); }
+.dg-dot-red { fill: var(--red-bright); }
+.dg-dot-blue { fill: var(--blue-bright); }
+.dg-dot-faint { fill: #b9b2a2; }
+.dg-label-faint { fill: #8f8878; font: 600 14px var(--font); }
+.dg-fill-blue-soft { fill: var(--blue-soft); stroke: none; }
+.lesson .video-list li + li { margin-top: .35rem; }
+.lesson .watch { margin-top: 1.2rem; font-weight: 600; }
+@media print {
+  .dg-grid { stroke: #ccc; }
+}
+/* A bar over two letters names a segment; plain letters name its length. */
+.lesson .seg { text-decoration: overline; text-decoration-thickness: 1.5px; text-underline-offset: 2px; }
+/* The two-triangle diagram needs the full width to keep its labels readable. */
+.lesson #angles .define-grid { grid-template-columns: 1fr; }
+.lesson #angles .define-grid > figure svg { max-width: 760px; margin-inline: auto; display: block; }
+.lesson #angles .define-list { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.lesson .practice-figure { max-width: 380px; margin: .6rem 0; }
+/* Phones: larger label text inside the two-triangle diagram. */
+@media (max-width: 520px) {
+  .lesson #angles svg .dg-label { font-size: 23px; }
+  .lesson #angles svg .dg-small { font-size: 18px; }
+}

@@ -1,0 +1,47 @@
+/* Lesson 0014 only: transversal diagrams, coordinate grids and the pair cards. Uses site.css tokens. */
+.lesson .dg-name { fill: var(--ink); font: italic 700 18px var(--font); }
+.lesson .dg-num { fill: var(--ink-2); font: 700 15px var(--font); }
+.lesson .dg-num-red { fill: var(--red); font: 700 15px var(--font); }
+.lesson .dg-num-blue { fill: var(--blue); font: 700 15px var(--font); }
+.lesson .dg-num-faint { fill: #9b937f; font: 600 14px var(--font); }
+.lesson .dg-letter { font-style: italic; }
+.lesson .dg-label-ink { fill: var(--ink); font: 700 16px var(--font); }
+.lesson .dg-par { fill: none; stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.lesson .dg-grid { fill: none; stroke: #e6dfcf; stroke-width: 1; }
+.lesson .dg-tick { fill: var(--ink-2); font: 600 11px var(--font); }
+.lesson .dg-dot-red { fill: var(--red-bright); }
+.lesson .dg-dot-blue { fill: var(--blue-bright); }
+.lesson .dg-tri { stroke-width: 2.5; stroke-dasharray: 5 4; }
+.lesson .dg-halo { paint-order: stroke; stroke: var(--card); stroke-width: 4px; stroke-linejoin: round; }
+.lesson .pair-cards {
+  display: grid; gap: 14px; margin: 1rem 0 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lesson .pair-cards figure { margin: 0; }
+.lesson .pair-cards figcaption { font-size: .95rem; }
+.lesson .table-wrap { overflow-x: auto; margin-block: 1.2rem; }
+.lesson .table-wrap:focus-visible { outline: 3px solid var(--blue-bright); outline-offset: 2px; }
+.lesson .pair-table { margin: 0; }
+.lesson .pair-table caption { text-align: left; font-weight: 700; padding-bottom: .4rem; }
+.lesson .pair-table th, .lesson .pair-table td { padding: .5rem .7rem; text-align: left; vertical-align: top; }
+.lesson .watch { margin-top: 1rem; font-weight: 600; }
+@media (max-width: 560px) { .lesson .pair-cards { grid-template-columns: 1fr; } }
+/* Phones: diagrams shrink, so enlarge their labels. */
+@media (max-width: 520px) {
+  .lesson svg[role="img"] .dg-num, .lesson svg[role="img"] .dg-num-red, .lesson svg[role="img"] .dg-num-blue, .lesson svg[role="img"] .dg-num-faint { font-size: 21px; }
+  .lesson svg[role="img"] .dg-small { font-size: 19px; }
+  .lesson svg[role="img"] .dg-name { font-size: 23px; }
+  .lesson svg[role="img"] .dg-label-red, .lesson svg[role="img"] .dg-label-blue, .lesson svg[role="img"] .dg-label-ink { font-size: 21px; }
+  .lesson svg[role="img"] .dg-tick { font-size: 15px; }
+}
+.lesson .slide-math .arrow, .lesson .step-math .arrow { font-family: var(--font); }
+/* Slide diagrams render small inside the deck: enlarge their labels. */
+.lesson .deck .dg-num, .lesson .deck .dg-num-red, .lesson .deck .dg-num-blue { font-size: 18px; }
+.lesson .deck .dg-num-faint { font-size: 17px; }
+.lesson .deck .dg-label-red, .lesson .deck .dg-label-blue, .lesson .deck .dg-label-ink { font-size: 19px; }
+.lesson .deck .dg-name { font-size: 21px; }
+.lesson .deck .dg-tick { font-size: 12px; }
+@media print {
+  .lesson .pair-cards figure { break-inside: avoid; }
+}
+.lesson .define-block .dg-num { font-size: 17px; }

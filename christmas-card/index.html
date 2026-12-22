@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jeffy's Christmas file</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A Christmas conspiracy card from Jeffy and his cat Tux. Open the fridge, find five geese, and get your present: a minigolf game.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The North Pole is the fridge">
+<meta property="og:description" content="A Christmas conspiracy card from Jeffy and his cat Tux. Open the fridge, find five geese, and get your present: a minigolf game.">
+<meta property="og:url" content="https://aj-flynn.github.io/geometry-lessons/christmas-card/">
+<meta property="og:image" content="https://aj-flynn.github.io/geometry-lessons/christmas-card/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Title screen of Birdies Aren't Real: a snowy park with a goose in an elf costume">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow+Condensed:wght@600;700&family=Comic+Neue:wght@700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#241a14;--wood:#4b3325;--dark:#2e1f17;--kraft:#cf9f64;--paper:#fbf3e4;--red:#b52a25;--green:#1f5240;--yel:#ffd65c;
+--fun:Bangers,Impact,sans-serif;--hand:"Comic Neue","Comic Sans MS",cursive;--game:"Barlow Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--dark);color:var(--ink);font:700 17px/1.45 var(--hand);overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2{font:400 clamp(36px,5vw,58px)/1.02 var(--fun);letter-spacing:.02em;text-wrap:balance}
+h1{font-size:clamp(44px,6.2vw,84px)}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px;border-radius:4px}
+.band{position:relative;padding:clamp(48px,7vw,92px) max(16px,calc((100vw - 1160px)/2))}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 24px;background:var(--red);color:#fff;font:700 22px/1.1 var(--game);border:3px solid var(--ink);border-radius:6px;box-shadow:0 5px 0 var(--ink);text-decoration:none}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
+.goose{position:absolute;display:block;height:80px;overflow:hidden;transition:transform .3s,opacity .3s}
+.goose img{width:100%}
+.goose.got{filter:drop-shadow(0 0 0 #fff) drop-shadow(0 0 5px var(--yel))}
+
+/* The crawlspace */
+.top{background:repeating-linear-gradient(180deg,#0000 0 92px,#2e1f1788 92px 96px),linear-gradient(#5a3e2d,var(--wood));color:#fff8ea;padding-top:104px;padding-bottom:0;overflow:hidden}
+.joist{position:absolute;inset:0 0 auto;height:44px;background:#2a1b13;border-bottom:4px solid #1b110b}
+.lights{position:absolute;top:30px;left:0;width:100%;height:60px}
+.lights circle{animation:tw 2.4s infinite}
+.lights circle:nth-of-type(2n){animation-delay:-1.2s}
+@keyframes tw{50%{opacity:.45}}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px;align-items:center}
+.say p{margin:16px 0 26px;font-size:clamp(18px,1.6vw,21px);max-width:32em}
+.go{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center}
+.go a:not(.btn){color:#fff8ea;padding:12px 0}
+.stage{position:relative;aspect-ratio:10/10.4;max-height:680px;margin-inline:auto;width:100%;max-width:640px}
+.floor{position:absolute;inset:auto 0 0;height:64px;background:#35231a;border-top:4px solid #1b110b}
+.bubble{position:absolute;z-index:4;top:0;left:3%;width:60%;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:26px;padding:12px 18px;font-size:clamp(15px,1.5vw,19px);line-height:1.25;text-align:center}
+.bubble::after{content:"";position:absolute;right:-17px;bottom:16px;border:10px solid #0000;border-left-color:#fff;border-right:0;border-left-width:17px}
+.jeffy{position:absolute;right:0;bottom:18px;height:88%;width:auto;max-width:none;z-index:2}
+.tux{position:absolute;z-index:3;left:46%;bottom:6px;width:25%}
+.tux img{width:100%}
+.fridge{position:absolute;left:14%;bottom:26px;width:39%;height:72%;z-index:1;perspective:1600px}
+.body{position:absolute;inset:0;background:#e9e2d2;border:4px solid var(--ink);border-radius:26px 26px 10px 10px;box-shadow:inset -14px 0 0 #cfc5b0}
+.cold{position:absolute;inset:9px 11px 14px;border-radius:18px 18px 4px 4px;background:linear-gradient(#fffbe0,#d6eef5 60%,#a9d3e4);border:3px solid var(--ink);overflow:hidden}
+.cold svg{position:absolute;inset:0;width:100%;height:100%}
+.cold .goose{width:50%;height:auto;left:5%;bottom:14%}
+.door{position:absolute;inset:0;width:100%;transform-origin:0 50%;transition:transform .7s cubic-bezier(.3,1.3,.5,1);background:#efe8d9;border:4px solid var(--ink);border-radius:26px 26px 10px 10px;box-shadow:inset -12px 0 0 #d8cfbc,inset 0 7px 0 #fff}
+.open .door{transform:rotateY(-104deg)}
+.open .cold{box-shadow:0 0 60px 12px #fff3b0}
+.door>*{transition:opacity 0s .22s}.open .door>*,.open .door::before,.open .door::after{opacity:0}
+.door::before{transition:opacity 0s .22s;content:"";position:absolute;right:20px;top:36%;width:11px;height:24%;background:#8d939b;border:3px solid var(--ink);border-radius:8px}
+.door::after{content:"";position:absolute;left:0;right:0;top:27%;border-top:4px solid var(--ink)}
+.memo{position:absolute;left:12%;top:36%;width:54%;background:var(--yel);border:2px solid var(--ink);padding:8px 4px;transform:rotate(-4deg);color:var(--ink);font-size:clamp(14px,1.4vw,18px);line-height:1.15}
+.wreath{position:absolute;left:50%;top:5%;width:34%;transform:translateX(-50%)}
+
+/* The evidence board */
+.board{background:var(--kraft) radial-gradient(#b9854a 1.5px,#0000 2px) 0 0/26px 26px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 32px;margin-bottom:44px}
+.head p{max-width:27em}
+.cases{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:52px 36px}
+#string{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.case{position:relative;display:block;text-align:left;width:100%;transform:rotate(var(--r))}
+.pic{display:block;background:#fff;border:2px solid var(--ink);padding:9px 9px 34px;box-shadow:5px 7px 0 #6d451f66;position:relative}
+.pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--ink)}
+.pic i{position:absolute;left:10px;right:10px;bottom:6px;font-style:normal;font-size:15px;text-align:center;white-space:nowrap}
+.pin{position:absolute;z-index:3;left:50%;top:-9px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff9a8a 0 20%,#cf3a2e 24%);border:2px solid var(--ink)}
+.note{display:grid;position:relative;z-index:2;margin:-5px 0 0 16px;background:var(--bg);border:2px solid var(--ink);padding:13px 15px;box-shadow:4px 5px 0 #6d451f66;transform:rotate(calc(var(--r)*-1.6))}
+.note span{grid-area:1/1;transition:opacity .2s}
+.note b{display:block;color:var(--red);font-size:15px;margin-top:6px}
+.note .bk,.flip .note .ft{opacity:0;visibility:hidden}
+.flip .note .bk{opacity:1;visibility:visible}
+.flip .note{background:#fff}
+.sum{margin-top:60px;background:var(--paper);border:3px solid var(--ink);padding:24px clamp(16px,4vw,44px);transform:rotate(-.7deg);text-align:center;box-shadow:6px 8px 0 #6d451f66}
+.sum h2{color:var(--red)}
+
+/* Folder and Tux */
+.desk{background:var(--green)}
+.two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,5vw,72px);align-items:end}
+.folder{position:relative;margin-top:62px}
+.tab{position:absolute;bottom:calc(100% - 4px);left:0;background:#e6bd7c;border:3px solid var(--ink);border-bottom:0;border-radius:12px 12px 0 0;padding:9px 20px;font-size:17px;line-height:1.2;z-index:1;max-width:70%}
+.in{position:relative;z-index:1;background:#e6bd7c;border:3px solid var(--ink);border-radius:0 12px 8px 8px;padding:clamp(16px,3vw,30px);box-shadow:7px 9px 0 #0f2e23}
+.folder .goose{width:88px;right:4%;bottom:calc(100% - 4px);z-index:0}
+.in h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:14px}
+details{background:var(--paper);border:2px solid var(--ink);margin-top:10px}
+summary{padding:12px 14px;cursor:pointer;min-height:48px}
+details p{padding:0 14px 13px 32px;color:var(--red)}
+.cat{color:#fff;text-align:center}
+.cat .talk{background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:24px;padding:14px 18px;min-height:86px;display:grid;place-items:center;line-height:1.25}
+.cat img{width:min(270px,68%);margin:14px auto 0}
+.cat .btn{margin-top:-6px;position:relative}
+
+/* TV */
+.film{background:#6d4a33;color:#fff8ea}
+.film .head{margin-bottom:92px}
+.tv{position:relative;max-width:940px;margin-inline:auto}
+.set{position:relative;z-index:1;background:#9a6237;border:4px solid var(--ink);border-radius:26px;padding:clamp(12px,2.6vw,28px);box-shadow:inset 0 7px 0 #b97c4c,0 10px 0 var(--dark)}
+video{display:block;width:100%;aspect-ratio:16/9;background:#111;border:4px solid var(--ink);border-radius:16px}
+.set p{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 4px 0;line-height:1.25}
+.set p::after{content:"";flex:none;width:64px;height:28px;background:radial-gradient(circle,#e9d6b5 0 10px,var(--ink) 10.5px 13px,#0000 13.5px) 0 0/32px 28px}
+.tv .goose{width:92px;height:88px;left:11%;bottom:calc(100% - 4px);z-index:0}
+
+/* The gift */
+.gift{background:var(--red);color:#fff}
+.box{background:var(--paper);color:var(--ink);border:4px solid var(--ink);box-shadow:0 10px 0 #6f1512;position:relative}
+.box>img{width:100%;border-bottom:4px solid var(--ink)}
+.box>div{padding:clamp(20px,3vw,38px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:22px clamp(28px,5vw,64px);align-items:center}
+.box p{margin:12px 0 0}
+.get{display:grid;gap:10px}
+.btn[aria-disabled]{background:repeating-linear-gradient(135deg,#ddd3c1 0 12px,#d0c4ae 12px 24px);color:#4b4037;border-style:dashed;box-shadow:none;cursor:not-allowed}
+.gift .goose{width:88px;height:62px;right:5%;bottom:calc(100% - 4px);z-index:0}
+.gift h2.list{margin:clamp(48px,6vw,76px) 0 26px}
+.tours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 20px;list-style:none;margin:0;padding:0}
+.tours li{background:#fff;color:var(--ink);border:2px solid var(--ink);padding:9px 9px 14px;box-shadow:4px 6px 0 #6f1512}
+.tours img,.tours .none{width:100%;aspect-ratio:3/2;object-fit:cover;border:2px solid var(--ink)}
+.tours .none{background:#5c4030;display:grid;place-items:end center;overflow:hidden}
+.tours .none img{border:0;width:46%;aspect-ratio:auto}
+.tours h3{font:700 22px/1.08 var(--game);margin:11px 4px 4px}
+.tours p{margin:0 4px;font-size:16px;line-height:1.3}
+
+/* Goodbye */
+.bye{background:var(--kraft) radial-gradient(#b9854a 1.5px,#0000 2px) 0 0/26px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 60px;align-items:center;overflow:hidden}
+.bye p{margin-top:14px;max-width:34em}
+.sign{display:flex;flex-wrap:wrap;gap:6px 34px;align-items:center;font:400 34px/1.1 var(--fun);margin-top:22px!important}
+.sign svg{width:46px;height:46px}
+.count{background:var(--paper);border:3px solid var(--ink);padding:18px 24px;transform:rotate(2deg);width:min(320px,100%);position:relative;z-index:1}
+.count div{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.count b{font:400 40px/1.15 var(--fun);white-space:nowrap}
+.rack{position:relative}
+.rack .goose{width:82px;right:22px;bottom:calc(100% - 9px)}
+#toast{position:fixed;z-index:20;left:50%;bottom:max(16px,env(safe-area-inset-bottom));width:min(440px,calc(100vw - 32px));transform:translate(-50%,180%);visibility:hidden;transition:transform .35s,visibility .35s;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:12px 18px;box-shadow:0 6px 0 var(--ink);line-height:1.3}
+#toast.on{transform:translate(-50%,0);visibility:visible}
+#toast b{display:block;color:var(--red);font-size:15px}
+.flake{position:fixed;z-index:15;top:-20px;width:10px;height:10px;border-radius:50%;background:#fff;border:1px solid #9db4c0;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(40px,110vh)}}
+
+@media(max-width:900px){
+ .hero,.two{grid-template-columns:minmax(0,1fr)}
+ .top{padding-top:98px}.hero{gap:18px}
+ .stage{max-width:520px}
+ .cases{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tours{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+ .cases,.box>div{grid-template-columns:minmax(0,1fr)}.cases{gap:40px}
+ .case{display:grid;grid-template-columns:minmax(0,10fr) minmax(0,11fr);align-items:center}
+ .pic{padding:6px 6px 26px}.pic i{font-size:13px;bottom:4px;left:2px;right:2px}
+ .pin{left:23%}
+ .note{margin:0 0 0 -8px;padding:10px 12px;font-size:16px;line-height:1.3}
+ .tours{gap:18px 12px}.tours li{padding:6px 6px 12px}.tours h3{font-size:20px}.tours p{font-size:15px}
+ .bye{grid-template-columns:minmax(0,1fr)}.rack{margin-top:70px;justify-self:center}
+ .stage{aspect-ratio:10/11}
+}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}.flake{display:none}}
+</style></head><body>
+
+<header class="band top">
+ <div class="joist"></div>
+ <svg class="lights" id="lights" aria-hidden="true"></svg>
+ <div class="floor"></div>
+ <div class="hero">
+  <div class="say">
+   <h1>The North Pole is the fridge</h1>
+   <p>A Christmas conspiracy card from Jeffy, Lower-Level Management, and Tux, who won't comment.</p>
+   <div class="go"><button class="btn" id="openBtn">Open the fridge</button><a href="#gift">Skip to your present</a></div>
+  </div>
+  <div class="stage">
+   <p class="bubble" id="jeffySays" aria-live="polite">Merry Christmas! Please sit down. It's about the fridge.</p>
+   <div class="fridge" id="fridge">
+    <div class="body"></div>
+    <div class="cold">
+     <svg viewBox="0 0 200 400" preserveAspectRatio="none" aria-hidden="true">
+      <g stroke="#241a14" stroke-width="3"><path d="M0 92H200M0 326H200" />
+      <rect x="22" y="40" width="30" height="52" fill="#fff"/><path d="M22 40l8-14h14l8 14z" fill="#6fa8c9"/><rect x="66" y="58" width="44" height="34" rx="4" fill="#d9822b"/><circle cx="142" cy="76" r="15" fill="#b52a25"/><circle cx="168" cy="78" r="13" fill="#b52a25"/>
+      <path d="M0 326q30-26 62-8 26-24 60-4 30-18 78 4v82H0z" fill="#fff"/>
+      <path d="M156 322l-26 0 14-24h-9l13-22h-8l16-26 16 26h-8l13 22h-9l14 24z" fill="#1f5240"/></g>
+     </svg>
+     <button class="goose" data-g="That's just the butter." aria-label="Something white behind the milk"><img src="goose1.webp" alt="" width="175" height="420"></button>
+    </div>
+    <button class="door" id="door" aria-label="Fridge door" aria-expanded="false">
+     <svg class="wreath" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="34" fill="none" stroke="#241a14" stroke-width="25"/><circle cx="50" cy="50" r="34" fill="none" stroke="#2f7a56" stroke-width="19"/><g fill="#d8372c" stroke="#241a14" stroke-width="2"><circle cx="50" cy="16" r="6"/><circle cx="80" cy="36" r="6"/><circle cx="76" cy="72" r="6"/><circle cx="24" cy="72" r="6"/><circle cx="20" cy="36" r="6"/><path d="M50 84l-20-11v22zM50 84l20-11v22z"/></g></svg>
+     <span class="memo">NOT the North Pole (nice try)</span>
+    </button>
+   </div>
+   <img class="jeffy" src="jeffy.webp" alt="Jeffy, a tall redhead in sunglasses and dusty work clothes, waves" width="263" height="733">
+   <button class="tux" id="tuxTop" aria-label="Tux, a black and white cat"><img src="tux.webp" alt="" width="535" height="676"></button>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="band board">
+ <div class="head"><h2>Operation Cold Snack</h2><p>Six photos. One string. I ran out of string twice. Tap a photo and I'll tell you the rest.</p></div>
+ <div class="cases" id="cases"><svg id="string" aria-hidden="true"><path fill="none" stroke="#c22f26" stroke-width="4" stroke-linecap="round"/></svg></div>
+ <div class="sum"><h2>Santa isn't on his way. He's behind the peas.</h2></div>
+</section>
+
+<section class="band desk"><div class="two">
+ <div class="folder">
+  <button class="goose" data-g="That's a bookmark." aria-label="Something behind the folder"><img src="goose3.webp" alt="" width="204" height="420"></button>
+  <div class="tab">Things that disagree with me (they're doing their best)</div>
+  <div class="in">
+   <h2>I was fair about this</h2>
+   <details open><summary>The manual says the light turns on when the door opens.</summary><p>That's exactly what a fridge would write.</p></details>
+   <details><summary>Santa would never fit in a fridge.</summary><p>Neither does the turkey, and every year we manage.</p></details>
+   <details><summary>Penny checked. The North Pole is in the Arctic Ocean.</summary><p>Cold, dark, and nobody can find the mustard. Thank you, Penny.</p></details>
+   <details><summary>The fridge was unplugged all of last March.</summary><p>Everybody gets a vacation.</p></details>
+  </div>
+ </div>
+ <div class="cat">
+  <p class="talk" id="tuxSays" aria-live="polite">Tux has read the whole file. He read it by lying on it.</p>
+  <img src="tux.webp" alt="Tux stands and looks at you" width="535" height="676">
+  <button class="btn" id="ask">Ask Tux for a comment</button>
+ </div>
+</div></section>
+
+<section class="band film">
+ <div class="head"><h2>Secret footage</h2><p>I hid a camera on the golf course. Nobody noticed me, and I was waving.</p></div>
+ <div class="tv">
+  <button class="goose" data-g="That's the antenna. Great reception." aria-label="Something behind the television"><img src="goose2.webp" alt="" width="213" height="420"></button>
+  <div class="set"><video id="trailer" controls playsinline preload="metadata"></video><p id="trailerNote"></p></div>
+ </div>
+</section>
+
+<section class="band gift" id="gift">
+ <div style="position:relative">
+ <button class="goose" data-g="That's the gift bow. Fancy." aria-label="Something behind the present"><img src="goose4.webp" alt="" width="384" height="420"></button>
+ <div class="box">
+  <img src="title.webp" alt="Title screen of Birdies Aren't Real: robot pigeons in red sweaters, a snowman and a goose in an elf costume in a snowy park" width="1500" height="516">
+  <div><div>
+   <h2>Your present is a minigolf game</h2>
+   <p>It's called Birdies Aren't Real. Seven courses, and every one is a conspiracy.</p>
+   <p>One to eight players take turns, and you can share controllers. Tux and I are in it. So are the birds. We don't trust the birds.</p></div>
+   <div class="get" id="get"></div>
+  </div>
+ </div></div>
+ <h2 class="list">Seven courses, solved by Jeffy</h2>
+ <ul class="tours" id="tours"></ul>
+</section>
+</main>
+
+<footer class="band bye">
+ <div>
+  <h2>Merry Christmas from the crawlspace</h2>
+  <p>May your days be bright, and may your fridge light be on for the right reasons. If you hear humming tonight, that's a carol. Hum back.</p>
+  <p class="sign">Jeffy <span>&amp;</span> <svg viewBox="0 0 48 48" role="img" aria-label="Tux's paw print"><g fill="#241a14"><ellipse cx="24" cy="33" rx="11" ry="9"/><ellipse cx="9" cy="21" rx="4.6" ry="6.4"/><ellipse cx="19" cy="12" rx="4.8" ry="6.8"/><ellipse cx="30" cy="12" rx="4.8" ry="6.8"/><ellipse cx="40" cy="21" rx="4.6" ry="6.4"/></g></svg></p>
+ </div>
+ <div class="rack">
+  <button class="goose" data-g="That's the coat rack. It came with the house." aria-label="Something behind the goose count"><img src="goose1.webp" alt="" width="175" height="420"></button>
+  <div class="count"><div>Geese you found <b id="n">0 of 5</b></div><div>Geese Jeffy found <b>0</b></div></div>
+ </div>
+</footer>
+<div id="toast" role="status"></div>
+
+<script>
+{
+/* ---- Change these two when the real things are ready ---- */
+const TRAILER = { video: 'trailer.mp4', poster: 'trailer-poster.jpg', note: 'Channel 3. The other channels are the microwave.' };
+const DOWNLOAD_URL = '';   // put the download link between the quotes and the button turns on
+/* --------------------------------------------------------- */
+
+const $ = id => document.getElementById(id);
+
+const cases = [
+ ['p1','Four norths','My compass says north four times. I stood in the kitchen. All four were the fridge.','I also tried it upside down. Still the fridge, but now I was dizzy.','#f6d3c0'],
+ ['p2','Letters to Santa','I put my letter to Santa under a fridge magnet. It was gone by morning. Fast service.','The answer came on Tuesday. It says "milk, eggs". I am still decoding it.','#fbf0c9'],
+ ['p3','The runway','2 a.m., from the ice maker: eight clunks. Santa has eight reindeer. I counted twice.','Sometimes there is a ninth clunk with a small red light. I always wave.','#f6d3c0'],
+ ['p4','Snow','There is snow at the back, behind the peas. I asked everybody who put it there. Tux left the room.','I offered it a carrot, for a snowman. By Friday the carrot looked older and wiser.','#dcebe6'],
+ ['p5','The little light','He knows when you\'re awake. So does the little light. It is on every single time I check.','I opened the door very slowly once. Already on. You have to respect that.','#fbf0c9'],
+ ['p6','Milk','People leave out milk for Santa. He has milk. It\'s in the door. We are just being polite.','The goose in this photo is staff. I think every kitchen has one.','#dcebe6']];
+$('cases').insertAdjacentHTML('beforeend', cases.map(([p,cap,a,b,bg],i)=>`<button class="case" aria-pressed="false" style="--r:${[-1.6,1.2,-.8,1.4,-1.2,1.7][i]}deg;--bg:${bg}"><span class="pin"></span><span class="pic"><img src="${p}.webp" alt="" loading="lazy"><i>${cap}</i></span><span class="note"><span class="ft">${a}<b>Tap for more</b></span><span class="bk">${b}</span></span></button>`).join(''));
+for (const c of document.querySelectorAll('.case')) c.onclick = () => c.setAttribute('aria-pressed', c.classList.toggle('flip'));
+
+const draw = () => {
+ const box = $('cases').getBoundingClientRect();
+ const pts = [...document.querySelectorAll('.pin')].map(p => { const r = p.getBoundingClientRect(); return [r.x + r.width/2 - box.x, r.y + r.height/2 - box.y]; });
+ $('string').firstElementChild.setAttribute('d', pts.map(([x,y],i) => { if (!i) return `M${x} ${y}`; const [a,b] = pts[i-1]; return `Q${(a+x)/2} ${(b+y)/2+24} ${x} ${y}`; }).join(''));
+};
+const lights = () => {
+ const w = $('lights').clientWidth, n = Math.max(3, Math.round(w/190)), s = w/n, col = ['#ff5a4a','#ffd65c','#5fc98a','#6db7ff'];
+ let d = 'M0 6', o = '', k = 0;
+ for (let i = 0; i < n; i++) { d += `q${s/2} 56 ${s} 0`; for (const t of [.12,.37,.63,.88]) o += `<circle cx="${(i+t)*s}" cy="${6+112*t*(1-t)+9}" r="8" fill="${col[k++%4]}" stroke="#1b110b" stroke-width="2.5"/>`; }
+ $('lights').innerHTML = `<path d="${d}" fill="none" stroke="#1b110b" stroke-width="4"/>${o}`;
+};
+const ro = new ResizeObserver(() => { draw(); lights(); }); ro.observe($('cases'));
+
+let timer;
+const toast = (small, big) => { const t = $('toast'); t.innerHTML = `<b>${small}</b>${big}`; t.classList.add('on'); clearTimeout(timer); timer = setTimeout(() => t.classList.remove('on'), 5200); };
+
+const f = $('fridge'), gooseIn = f.querySelector('.goose'); gooseIn.tabIndex = -1;
+const openings = ['See? Cold. Snow. And the light was ALREADY on.','Again! It was on AGAIN. It never sleeps.','Don\'t let the cold out. That\'s where Santa keeps it.'];
+let times = 0;
+const door = () => {
+ const o = f.classList.toggle('open');
+ $('door').setAttribute('aria-expanded', o); $('openBtn').textContent = o ? 'Close the fridge' : 'Open the fridge'; gooseIn.tabIndex = o ? 0 : -1;
+ $('jeffySays').textContent = o ? openings[times++ % 3] : 'Is the light off now? You can\'t know. Nobody can know.';
+};
+$('door').onclick = door;
+$('openBtn').onclick = () => { door(); if (f.getBoundingClientRect().bottom > innerHeight) f.scrollIntoView({block:'center'}); };
+
+const tuxLines = ['Tux won\'t comment.','Tux looked at the fridge. Then at me. Then at the fridge. Write that down.','Tux has asked for his lawyer. His lawyer is also Tux.','Tux is sitting on page three. Page three was the good one.','Tux blinked slowly. That is a full confession, or he likes you.','Tux has no further no comments.'];
+let q = 0;
+$('ask').onclick = () => { $('tuxSays').textContent = tuxLines[q++ % tuxLines.length]; };
+$('tuxTop').onclick = () => { $('jeffySays').textContent = ['Tux won\'t comment.','That\'s Tux. He\'s my rival. We share a blanket.','He heard you. He\'s choosing not to.'][q++ % 3]; };
+
+const found = new Set();
+for (const g of document.querySelectorAll('.goose')) g.onclick = () => {
+ const first = !found.has(g); found.add(g); g.classList.add('got');
+ $('n').textContent = `${found.size} of 5`;
+ if (first && found.size === 5) {
+  toast('You found all 5 geese. Jeffy looked at the same 5 places:', 'Butter, a bookmark, an antenna, a gift bow and a coat rack. No geese. Merry Christmas!');
+  if (!matchMedia('(prefers-reduced-motion:reduce)').matches) for (let i = 0; i < 60; i++) { const s = document.createElement('i'); s.className = 'flake'; s.style.cssText = `left:${Math.random()*100}vw;animation-duration:${3+Math.random()*4}s;animation-delay:${Math.random()*2.5}s`; s.onanimationend = () => s.remove(); document.body.append(s); }
+ } else toast(`You found a goose (${found.size} of 5). Jeffy says:`, g.dataset.g);
+};
+
+const v = $('trailer'); v.poster = TRAILER.poster; v.src = TRAILER.video; $('trailerNote').textContent = TRAILER.note;
+
+$('get').innerHTML = DOWNLOAD_URL
+ ? '<a class="btn" id="dl">Get the game</a>'
+ : '<button class="btn" aria-disabled="true">Download: not ready yet</button><span>It\'s still in the fridge. The link will be here soon.</span>';
+if (DOWNLOAD_URL) $('dl').href = DOWNLOAD_URL;
+
+const tours = [
+ ['Birdies Aren\'t Real','City park. Robot birds. They work for the toaster.'],
+ ['The Naughty List','Christmas village. See above. Fridge.'],
+ ['The Cold-Blooded Tour','Lizard pop stars. They like it warm. Slow cooker.'],
+ ['Just a Weather Balloon','Secret desert base. It\'s round, it hums, it glows. Microwave.'],
+ ['The Manager Isn\'t Real','A mall. I asked for the manager. A blender answered.'],
+ ['The HOA Knows','They fined a flamingo. The dishwasher signed the letter.'],
+ ['Partly Cloudy, Mostly Fake','Who makes the clouds? Look up. That is a lot of kettle.'],
+ ['The Kitchen','Not a course. I asked nicely. Tux is sitting on the photo.']];
+$('tours').innerHTML = tours.map(([t,p],i)=>`<li>${i<7?`<img src="c${i+1}.webp" alt="" loading="lazy">`:'<div class="none"><img src="tux.webp" alt="" loading="lazy"></div>'}<h3>${t}</h3><p>${p}</p></li>`).join('');
+}
+</script></body></html>

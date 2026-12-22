@@ -549,6 +549,8 @@ export function check(base = root) {
   const allowedRoots = new Set(['.gitignore','.gitattributes','.nojekyll','package.json','package-lock.json','lessons.json','subjects.json','index.html','feed.xml','AGENTS.md','CLAUDE.md','README.md','MISSION.md','RESOURCES.md']);
   // The owner-selected comparison gallery is separate from indexed learner lessons.
   const prototypeFiles = new Set(['index.html', 'README.md', 'gallery.css', 'templates.css', 'kit.js', 'templates.js', 'gallery.js'].map(file => `prototype/${file}`));
+  // AJ's standalone Christmas card: no lesson, not indexed or linked. Exact files only.
+  const cardFiles = new Set(['index.html', 'preview.jpg', 'title.webp', 'jeffy.webp', 'tux.webp', 'trailer.mp4', 'trailer-poster.jpg', 'goose1.webp', 'goose2.webp', 'goose3.webp', 'goose4.webp', 'p1.webp', 'p2.webp', 'p3.webp', 'p4.webp', 'p5.webp', 'p6.webp', 'c1.webp', 'c2.webp', 'c3.webp', 'c4.webp', 'c5.webp', 'c6.webp', 'c7.webp'].map(file => `christmas-card/${file}`));
   const allowedSkillFolders = [sharedSkill, ...registry.map(({ skill }) => skill)].map(skill => skill.slice(0, -'SKILL.md'.length));
   const decoder = new TextDecoder('utf-8', { fatal: true });
   let checkedFiles = 0;
@@ -560,9 +562,9 @@ export function check(base = root) {
     }
     const subjectFeed = libraryOutputs.has(name);
     const videoFile = conceptVideo.test(name);
-    const allowedPath = allowedRoots.has(name) || subjectFeed || prototypeFiles.has(name) || videoFile || reviewPages.has(name) || (!unexpectedAuxiliaryPath(name) &&
+    const allowedPath = allowedRoots.has(name) || cardFiles.has(name) || subjectFeed || prototypeFiles.has(name) || videoFile || reviewPages.has(name) || (!unexpectedAuxiliaryPath(name) &&
       (/^(?:assets|lessons|reference|templates|scripts|tests|docs)\//.test(name) || allowedSkillFolders.some(folder => name.startsWith(folder))));
-    const allowedType = textExtension.test(name) || allowedRoots.has(name) || subjectFeed || videoFile;
+    const allowedType = textExtension.test(name) || cardFiles.has(name) || allowedRoots.has(name) || subjectFeed || videoFile;
     if (!allowedPath) errors.push(`Unexpected public repository path: ${name}`);
     if (!allowedType) errors.push(`Unsafe repository file type: ${name}`);
     const path = resolve(base, name);
@@ -575,6 +577,10 @@ export function check(base = root) {
     if (videoFile) {
       // Narrated concept videos are the one binary type: MP4 only, captions burned in, size-capped.
       errors.push(...inspectConceptVideo(readFileSync(path), name));
+      checkedFiles++;
+      continue;
+    }
+    if (cardFiles.has(name) && !textExtension.test(name)) {
       checkedFiles++;
       continue;
     }

@@ -549,8 +549,8 @@ export function check(base = root) {
   const allowedRoots = new Set(['.gitignore','.gitattributes','.nojekyll','package.json','package-lock.json','lessons.json','subjects.json','index.html','feed.xml','AGENTS.md','CLAUDE.md','README.md','MISSION.md','RESOURCES.md']);
   // The owner-selected comparison gallery is separate from indexed learner lessons.
   const prototypeFiles = new Set(['index.html', 'README.md', 'gallery.css', 'templates.css', 'kit.js', 'templates.js', 'gallery.js'].map(file => `prototype/${file}`));
-  // AJ's standalone Christmas card: no lesson, not indexed or linked. Exact files only.
-  const cardFiles = new Set(['index.html', 'preview.jpg', 'title.webp', 'jeffy.webp', 'tux.webp', 'trailer.mp4', 'trailer-poster.jpg', 'goose1.webp', 'goose2.webp', 'goose3.webp', 'goose4.webp', 'p1.webp', 'p2.webp', 'p3.webp', 'p4.webp', 'p5.webp', 'p6.webp', 'c1.webp', 'c2.webp', 'c3.webp', 'c4.webp', 'c5.webp', 'c6.webp', 'c7.webp'].map(file => `christmas-card/${file}`));
+  // A standalone Christmas page: no lesson, not indexed or linked. Exact files only.
+  const cardFiles = new Set(['index.html', 'bauble.webp', 'beans.webp', 'caveat-brush.woff2', 'crawlspace.jpg', 'jeffy-happy.webp', 'jeffy-think.webp', 'jeffy.webp', 'microwave.webp', 'mug.webp', 'present.webp', 'tux.webp'].map(file => `christmas-card/${file}`));
   const allowedSkillFolders = [sharedSkill, ...registry.map(({ skill }) => skill)].map(skill => skill.slice(0, -'SKILL.md'.length));
   const decoder = new TextDecoder('utf-8', { fatal: true });
   let checkedFiles = 0;
